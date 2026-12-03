@@ -1,0 +1,2221 @@
+[
+ {
+  "id": "my-desk-001",
+  "track": "creator",
+  "mood": "walnut-black",
+  "pinned": true,
+  "title": "MY DESK · PINNED #001",
+  "subtitle": "HHKB Type-S · Studio Display · 월넛 쉘프 · ScreenBar 레시피",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Workspace_organization_%28Unsplash%29.jpg/1920px-Workspace_organization_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Jeff Sheldon ugmonk",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_organization_(Unsplash).jpg",
+   "note": "레퍼런스 컷 — [+ 내 데스크 등록]으로 실제 내 책상 사진으로 교체"
+  },
+  "pins": [
+   {
+    "id": "my-desk-001-p1",
+    "x": 40,
+    "y": 40,
+    "item": "apple-studio-display",
+    "match": "similar"
+   },
+   {
+    "id": "my-desk-001-p2",
+    "x": 60,
+    "y": 82,
+    "item": "hhkb-hybrid-type-s",
+    "match": "similar"
+   },
+   {
+    "id": "my-desk-001-p3",
+    "x": 25,
+    "y": 78,
+    "item": "grovemade-desk-shelf",
+    "match": "similar"
+   },
+   {
+    "id": "my-desk-001-p4",
+    "x": 20,
+    "y": 40,
+    "item": "benq-screenbar-halo",
+    "match": "similar"
+   },
+   {
+    "id": "my-desk-001-p5",
+    "x": 52,
+    "y": 50,
+    "item": "genelec-8010",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-001",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "Crew HQ 월넛 코너",
+  "subtitle": "창가 사광 아래 원목 상판과 실버 알루미늄",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/1920px-Desk_Setup_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Luke Chesser lukechesser",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-001-p1",
+    "x": 38,
+    "y": 30,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-001-p2",
+    "x": 66,
+    "y": 82,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-001-p3",
+    "x": 94,
+    "y": 61,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-001-p4",
+    "x": 86,
+    "y": 67,
+    "item": "grovemade-leather-mouse-pad",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-002",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "다크 오크 · 실버 트리오",
+  "subtitle": "짙은 원목 위 iMac, iPad, 매직 키보드",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Apple-desk-working-technology_%2824031281740%29.jpg/1920px-Apple-desk-working-technology_%2824031281740%29.jpg",
+   "width": 1920,
+   "height": 1275
+  },
+  "credit": {
+   "author": "www.Pixel.la Free Stock Photos",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-working-technology_(24031281740).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-002-p1",
+    "x": 30,
+    "y": 12,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-002-p2",
+    "x": 52,
+    "y": 73,
+    "item": "apple-ipad-air",
+    "match": "exact"
+   },
+   {
+    "id": "curated-002-p3",
+    "x": 78,
+    "y": 50,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-002-p4",
+    "x": 95,
+    "y": 33,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-003",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "나이트 시프트 데스크",
+  "subtitle": "어두운 월넛 위로 떨어지는 모니터 광",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Apple-desk-technology-computer_%2823699093503%29.jpg/1920px-Apple-desk-technology-computer_%2823699093503%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "www.Pixel.la Free Stock Photos",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-technology-computer_(23699093503).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-003-p1",
+    "x": 40,
+    "y": 15,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-003-p2",
+    "x": 52,
+    "y": 80,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-003-p3",
+    "x": 88,
+    "y": 72,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-004",
+  "track": "curated",
+  "mood": "vintage-analog",
+  "title": "앰버 램프 스터디",
+  "subtitle": "텅스텐 톤 램프와 펜 컵, 아날로그 저녁",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Apple-desk-office-technology-1_%2824029661260%29.jpg/1920px-Apple-desk-office-technology-1_%2824029661260%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "www.Pixel.la Free Stock Photos",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-office-technology-1_(24029661260).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-004-p1",
+    "x": 52,
+    "y": 30,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-004-p2",
+    "x": 47,
+    "y": 91,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-004-p3",
+    "x": 83,
+    "y": 92,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-004-p4",
+    "x": 17,
+    "y": 48,
+    "item": "anglepoise-type75-mini",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-005",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "월넛 위 듀얼 맥",
+  "subtitle": "iMac과 MacBook Pro, iPad를 한 상판에",
+  "media": {
+   "kind": "image",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paperless_work_desk_with_an_iPad%2C_iMac_and_a_MacBook.jpg",
+   "width": 1920,
+   "height": 1275
+  },
+  "credit": {
+   "author": "FirmBee",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paperless_work_desk_with_an_iPad,_iMac_and_a_MacBook.jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-005-p1",
+    "x": 25,
+    "y": 12,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-005-p2",
+    "x": 75,
+    "y": 33,
+    "item": "apple-macbook-pro",
+    "match": "exact"
+   },
+   {
+    "id": "curated-005-p3",
+    "x": 40,
+    "y": 55,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-005-p4",
+    "x": 65,
+    "y": 82,
+    "item": "apple-ipad-air",
+    "match": "exact"
+   },
+   {
+    "id": "curated-005-p5",
+    "x": 97,
+    "y": 70,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-006",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "DO MORE 라이저 셋업",
+  "subtitle": "월넛 모니터 라이저와 메탈 선반, 그린 포인트",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Desktop_Workspace_%28Unsplash%29.jpg/1920px-Desktop_Workspace_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Carl Heyerdahl carlheyerdahl",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-006-p1",
+    "x": 40,
+    "y": 40,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-006-p2",
+    "x": 30,
+    "y": 77,
+    "item": "grovemade-monitor-stand",
+    "match": "similar"
+   },
+   {
+    "id": "curated-006-p3",
+    "x": 58,
+    "y": 88,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-006-p4",
+    "x": 75,
+    "y": 82,
+    "item": "apple-magic-trackpad",
+    "match": "exact"
+   },
+   {
+    "id": "curated-006-p5",
+    "x": 78,
+    "y": 58,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-007",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "월넛 쉘프 탑다운",
+  "subtitle": "상단 원목 쉘프와 정돈된 오거나이저",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg/1920px-Overhead_desktop_workspace_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1234
+  },
+  "credit": {
+   "author": "Jeff Sheldon ugmonk",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overhead_desktop_workspace_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-007-p1",
+    "x": 45,
+    "y": 20,
+    "item": "grovemade-desk-shelf",
+    "match": "similar"
+   },
+   {
+    "id": "curated-007-p2",
+    "x": 45,
+    "y": 47,
+    "item": "grovemade-desk-tray",
+    "match": "similar"
+   },
+   {
+    "id": "curated-007-p3",
+    "x": 33,
+    "y": 79,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-007-p4",
+    "x": 85,
+    "y": 83,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-008",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "하드우드 RGB 나이트",
+  "subtitle": "원목 상판 위 백라이트 텐키리스",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Battle-_%26_Workstation_%28Unsplash%29.jpg/1920px-Battle-_%26_Workstation_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Caspar Rubin casparrubin",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle-_%26_Workstation_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-008-p1",
+    "x": 35,
+    "y": 18,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "curated-008-p2",
+    "x": 75,
+    "y": 75,
+    "item": "keychron-q3",
+    "match": "similar"
+   },
+   {
+    "id": "curated-008-p3",
+    "x": 55,
+    "y": 40,
+    "item": "audioengine-a2",
+    "match": "similar"
+   },
+   {
+    "id": "curated-008-p4",
+    "x": 95,
+    "y": 52,
+    "item": "logitech-g-pro-x-superlight-2",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-009",
+  "track": "curated",
+  "mood": "walnut-black",
+  "title": "셸 체어 앤 월넛",
+  "subtitle": "몰디드 셸 체어와 짙은 원목, 노트북 하나",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Desktop_after_work_%28Unsplash%29.jpg/1920px-Desktop_after_work_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Luca Bravo lucabravo",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desktop_after_work_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-009-p1",
+    "x": 57,
+    "y": 23,
+    "item": "apple-macbook-pro",
+    "match": "exact"
+   },
+   {
+    "id": "curated-009-p2",
+    "x": 85,
+    "y": 38,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-009-p3",
+    "x": 35,
+    "y": 60,
+    "item": "herman-miller-eames-shell",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-010",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "벤트우드 스탠드 화이트",
+  "subtitle": "밴트우드 원목 스탠드와 화이트 상판",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gabriel_Beaudry%27s_desk_setup_%28Unsplash%29.jpg/1920px-Gabriel_Beaudry%27s_desk_setup_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 2398
+  },
+  "credit": {
+   "author": "Gabriel Beaudry gbeaudry",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabriel_Beaudry%27s_desk_setup_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-010-p1",
+    "x": 45,
+    "y": 25,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-010-p2",
+    "x": 52,
+    "y": 62,
+    "item": "grovemade-monitor-stand",
+    "match": "similar"
+   },
+   {
+    "id": "curated-010-p3",
+    "x": 35,
+    "y": 73,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-010-p4",
+    "x": 68,
+    "y": 82,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-010-p5",
+    "x": 13,
+    "y": 57,
+    "item": "harman-aura-studio",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-011",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "다포딜 실버",
+  "subtitle": "수선화와 실버 알루미늄, 맑은 아침광",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Daffodils_on_a_computer_desk_%28Unsplash%29.jpg/1920px-Daffodils_on_a_computer_desk_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1275
+  },
+  "credit": {
+   "author": "William Iven firmbee",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daffodils_on_a_computer_desk_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-011-p1",
+    "x": 50,
+    "y": 35,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-011-p2",
+    "x": 52,
+    "y": 90,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-011-p3",
+    "x": 78,
+    "y": 92,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-012",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "베어브릭 화이트 데스크",
+  "subtitle": "화이트 피규어와 iMac · MacBook Pro",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/IMac_and_MacBook.jpg/1920px-IMac_and_MacBook.jpg",
+   "width": 1920,
+   "height": 1193
+  },
+  "credit": {
+   "author": "Patryk Sobczak patryksobczak",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMac_and_MacBook.jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-012-p1",
+    "x": 30,
+    "y": 35,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-012-p2",
+    "x": 75,
+    "y": 62,
+    "item": "apple-macbook-pro",
+    "match": "exact"
+   },
+   {
+    "id": "curated-012-p3",
+    "x": 48,
+    "y": 88,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-012-p4",
+    "x": 66,
+    "y": 84,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-013",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "글래스 돔 스피커 데스크",
+  "subtitle": "투명 돔 스피커와 듀얼 맥 워크플로",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/An_office_table_and_computers_%28Unsplash%29.jpg/1920px-An_office_table_and_computers_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Patryk Sobczak patryksobczak",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-013-p1",
+    "x": 40,
+    "y": 50,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-013-p2",
+    "x": 77,
+    "y": 65,
+    "item": "apple-macbook-pro",
+    "match": "exact"
+   },
+   {
+    "id": "curated-013-p3",
+    "x": 54,
+    "y": 85,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-013-p4",
+    "x": 67,
+    "y": 80,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-013-p5",
+    "x": 8,
+    "y": 70,
+    "item": "harman-aura-studio",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-014",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "커튼 라이트 프로파일",
+  "subtitle": "측면 실루엣으로 본 얇은 알루미늄",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Winter_Workspace_2_%28Unsplash%29.jpg/1920px-Winter_Workspace_2_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Norbert Levajsics levajsics",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Workspace_2_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-014-p1",
+    "x": 58,
+    "y": 48,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-014-p2",
+    "x": 33,
+    "y": 79,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-014-p3",
+    "x": 29,
+    "y": 86,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-015",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "윈도우 사이드 실버",
+  "subtitle": "창가 라디에이터 옆 미니멀 상판",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Winter_Workspace_%28Unsplash%29.jpg/1920px-Winter_Workspace_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Norbert Levajsics levajsics",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Workspace_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-015-p1",
+    "x": 47,
+    "y": 30,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-015-p2",
+    "x": 33,
+    "y": 73,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-015-p3",
+    "x": 42,
+    "y": 93,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-016",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "시메트리 화이트 스튜디오",
+  "subtitle": "좌우 대칭 스피커와 원목 스탠드",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_work_station_%28Unsplash%29.jpg/1920px-The_work_station_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Gabriel Beaudry gbeaudry",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_work_station_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-016-p1",
+    "x": 50,
+    "y": 35,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-016-p2",
+    "x": 49,
+    "y": 68,
+    "item": "grovemade-monitor-stand",
+    "match": "similar"
+   },
+   {
+    "id": "curated-016-p3",
+    "x": 27,
+    "y": 62,
+    "item": "harman-aura-studio",
+    "match": "similar"
+   },
+   {
+    "id": "curated-016-p4",
+    "x": 32,
+    "y": 72,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   },
+   {
+    "id": "curated-016-p5",
+    "x": 67,
+    "y": 72,
+    "item": "grovemade-desk-pad",
+    "match": "similar"
+   },
+   {
+    "id": "curated-016-p6",
+    "x": 50,
+    "y": 90,
+    "item": "herman-miller-eames-shell",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-017",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "캘린더 월 미니멀",
+  "subtitle": "대형 캘린더 아래 월넛 롱 테이블",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Clean_minimalist_office_%28Unsplash%29.jpg/1920px-Clean_minimalist_office_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1305
+  },
+  "credit": {
+   "author": "Roman Bozhko romanbozhko",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-017-p1",
+    "x": 93,
+    "y": 62,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-017-p2",
+    "x": 87,
+    "y": 80,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-017-p3",
+    "x": 68,
+    "y": 93,
+    "item": "herman-miller-eames-shell",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-018",
+  "track": "curated",
+  "mood": "minimal-silver",
+  "title": "듀얼 디스플레이 그린",
+  "subtitle": "iMac과 썬더볼트 디스플레이 L자 배치",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_computer_monitors_desk_%28Unsplash%29.jpg/1920px-Apple_computer_monitors_desk_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Tran Mau Tri Tam tranmautritam",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_computer_monitors_desk_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-018-p1",
+    "x": 15,
+    "y": 60,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-018-p2",
+    "x": 45,
+    "y": 40,
+    "item": "apple-thunderbolt-display",
+    "match": "exact"
+   },
+   {
+    "id": "curated-018-p3",
+    "x": 50,
+    "y": 88,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-019",
+  "track": "curated",
+  "mood": "vintage-analog",
+  "title": "세라믹 스피커 쉘프",
+  "subtitle": "도자기 스피커와 월넛 쉘프의 아날로그 온기",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Office_desk_with_computer_and_music_player_%28Unsplash%29.jpg/1920px-Office_desk_with_computer_and_music_player_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Jeff Sheldon ugmonk",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Office_desk_with_computer_and_music_player_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-019-p1",
+    "x": 30,
+    "y": 55,
+    "item": "kef-lsx2",
+    "match": "similar"
+   },
+   {
+    "id": "curated-019-p2",
+    "x": 55,
+    "y": 35,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-019-p3",
+    "x": 60,
+    "y": 75,
+    "item": "grovemade-desk-shelf",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-020",
+  "track": "curated",
+  "mood": "vintage-analog",
+  "title": "니콘 필름 데스크",
+  "subtitle": "오렌지 노트 위 필름 SLR 한 대",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Camera_-_Desk_-_Computer_-_Notepad_-_Life_%28Unsplash%29.jpg/1920px-Camera_-_Desk_-_Computer_-_Notepad_-_Life_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Lilly Rum rumandraisin",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_-_Desk_-_Computer_-_Notepad_-_Life_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-020-p1",
+    "x": 32,
+    "y": 40,
+    "item": "nikon-em",
+    "match": "exact"
+   },
+   {
+    "id": "curated-020-p2",
+    "x": 60,
+    "y": 35,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-020-p3",
+    "x": 85,
+    "y": 30,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-020-p4",
+    "x": 25,
+    "y": 15,
+    "item": "apple-imac",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-021",
+  "track": "curated",
+  "mood": "vintage-analog",
+  "title": "라임 램프 레트로 맥",
+  "subtitle": "2000년대 시네마 디스플레이와 라임 램프",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Workspace_%40_Nottingham_Flat.jpg/1920px-Workspace_%40_Nottingham_Flat.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "David Wellbeloved",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_@_Nottingham_Flat.jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-021-p1",
+    "x": 45,
+    "y": 25,
+    "item": "apple-thunderbolt-display",
+    "match": "exact"
+   },
+   {
+    "id": "curated-021-p2",
+    "x": 45,
+    "y": 85,
+    "item": "apple-magic-keyboard-numeric",
+    "match": "exact"
+   },
+   {
+    "id": "curated-021-p3",
+    "x": 88,
+    "y": 30,
+    "item": "apple-macbook-pro",
+    "match": "exact"
+   },
+   {
+    "id": "curated-021-p4",
+    "x": 15,
+    "y": 25,
+    "item": "anglepoise-type75-mini",
+    "match": "similar"
+   },
+   {
+    "id": "curated-021-p5",
+    "x": 88,
+    "y": 90,
+    "item": "apple-magic-mouse",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-022",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "라이트바 다크 스테이션",
+  "subtitle": "모니터 라이트바와 화이트 컴팩트 키보드",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Desk_setup_dc.jpg/1920px-Desk_setup_dc.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Pea santsbh",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_setup_dc.jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-022-p1",
+    "x": 40,
+    "y": 11,
+    "item": "benq-screenbar-halo",
+    "match": "similar"
+   },
+   {
+    "id": "curated-022-p2",
+    "x": 45,
+    "y": 30,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "curated-022-p3",
+    "x": 12,
+    "y": 25,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   },
+   {
+    "id": "curated-022-p4",
+    "x": 55,
+    "y": 55,
+    "item": "keychron-q3",
+    "match": "similar"
+   },
+   {
+    "id": "curated-022-p5",
+    "x": 38,
+    "y": 47,
+    "item": "creative-pebble",
+    "match": "similar"
+   },
+   {
+    "id": "curated-022-p6",
+    "x": 64,
+    "y": 53,
+    "item": "logitech-g-pro-x-superlight-2",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-023",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "라이트바 스테이션 와이드",
+  "subtitle": "같은 데스크를 한 발 물러서서 본 풀샷",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Desk_setup_dv.jpg/1920px-Desk_setup_dv.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Pea santsbh",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_setup_dv.jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-023-p1",
+    "x": 55,
+    "y": 15,
+    "item": "benq-screenbar-halo",
+    "match": "similar"
+   },
+   {
+    "id": "curated-023-p2",
+    "x": 45,
+    "y": 28,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "curated-023-p3",
+    "x": 24,
+    "y": 25,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   },
+   {
+    "id": "curated-023-p4",
+    "x": 45,
+    "y": 53,
+    "item": "keychron-q3",
+    "match": "similar"
+   },
+   {
+    "id": "curated-023-p5",
+    "x": 63,
+    "y": 53,
+    "item": "logitech-g-pro-x-superlight-2",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-024",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "코드 나이트 듀얼",
+  "subtitle": "레드 월 앞 듀얼 모니터와 원통형 맥 프로",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Coding_workstation_%28Unsplash%29.jpg/1920px-Coding_workstation_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1275
+  },
+  "credit": {
+   "author": "Farzad Nazifi euwars",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coding_workstation_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-024-p1",
+    "x": 30,
+    "y": 35,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "curated-024-p2",
+    "x": 97,
+    "y": 55,
+    "item": "apple-mac-pro-2013",
+    "match": "exact"
+   },
+   {
+    "id": "curated-024-p3",
+    "x": 40,
+    "y": 75,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   },
+   {
+    "id": "curated-024-p4",
+    "x": 33,
+    "y": 70,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-024-p5",
+    "x": 58,
+    "y": 70,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-025",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "코르크 드로잉 스테이션",
+  "subtitle": "펜 디스플레이와 화이트 램프, 코르크 상판",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Workspace_%28Unsplash%29.jpg/1920px-Workspace_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Damian Patkowski damianpatkowski",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-025-p1",
+    "x": 52,
+    "y": 40,
+    "item": "apple-imac",
+    "match": "exact"
+   },
+   {
+    "id": "curated-025-p2",
+    "x": 73,
+    "y": 58,
+    "item": "wacom-cintiq-16",
+    "match": "similar"
+   },
+   {
+    "id": "curated-025-p3",
+    "x": 85,
+    "y": 80,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-025-p4",
+    "x": 95,
+    "y": 62,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-025-p5",
+    "x": 25,
+    "y": 30,
+    "item": "anglepoise-type75-mini",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "curated-026",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "블랙 탑 리스닝",
+  "subtitle": "블랙 상판 위 헤드폰과 화이트 입력기기",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Black_and_white_computer_desk_%28Unsplash%29.jpg/1920px-Black_and_white_computer_desk_%28Unsplash%29.jpg",
+   "width": 1920,
+   "height": 1539
+  },
+  "credit": {
+   "author": "Oliur Rahman ultralinx",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_and_white_computer_desk_(Unsplash).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-026-p1",
+    "x": 60,
+    "y": 75,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "curated-026-p2",
+    "x": 40,
+    "y": 90,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "curated-026-p3",
+    "x": 85,
+    "y": 55,
+    "item": "sennheiser-hd25",
+    "match": "similar"
+   },
+   {
+    "id": "curated-026-p4",
+    "x": 20,
+    "y": 20,
+    "item": "apple-imac",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "curated-027",
+  "track": "curated",
+  "mood": "all-black",
+  "title": "듀얼 델 프로덕션",
+  "subtitle": "델 듀얼 모니터, 웹캠, 에르고 입력장치",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Old_office_setup_%2851381254519%29.jpg/1920px-Old_office_setup_%2851381254519%29.jpg",
+   "width": 1920,
+   "height": 1280
+  },
+  "credit": {
+   "author": "Mack Male from Edmonton, AB, Canada",
+   "license": "CC BY-SA 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_office_setup_(51381254519).jpg"
+  },
+  "pins": [
+   {
+    "id": "curated-027-p1",
+    "x": 25,
+    "y": 40,
+    "item": "dell-ultrasharp-24",
+    "match": "exact"
+   },
+   {
+    "id": "curated-027-p2",
+    "x": 37,
+    "y": 16,
+    "item": "logitech-c920",
+    "match": "similar"
+   },
+   {
+    "id": "curated-027-p3",
+    "x": 25,
+    "y": 88,
+    "item": "logitech-ergo-k860",
+    "match": "similar"
+   },
+   {
+    "id": "curated-027-p4",
+    "x": 60,
+    "y": 88,
+    "item": "logitech-mx-ergo",
+    "match": "similar"
+   },
+   {
+    "id": "curated-027-p5",
+    "x": 85,
+    "y": 85,
+    "item": "sony-wh1000xm5",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "press-028",
+  "track": "press",
+  "mood": "press",
+  "title": "에어론 & 리믹스 데스크",
+  "subtitle": "에어론 체어와 커스텀 카트 데스크",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Home_desk_remix_-_Flickr_-_jm3.jpg/1920px-Home_desk_remix_-_Flickr_-_jm3.jpg",
+   "width": 1920,
+   "height": 2188
+  },
+  "credit": {
+   "author": "jm3 on Flickr from California",
+   "license": "CC BY-SA 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_desk_remix_-_Flickr_-_jm3.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-028-p1",
+    "x": 78,
+    "y": 55,
+    "item": "herman-miller-aeron",
+    "match": "exact"
+   },
+   {
+    "id": "press-028-p2",
+    "x": 38,
+    "y": 15,
+    "item": "apple-thunderbolt-display",
+    "match": "similar"
+   },
+   {
+    "id": "press-028-p3",
+    "x": 60,
+    "y": 35,
+    "item": "apple-macbook-pro",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "press-029",
+  "track": "press",
+  "mood": "press",
+  "title": "에어론 데일리",
+  "subtitle": "홈 오피스 속 클래식 에어론",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aeron_Chair_%284446434022%29.jpg/1920px-Aeron_Chair_%284446434022%29.jpg",
+   "width": 1920,
+   "height": 2560
+  },
+  "credit": {
+   "author": "Robert from Zoetermeer, Netherlands",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeron_Chair_(4446434022).jpg"
+  },
+  "pins": [
+   {
+    "id": "press-029-p1",
+    "x": 40,
+    "y": 40,
+    "item": "herman-miller-aeron",
+    "match": "exact"
+   },
+   {
+    "id": "press-029-p2",
+    "x": 78,
+    "y": 5,
+    "item": "dell-ultrasharp-24",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "press-030",
+  "track": "press",
+  "mood": "press",
+  "title": "포켓 오퍼레이터 세션",
+  "subtitle": "PO-12와 HD 25, 붉은 조명",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Teenage_Engineering_Pocket_Operator_PO-12_with_Sennheiser_HD_25_headphone_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_%282016-01-12_03.08.21_by_Rafa%C3%ABl_Reverdy-Carrasco_%40Flickr_47260696451%29.jpg/1920px-thumbnail.jpg",
+   "width": 1920,
+   "height": 1080
+  },
+  "credit": {
+   "author": "Rafaël Reverdy-Carrasco from Bagnols-sur-Cèze, France",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_Pocket_Operator_PO-12_with_Sennheiser_HD_25_headphone_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_(2016-01-12_03.08.21_by_Rafa%C3%ABl_Reverdy-Carrasco_@Flickr_47260696451).jpg"
+  },
+  "pins": [
+   {
+    "id": "press-030-p1",
+    "x": 30,
+    "y": 60,
+    "item": "te-po12",
+    "match": "exact"
+   },
+   {
+    "id": "press-030-p2",
+    "x": 75,
+    "y": 30,
+    "item": "sennheiser-hd25",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-031",
+  "track": "press",
+  "mood": "press",
+  "title": "OP-1 거실 잼",
+  "subtitle": "OP-1과 포켓 오퍼레이터, 붐박스",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/DiamondBoxx_BT_speaker%2C_Teenage_Engineering_OP-1_%26_Pocket_Operators%2C_Sennheiser_HD_25_headphone%2C_Korg_mini_kaoss_pad_2S_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_%282016-06-19_14.19.06_by_Rafa%C3%ABl_Reverdy-Carrasco_%40Flickr_34589958570%29.jpg/1920px-thumbnail.jpg",
+   "width": 1920,
+   "height": 1278
+  },
+  "credit": {
+   "author": "Rafaël Reverdy-Carrasco from Bagnols-sur-Cèze, France",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:DiamondBoxx_BT_speaker,_Teenage_Engineering_OP-1_%26_Pocket_Operators,_Sennheiser_HD_25_headphone,_Korg_mini_kaoss_pad_2S_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_(2016-06-19_14.19.06_by_Rafa%C3%ABl_Reverdy-Carrasco_@Flickr_34589958570).jpg"
+  },
+  "pins": [
+   {
+    "id": "press-031-p1",
+    "x": 45,
+    "y": 60,
+    "item": "te-op1",
+    "match": "exact"
+   },
+   {
+    "id": "press-031-p2",
+    "x": 22,
+    "y": 85,
+    "item": "te-po12",
+    "match": "exact"
+   },
+   {
+    "id": "press-031-p3",
+    "x": 63,
+    "y": 50,
+    "item": "sennheiser-hd25",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-032",
+  "track": "press",
+  "mood": "press",
+  "title": "OP-1 스튜디오 컷",
+  "subtitle": "무대 위의 OP-1 신시사이저",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg/1920px-Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "1904.CC",
+   "license": "CC BY 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-032-p1",
+    "x": 55,
+    "y": 55,
+    "item": "te-op1",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-033",
+  "track": "press",
+  "mood": "press",
+  "title": "606 유니버설 쉘빙",
+  "subtitle": "디터 람스의 모듈러 선반 시스템",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/606-Universal-Shelving-System.jpg/1920px-606-Universal-Shelving-System.jpg",
+   "width": 1920,
+   "height": 1409
+  },
+  "credit": {
+   "author": "Vitsoe at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:606-Universal-Shelving-System.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-033-p1",
+    "x": 50,
+    "y": 40,
+    "item": "vitsoe-606",
+    "match": "exact"
+   },
+   {
+    "id": "press-033-p2",
+    "x": 30,
+    "y": 75,
+    "item": "vitsoe-606-drawer",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-034",
+  "track": "press",
+  "mood": "press",
+  "title": "람스 리빙 컷",
+  "subtitle": "620 체어와 브라운 오디오 시스템",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_%284945811417%29.jpg/1920px-Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_%284945811417%29.jpg",
+   "width": 1920,
+   "height": 2896
+  },
+  "credit": {
+   "author": "tomislav medak",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_(4945811417).jpg"
+  },
+  "pins": [
+   {
+    "id": "press-034-p1",
+    "x": 30,
+    "y": 25,
+    "item": "vitsoe-620",
+    "match": "exact"
+   },
+   {
+    "id": "press-034-p2",
+    "x": 70,
+    "y": 60,
+    "item": "braun-audio-system",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-035",
+  "track": "press",
+  "mood": "press",
+  "title": "Genelec 8040 클로즈업",
+  "subtitle": "다이캐스트 알루미늄 니어필드 모니터",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Genelec_8040A%27s_at_NPS.jpg/1920px-Genelec_8040A%27s_at_NPS.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Hens Zimmerman",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genelec_8040A%27s_at_NPS.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-035-p1",
+    "x": 50,
+    "y": 50,
+    "item": "genelec-8040",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-036",
+  "track": "press",
+  "mood": "press",
+  "title": "Genelec 8010 데스크톱",
+  "subtitle": "책상 위 최소 단위 스튜디오 모니터",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Genelec_8010A_Studio_Monitor_Speaker.jpg/1920px-Genelec_8010A_Studio_Monitor_Speaker.jpg",
+   "width": 1920,
+   "height": 2480
+  },
+  "credit": {
+   "author": "TaurusEmerald",
+   "license": "CC BY-SA 4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genelec_8010A_Studio_Monitor_Speaker.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-036-p1",
+    "x": 50,
+    "y": 50,
+    "item": "genelec-8010",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-037",
+  "track": "press",
+  "mood": "press",
+  "title": "브라운 SK 4",
+  "subtitle": "백설공주의 관, 1956년 오디오 디자인",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Braun_SK_4.1.jpg/1920px-Braun_SK_4.1.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "With Associates",
+   "license": "CC BY-SA 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Braun_SK_4.1.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-037-p1",
+    "x": 50,
+    "y": 50,
+    "item": "braun-sk4",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-038",
+  "track": "press",
+  "mood": "press",
+  "title": "라이카 M6",
+  "subtitle": "레인지파인더 아이콘, 블랙 크롬",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leica_M6.jpg/1920px-Leica_M6.jpg",
+   "width": 1920,
+   "height": 1372
+  },
+  "credit": {
+   "author": "Noqqe",
+   "license": "CC0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leica_M6.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-038-p1",
+    "x": 50,
+    "y": 45,
+    "item": "leica-m6",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-039",
+  "track": "press",
+  "mood": "press",
+  "title": "HHKB Professional 2 · 화이트",
+  "subtitle": "무각인 감성의 60% 정전용량 무접점",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Happy_Hacking_Keyboard_Professional_2.jpg/1920px-Happy_Hacking_Keyboard_Professional_2.jpg",
+   "width": 1920,
+   "height": 1031
+  },
+  "credit": {
+   "author": "Aon fi",
+   "license": "CC BY 3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Happy_Hacking_Keyboard_Professional_2.jpg"
+  },
+  "pins": [
+   {
+    "id": "press-039-p1",
+    "x": 50,
+    "y": 50,
+    "item": "hhkb-pro2",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "press-040",
+  "track": "press",
+  "mood": "press",
+  "title": "HHKB Professional 2 · 차콜",
+  "subtitle": "이젤 위 블랙 HHKB",
+  "media": {
+   "kind": "image",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2018_Bay_Area_Mechanical_Keyboard_Meetup_%2845034409185%29.jpg/1920px-2018_Bay_Area_Mechanical_Keyboard_Meetup_%2845034409185%29.jpg",
+   "width": 1920,
+   "height": 1440
+  },
+  "credit": {
+   "author": "Patrick Breen",
+   "license": "CC BY 2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Bay_Area_Mechanical_Keyboard_Meetup_(45034409185).jpg"
+  },
+  "pins": [
+   {
+    "id": "press-040-p1",
+    "x": 55,
+    "y": 50,
+    "item": "hhkb-pro2",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "video-001",
+  "track": "video",
+  "mood": "video",
+  "title": "2026 드림 데스크 셋업 투어",
+  "subtitle": "3대 컴퓨터를 한 상판에 — 하드우드 스탠딩 데스크",
+  "media": {
+   "kind": "youtube",
+   "videoId": "S2viopaADmA",
+   "startSec": 36,
+   "endSec": 665,
+   "src": "https://i.ytimg.com/vi/S2viopaADmA/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Josh Eslami",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=S2viopaADmA"
+  },
+  "pins": [
+   {
+    "id": "video-001-p1",
+    "item": "asus-pg32ucdm",
+    "match": "exact",
+    "atSec": 81
+   },
+   {
+    "id": "video-001-p2",
+    "item": "apple-mac-mini-m4pro",
+    "match": "exact",
+    "atSec": 167
+   },
+   {
+    "id": "video-001-p3",
+    "item": "logitech-mx-master-3s",
+    "match": "exact",
+    "atSec": 440
+   },
+   {
+    "id": "video-001-p4",
+    "item": "shure-sm7b",
+    "match": "exact",
+    "atSec": 557
+   },
+   {
+    "id": "video-001-p5",
+    "item": "benq-screenbar-halo-2",
+    "match": "exact",
+    "atSec": 557
+   },
+   {
+    "id": "video-001-p6",
+    "item": "sony-a6700",
+    "match": "exact",
+    "atSec": 665
+   }
+  ]
+ },
+ {
+  "id": "video-002",
+  "track": "video",
+  "mood": "video",
+  "title": "프로덕티비티 데스크 셋업 투어 2025",
+  "subtitle": "스튜디오 디스플레이 + 무각 HHKB의 집중형 데스크",
+  "media": {
+   "kind": "youtube",
+   "videoId": "vIhgK26nDY8",
+   "startSec": 0,
+   "endSec": 180,
+   "src": "https://i.ytimg.com/vi/vIhgK26nDY8/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Reysu",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=vIhgK26nDY8"
+  },
+  "pins": [
+   {
+    "id": "video-002-p1",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-002-p2",
+    "item": "apple-macbook-pro",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-002-p3",
+    "item": "hhkb-pro-classic",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-002-p4",
+    "item": "logitech-mx-master-3s",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-002-p5",
+    "item": "apple-magic-trackpad",
+    "match": "exact",
+    "atSec": null
+   }
+  ]
+ },
+ {
+  "id": "video-003",
+  "track": "video",
+  "mood": "video",
+  "title": "건축가의 클린 Mac/PC 하이브리드 데스크",
+  "subtitle": "Studio Display 한 대로 맥과 PC를 오가는 구성",
+  "media": {
+   "kind": "youtube",
+   "videoId": "TMumaHBl8P8",
+   "startSec": 74,
+   "endSec": 321,
+   "src": "https://i.ytimg.com/vi/TMumaHBl8P8/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Daniel Titchener",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=TMumaHBl8P8"
+  },
+  "pins": [
+   {
+    "id": "video-003-p1",
+    "item": "apple-macbook-pro",
+    "match": "exact",
+    "atSec": 133
+   },
+   {
+    "id": "video-003-p2",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": 166
+   },
+   {
+    "id": "video-003-p3",
+    "item": "logitech-mx-keys-mini",
+    "match": "exact",
+    "atSec": 259
+   },
+   {
+    "id": "video-003-p4",
+    "item": "logitech-mx-anywhere-3s",
+    "match": "exact",
+    "atSec": 259
+   }
+  ]
+ },
+ {
+  "id": "video-004",
+  "track": "video",
+  "mood": "video",
+  "title": "뉴욕 소프트웨어 엔지니어의 타이니 데스크",
+  "subtitle": "에어론, 스튜디오 디스플레이, 비초에 606",
+  "media": {
+   "kind": "youtube",
+   "videoId": "OXA3tmmQJkc",
+   "startSec": 100,
+   "endSec": 390,
+   "src": "https://i.ytimg.com/vi/OXA3tmmQJkc/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Brian Ruiz",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=OXA3tmmQJkc"
+  },
+  "pins": [
+   {
+    "id": "video-004-p1",
+    "item": "ergonofis-desk",
+    "match": "exact",
+    "atSec": 100
+   },
+   {
+    "id": "video-004-p2",
+    "item": "herman-miller-aeron",
+    "match": "exact",
+    "atSec": 150
+   },
+   {
+    "id": "video-004-p3",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": 199
+   },
+   {
+    "id": "video-004-p4",
+    "item": "benq-screenbar-halo",
+    "match": "exact",
+    "atSec": 199
+   },
+   {
+    "id": "video-004-p5",
+    "item": "mode-envoy",
+    "match": "exact",
+    "atSec": 263
+   },
+   {
+    "id": "video-004-p6",
+    "item": "vitsoe-606",
+    "match": "exact",
+    "atSec": 546
+   }
+  ]
+ },
+ {
+  "id": "video-005",
+  "track": "video",
+  "mood": "video",
+  "title": "데스크 쉘프 비교: Grovemade vs BALOLO",
+  "subtitle": "월넛 데스크테리어 양대 브랜드 실사용 비교",
+  "media": {
+   "kind": "youtube",
+   "videoId": "chlr0JJu5QA",
+   "startSec": 69,
+   "endSec": 231,
+   "src": "https://i.ytimg.com/vi/chlr0JJu5QA/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Mattia Di Lisio",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=chlr0JJu5QA"
+  },
+  "pins": [
+   {
+    "id": "video-005-p1",
+    "item": "balolo-setup-cockpit",
+    "match": "exact",
+    "atSec": 69
+   },
+   {
+    "id": "video-005-p2",
+    "item": "grovemade-desk-shelf",
+    "match": "exact",
+    "atSec": 69
+   }
+  ]
+ },
+ {
+  "id": "video-006",
+  "track": "video",
+  "mood": "video",
+  "title": "미니멀 & 코지 Mac Studio 셋업 투어",
+  "subtitle": "RGB 없이 정돈된 맥 스튜디오 데스크",
+  "media": {
+   "kind": "youtube",
+   "videoId": "3sgHKw-_ndk",
+   "startSec": 153,
+   "endSec": 393,
+   "src": "https://i.ytimg.com/vi/3sgHKw-_ndk/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "patrick",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=3sgHKw-_ndk"
+  },
+  "pins": [
+   {
+    "id": "video-006-p1",
+    "item": "apple-mac-studio",
+    "match": "exact",
+    "atSec": 153
+   },
+   {
+    "id": "video-006-p2",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": 153
+   },
+   {
+    "id": "video-006-p3",
+    "item": "grovemade-desk-shelf",
+    "match": "exact",
+    "atSec": 261
+   },
+   {
+    "id": "video-006-p4",
+    "item": "logitech-mx-keys-mini",
+    "match": "exact",
+    "atSec": 297
+   },
+   {
+    "id": "video-006-p5",
+    "item": "benq-screenbar-halo",
+    "match": "exact",
+    "atSec": 153
+   }
+  ]
+ },
+ {
+  "id": "video-007",
+  "track": "video",
+  "mood": "video",
+  "title": "5년에 걸쳐 완성한 드림 데스크",
+  "subtitle": "Grovemade 풀세트와 Mac Studio M4 Max",
+  "media": {
+   "kind": "youtube",
+   "videoId": "40YX7Jes0gI",
+   "startSec": 120,
+   "endSec": 600,
+   "src": "https://i.ytimg.com/vi/40YX7Jes0gI/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Austin Brady",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=40YX7Jes0gI"
+  },
+  "pins": [
+   {
+    "id": "video-007-p1",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": 120
+   },
+   {
+    "id": "video-007-p2",
+    "item": "apple-mac-studio",
+    "match": "exact",
+    "atSec": 177
+   },
+   {
+    "id": "video-007-p3",
+    "item": "grovemade-monitor-stand",
+    "match": "exact",
+    "atSec": 337
+   },
+   {
+    "id": "video-007-p4",
+    "item": "grovemade-desk-tray",
+    "match": "exact",
+    "atSec": 372
+   },
+   {
+    "id": "video-007-p5",
+    "item": "apple-magic-keyboard",
+    "match": "exact",
+    "atSec": 393
+   },
+   {
+    "id": "video-007-p6",
+    "item": "logitech-mx-master-3s",
+    "match": "exact",
+    "atSec": 422
+   },
+   {
+    "id": "video-007-p7",
+    "item": "grovemade-desk-pad",
+    "match": "exact",
+    "atSec": 453
+   },
+   {
+    "id": "video-007-p8",
+    "item": "apple-airpods-max",
+    "match": "exact",
+    "atSec": 477
+   }
+  ]
+ },
+ {
+  "id": "video-008",
+  "track": "video",
+  "mood": "video",
+  "title": "Mac Studio & Studio Display 데스크 투어",
+  "subtitle": "콘텐츠 크리에이터의 맥 스튜디오 워크스테이션",
+  "media": {
+   "kind": "youtube",
+   "videoId": "sIrDSJmETN8",
+   "startSec": 0,
+   "endSec": 180,
+   "src": "https://i.ytimg.com/vi/sIrDSJmETN8/maxresdefault.jpg",
+   "width": 1280,
+   "height": 720
+  },
+  "credit": {
+   "author": "Matthew O'Brien",
+   "license": "YouTube 표준 라이선스 · 공식 임베드",
+   "sourceUrl": "https://www.youtube.com/watch?v=sIrDSJmETN8"
+  },
+  "pins": [
+   {
+    "id": "video-008-p1",
+    "item": "apple-mac-studio",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-008-p2",
+    "item": "apple-studio-display",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-008-p3",
+    "item": "apple-magic-keyboard",
+    "match": "exact",
+    "atSec": null
+   },
+   {
+    "id": "video-008-p4",
+    "item": "apple-magic-trackpad",
+    "match": "exact",
+    "atSec": null
+   }
+  ]
+ }
+]

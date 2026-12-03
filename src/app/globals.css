@@ -1,26 +1,139 @@
 @import "tailwindcss";
 
+/* KREAM TECH — BLACK EDITION tokens. Geometry from docs/kream-ui-benchmark.md (LIVE DOM), colours inverted. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --canvas: #09090b;
+  --surface: #121317;
+  --surface-2: #18181b;
+  --glass: rgba(18, 19, 23, 0.94);
+  --line: rgba(255, 255, 255, 0.08);
+  --line-hover: rgba(255, 255, 255, 0.22);
+  --ink: #f4f4f5;
+  --ink-strong: #ffffff;
+  --ink-meta: #a1a1aa;
+  --chip-ink: #d4d4d8;
+  --walnut: #d99b52;
+
+  /* motion (KREAM live curves + tactile physics) */
+  --ease-kream-tab: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-kream-card: cubic-bezier(0.25, 0.46, 0.45, 1);
+  --ease-tactile-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-inertia-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-ios-glide: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* fluid page gutter: 16px mobile → 80px desktop → wider on 4K */
+  --gutter: clamp(16px, 5.5vw, 120px);
+  --content-max: clamp(1200px, 82vw, 3200px);
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-hover: var(--line-hover);
+  --color-ink: var(--ink);
+  --color-ink-strong: var(--ink-strong);
+  --color-ink-meta: var(--ink-meta);
+  --color-chip-ink: var(--chip-ink);
+  --color-walnut: var(--walnut);
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--canvas);
+}
+
+/* FHD → 4K proportional scale: the whole 1440-calibrated layout grows with the screen */
+@media (min-width: 2200px) {
+  html { zoom: 1.35; }
+  :root { --content-max: 1720px; --gutter: 64px; }
+}
+@media (min-width: 3200px) {
+  html { zoom: 2; }
+  :root { --content-max: 1760px; --gutter: 80px; }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* KREAM masonry: CSS columns keep the original aspect ratio of every photo */
+.masonry {
+  column-gap: 8px;
+  column-count: 2;
+}
+@media (min-width: 600px) {
+  .masonry { column-gap: 16px; }
+}
+@media (min-width: 900px) {
+  .masonry { column-count: 3; }
+}
+@media (min-width: 1280px) {
+  .masonry { column-count: 4; }
+}
+@media (min-width: 2200px) {
+  .masonry { column-count: 5; column-gap: 20px; }
+}
+.masonry > * {
+  break-inside: avoid;
+}
+
+/* hairline scrollbars */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes kt-fade-up {
+  from { opacity: 0; transform: translate3d(0, 6px, 0); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes kt-sheet-in {
+  from { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes kt-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.kt-pop {
+  animation: kt-fade-up 160ms var(--ease-tactile-out) both;
+}
+.kt-sheet {
+  animation: kt-sheet-in 280ms var(--ease-inertia-out) both;
+}
+.kt-backdrop {
+  animation: kt-fade 200ms var(--ease-ios-glide) both;
+}
+
+:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

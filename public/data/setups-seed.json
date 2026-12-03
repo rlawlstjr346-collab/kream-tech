@@ -1,0 +1,4257 @@
+{
+ "generatedAt": "2026-12-03T13:52:21.493Z",
+ "verification": {
+  "images": 41,
+  "thumbnails": 8,
+  "oembed": 8,
+  "officialLinks": 10
+ },
+ "count": 49,
+ "setups": [
+  {
+   "id": "my-desk-001",
+   "track": "creator",
+   "mood": "walnut-black",
+   "pinned": true,
+   "title": "MY DESK · PINNED #001",
+   "subtitle": "HHKB Type-S · Studio Display · 월넛 쉘프 · ScreenBar 레시피",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Workspace_organization_%28Unsplash%29.jpg/1920px-Workspace_organization_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Jeff Sheldon ugmonk",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_organization_(Unsplash).jpg",
+    "note": "레퍼런스 컷 — [+ 내 데스크 등록]으로 실제 내 책상 사진으로 교체"
+   },
+   "pins": [
+    {
+     "id": "my-desk-001-p1",
+     "x": 40,
+     "y": 40,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "my-desk-001-p2",
+     "x": 60,
+     "y": 82,
+     "match": "similar",
+     "brand": "HHKB",
+     "modelName": "Professional HYBRID Type-S",
+     "category": "키보드",
+     "estimatedPriceKrw": 399000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "HHKB Professional HYBRID Type-S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=HHKB%20Professional%20HYBRID%20Type-S",
+     "switchType": "topre"
+    },
+    {
+     "id": "my-desk-001-p3",
+     "x": 25,
+     "y": 78,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Shelf (Large)",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 420000,
+     "priceBasis": "공식몰 $299 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 데스크 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "my-desk-001-p4",
+     "x": 20,
+     "y": 40,
+     "match": "similar",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    },
+    {
+     "id": "my-desk-001-p5",
+     "x": 52,
+     "y": 50,
+     "match": "similar",
+     "brand": "Genelec",
+     "modelName": "8010A 액티브 스튜디오 모니터 (1통)",
+     "category": "오디오",
+     "estimatedPriceKrw": 520000,
+     "priceBasis": "국내 정식 유통가 추정 (1통)",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "제네렉 스피커",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%9C%EB%84%A4%EB%A0%89%20%EC%8A%A4%ED%94%BC%EC%BB%A4",
+     "officialUrl": "https://www.genelec.com"
+    }
+   ],
+   "palette": [
+    "#CFD0D0",
+    "#E8E8E8",
+    "#A6A4A4",
+    "#30292C",
+    "#736E6F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 331231
+   }
+  },
+  {
+   "id": "curated-001",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "Crew HQ 월넛 코너",
+   "subtitle": "창가 사광 아래 원목 상판과 실버 알루미늄",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Desk_Setup_%28Unsplash%29.jpg/1920px-Desk_Setup_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Luke Chesser lukechesser",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_Setup_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-001-p1",
+     "x": 38,
+     "y": 30,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-001-p2",
+     "x": 66,
+     "y": 82,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-001-p3",
+     "x": 94,
+     "y": 61,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-001-p4",
+     "x": 86,
+     "y": 67,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Leather Mouse Pad",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 85000,
+     "priceBasis": "공식몰 $60 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "가죽 마우스패드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EA%B0%80%EC%A3%BD%20%EB%A7%88%EC%9A%B0%EC%8A%A4%ED%8C%A8%EB%93%9C",
+     "officialUrl": "https://grovemade.com"
+    }
+   ],
+   "palette": [
+    "#BEAEA4",
+    "#231918",
+    "#DDD0CE",
+    "#9C8872",
+    "#675140"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 278853
+   }
+  },
+  {
+   "id": "curated-002",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "다크 오크 · 실버 트리오",
+   "subtitle": "짙은 원목 위 iMac, iPad, 매직 키보드",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Apple-desk-working-technology_%2824031281740%29.jpg/1920px-Apple-desk-working-technology_%2824031281740%29.jpg",
+    "width": 1920,
+    "height": 1275
+   },
+   "credit": {
+    "author": "www.Pixel.la Free Stock Photos",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-working-technology_(24031281740).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-002-p1",
+     "x": 30,
+     "y": 12,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-002-p2",
+     "x": 52,
+     "y": 73,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iPad Air 11 (M3)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 949000,
+     "priceBasis": "국내 출고가 (Wi-Fi 128GB)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이패드 에어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%ED%8C%A8%EB%93%9C%20%EC%97%90%EC%96%B4",
+     "deltaQuery": "iPad Air M3",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iPad%20Air%20M3"
+    },
+    {
+     "id": "curated-002-p3",
+     "x": 78,
+     "y": 50,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-002-p4",
+     "x": 95,
+     "y": 33,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#4F4C4A",
+    "#D9D9DE",
+    "#6F6F72",
+    "#9DA9AE",
+    "#0B1317"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 579897
+   }
+  },
+  {
+   "id": "curated-003",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "나이트 시프트 데스크",
+   "subtitle": "어두운 월넛 위로 떨어지는 모니터 광",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Apple-desk-technology-computer_%2823699093503%29.jpg/1920px-Apple-desk-technology-computer_%2823699093503%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "www.Pixel.la Free Stock Photos",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-technology-computer_(23699093503).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-003-p1",
+     "x": 40,
+     "y": 15,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-003-p2",
+     "x": 52,
+     "y": 80,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-003-p3",
+     "x": 88,
+     "y": 72,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#1A1417",
+    "#453D46",
+    "#DBE5EE",
+    "#586A89",
+    "#ABA5A6"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 353859
+   }
+  },
+  {
+   "id": "curated-004",
+   "track": "curated",
+   "mood": "vintage-analog",
+   "title": "앰버 램프 스터디",
+   "subtitle": "텅스텐 톤 램프와 펜 컵, 아날로그 저녁",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Apple-desk-office-technology-1_%2824029661260%29.jpg/1920px-Apple-desk-office-technology-1_%2824029661260%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "www.Pixel.la Free Stock Photos",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-desk-office-technology-1_(24029661260).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-004-p1",
+     "x": 52,
+     "y": 30,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-004-p2",
+     "x": 47,
+     "y": 91,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-004-p3",
+     "x": 83,
+     "y": 92,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-004-p4",
+     "x": 17,
+     "y": 48,
+     "match": "similar",
+     "brand": "Anglepoise",
+     "modelName": "Type 75 Mini 데스크 램프",
+     "category": "조명",
+     "estimatedPriceKrw": 390000,
+     "priceBasis": "공식몰 £215 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 램프",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%9E%A8%ED%94%84",
+     "officialUrl": "https://www.anglepoise.com"
+    }
+   ],
+   "palette": [
+    "#FDF8EE",
+    "#1B1926",
+    "#5F4242",
+    "#B47858",
+    "#C4BBA8"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 289737
+   }
+  },
+  {
+   "id": "curated-005",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "월넛 위 듀얼 맥",
+   "subtitle": "iMac과 MacBook Pro, iPad를 한 상판에",
+   "media": {
+    "kind": "image",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paperless_work_desk_with_an_iPad%2C_iMac_and_a_MacBook.jpg",
+    "width": 1920,
+    "height": 1275
+   },
+   "credit": {
+    "author": "FirmBee",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paperless_work_desk_with_an_iPad,_iMac_and_a_MacBook.jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-005-p1",
+     "x": 25,
+     "y": 12,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-005-p2",
+     "x": 75,
+     "y": 33,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "curated-005-p3",
+     "x": 40,
+     "y": 55,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-005-p4",
+     "x": 65,
+     "y": 82,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iPad Air 11 (M3)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 949000,
+     "priceBasis": "국내 출고가 (Wi-Fi 128GB)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이패드 에어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%ED%8C%A8%EB%93%9C%20%EC%97%90%EC%96%B4",
+     "deltaQuery": "iPad Air M3",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iPad%20Air%20M3"
+    },
+    {
+     "id": "curated-005-p5",
+     "x": 97,
+     "y": 70,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#634B44",
+    "#E2E5E6",
+    "#82716D",
+    "#ACB2AE",
+    "#1B1C1F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 703344
+   }
+  },
+  {
+   "id": "curated-006",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "DO MORE 라이저 셋업",
+   "subtitle": "월넛 모니터 라이저와 메탈 선반, 그린 포인트",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Desktop_Workspace_%28Unsplash%29.jpg/1920px-Desktop_Workspace_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Carl Heyerdahl carlheyerdahl",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-006-p1",
+     "x": 40,
+     "y": 40,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-006-p2",
+     "x": 30,
+     "y": 77,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Monitor Stand",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 280000,
+     "priceBasis": "공식몰 $199 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 모니터 받침대",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EB%B0%9B%EC%B9%A8%EB%8C%80",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-006-p3",
+     "x": 58,
+     "y": 88,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-006-p4",
+     "x": 75,
+     "y": 82,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Trackpad",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 159000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 트랙패드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%8A%B8%EB%9E%99%ED%8C%A8%EB%93%9C"
+    },
+    {
+     "id": "curated-006-p5",
+     "x": 78,
+     "y": 58,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    }
+   ],
+   "palette": [
+    "#EDEBEF",
+    "#181715",
+    "#C9C4C4",
+    "#8E8C8B",
+    "#59544E"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 402367
+   }
+  },
+  {
+   "id": "curated-007",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "월넛 쉘프 탑다운",
+   "subtitle": "상단 원목 쉘프와 정돈된 오거나이저",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Overhead_desktop_workspace_%28Unsplash%29.jpg/1920px-Overhead_desktop_workspace_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1234
+   },
+   "credit": {
+    "author": "Jeff Sheldon ugmonk",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overhead_desktop_workspace_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-007-p1",
+     "x": 45,
+     "y": 20,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Shelf (Large)",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 420000,
+     "priceBasis": "공식몰 $299 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 데스크 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-007-p2",
+     "x": 45,
+     "y": 47,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Tray",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 125000,
+     "priceBasis": "공식몰 $89 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 트레이",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%ED%8A%B8%EB%A0%88%EC%9D%B4",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-007-p3",
+     "x": 33,
+     "y": 79,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-007-p4",
+     "x": 85,
+     "y": 83,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#E9E9EA",
+    "#D7D3CF",
+    "#412B1F",
+    "#C1A68E",
+    "#846453"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 310477
+   }
+  },
+  {
+   "id": "curated-008",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "하드우드 RGB 나이트",
+   "subtitle": "원목 상판 위 백라이트 텐키리스",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Battle-_%26_Workstation_%28Unsplash%29.jpg/1920px-Battle-_%26_Workstation_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Caspar Rubin casparrubin",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle-_%26_Workstation_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-008-p1",
+     "x": 35,
+     "y": 18,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    },
+    {
+     "id": "curated-008-p2",
+     "x": 75,
+     "y": 75,
+     "match": "similar",
+     "brand": "Keychron",
+     "modelName": "Q3 QMK 텐키리스",
+     "category": "키보드",
+     "estimatedPriceKrw": 279000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "키크론 Q3",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%82%A4%ED%81%AC%EB%A1%A0%20Q3",
+     "switchType": "linear"
+    },
+    {
+     "id": "curated-008-p3",
+     "x": 55,
+     "y": 40,
+     "match": "similar",
+     "brand": "Audioengine",
+     "modelName": "A2+ Wireless",
+     "category": "오디오",
+     "estimatedPriceKrw": 399000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "오디오엔진 A2",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%98%A4%EB%94%94%EC%98%A4%EC%97%94%EC%A7%84%20A2"
+    },
+    {
+     "id": "curated-008-p4",
+     "x": 95,
+     "y": 52,
+     "match": "similar",
+     "brand": "Logitech G",
+     "modelName": "PRO X SUPERLIGHT 2",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 219000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "지슈라 2",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A7%80%EC%8A%88%EB%9D%BC%202"
+    }
+   ],
+   "palette": [
+    "#0B0604",
+    "#3F281D",
+    "#835536",
+    "#1B73A0",
+    "#AA9A8E"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 456739
+   }
+  },
+  {
+   "id": "curated-009",
+   "track": "curated",
+   "mood": "walnut-black",
+   "title": "셸 체어 앤 월넛",
+   "subtitle": "몰디드 셸 체어와 짙은 원목, 노트북 하나",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Desktop_after_work_%28Unsplash%29.jpg/1920px-Desktop_after_work_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Luca Bravo lucabravo",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desktop_after_work_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-009-p1",
+     "x": 57,
+     "y": 23,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "curated-009-p2",
+     "x": 85,
+     "y": 38,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-009-p3",
+     "x": 35,
+     "y": 60,
+     "match": "similar",
+     "brand": "Herman Miller",
+     "modelName": "Eames Molded Plastic Armchair",
+     "category": "체어",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "임스 체어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9E%84%EC%8A%A4%20%EC%B2%B4%EC%96%B4",
+     "officialUrl": "https://www.hermanmiller.com"
+    }
+   ],
+   "palette": [
+    "#181717",
+    "#3A2F2B",
+    "#6B5549",
+    "#9A8C7F",
+    "#CACAC7"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 329269
+   }
+  },
+  {
+   "id": "curated-010",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "벤트우드 스탠드 화이트",
+   "subtitle": "밴트우드 원목 스탠드와 화이트 상판",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Gabriel_Beaudry%27s_desk_setup_%28Unsplash%29.jpg/1920px-Gabriel_Beaudry%27s_desk_setup_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 2398
+   },
+   "credit": {
+    "author": "Gabriel Beaudry gbeaudry",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabriel_Beaudry%27s_desk_setup_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-010-p1",
+     "x": 45,
+     "y": 25,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-010-p2",
+     "x": 52,
+     "y": 62,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Monitor Stand",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 280000,
+     "priceBasis": "공식몰 $199 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 모니터 받침대",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EB%B0%9B%EC%B9%A8%EB%8C%80",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-010-p3",
+     "x": 35,
+     "y": 73,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-010-p4",
+     "x": 68,
+     "y": 82,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-010-p5",
+     "x": 13,
+     "y": 57,
+     "match": "similar",
+     "brand": "Harman Kardon",
+     "modelName": "Aura Studio 4",
+     "category": "오디오",
+     "estimatedPriceKrw": 349000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "하만카돈 오라 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%95%98%EB%A7%8C%EC%B9%B4%EB%8F%88%20%EC%98%A4%EB%9D%BC%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+    }
+   ],
+   "palette": [
+    "#EFEFF0",
+    "#0D1013",
+    "#D8D7DB",
+    "#ADA49F",
+    "#645047"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 344952
+   }
+  },
+  {
+   "id": "curated-011",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "다포딜 실버",
+   "subtitle": "수선화와 실버 알루미늄, 맑은 아침광",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Daffodils_on_a_computer_desk_%28Unsplash%29.jpg/1920px-Daffodils_on_a_computer_desk_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1275
+   },
+   "credit": {
+    "author": "William Iven firmbee",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daffodils_on_a_computer_desk_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-011-p1",
+     "x": 50,
+     "y": 35,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-011-p2",
+     "x": 52,
+     "y": 90,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-011-p3",
+     "x": 78,
+     "y": 92,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#DEDBE4",
+    "#F0EFF7",
+    "#081935",
+    "#94A7A5",
+    "#4F7949"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 321482
+   }
+  },
+  {
+   "id": "curated-012",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "베어브릭 화이트 데스크",
+   "subtitle": "화이트 피규어와 iMac · MacBook Pro",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/IMac_and_MacBook.jpg/1920px-IMac_and_MacBook.jpg",
+    "width": 1920,
+    "height": 1193
+   },
+   "credit": {
+    "author": "Patryk Sobczak patryksobczak",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMac_and_MacBook.jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-012-p1",
+     "x": 30,
+     "y": 35,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-012-p2",
+     "x": 75,
+     "y": 62,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "curated-012-p3",
+     "x": 48,
+     "y": 88,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-012-p4",
+     "x": 66,
+     "y": 84,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#ACAAA5",
+    "#0A0D0F",
+    "#29282B",
+    "#817C78",
+    "#EAE9E9"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 312628
+   }
+  },
+  {
+   "id": "curated-013",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "글래스 돔 스피커 데스크",
+   "subtitle": "투명 돔 스피커와 듀얼 맥 워크플로",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/An_office_table_and_computers_%28Unsplash%29.jpg/1920px-An_office_table_and_computers_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Patryk Sobczak patryksobczak",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-013-p1",
+     "x": 40,
+     "y": 50,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-013-p2",
+     "x": 77,
+     "y": 65,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "curated-013-p3",
+     "x": 54,
+     "y": 85,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-013-p4",
+     "x": 67,
+     "y": 80,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-013-p5",
+     "x": 8,
+     "y": 70,
+     "match": "exact",
+     "brand": "Harman Kardon",
+     "modelName": "Aura Studio 4",
+     "category": "오디오",
+     "estimatedPriceKrw": 349000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "하만카돈 오라 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%95%98%EB%A7%8C%EC%B9%B4%EB%8F%88%20%EC%98%A4%EB%9D%BC%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+    }
+   ],
+   "palette": [
+    "#C6C6C4",
+    "#A5A6A4",
+    "#142E3C",
+    "#F0EFF0",
+    "#687075"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 359016
+   }
+  },
+  {
+   "id": "curated-014",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "커튼 라이트 프로파일",
+   "subtitle": "측면 실루엣으로 본 얇은 알루미늄",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Winter_Workspace_2_%28Unsplash%29.jpg/1920px-Winter_Workspace_2_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Norbert Levajsics levajsics",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Workspace_2_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-014-p1",
+     "x": 58,
+     "y": 48,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-014-p2",
+     "x": 33,
+     "y": 79,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-014-p3",
+     "x": 29,
+     "y": 86,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#B4A28B",
+    "#C5B9AA",
+    "#D6D3CE",
+    "#6B573E",
+    "#987D5F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 226517
+   }
+  },
+  {
+   "id": "curated-015",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "윈도우 사이드 실버",
+   "subtitle": "창가 라디에이터 옆 미니멀 상판",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Winter_Workspace_%28Unsplash%29.jpg/1920px-Winter_Workspace_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Norbert Levajsics levajsics",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Workspace_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-015-p1",
+     "x": 47,
+     "y": 30,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-015-p2",
+     "x": 33,
+     "y": 73,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-015-p3",
+     "x": 42,
+     "y": 93,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#A59C8F",
+    "#D6D6D8",
+    "#BFB8B1",
+    "#72655A",
+    "#2C2726"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 330317
+   }
+  },
+  {
+   "id": "curated-016",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "시메트리 화이트 스튜디오",
+   "subtitle": "좌우 대칭 스피커와 원목 스탠드",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_work_station_%28Unsplash%29.jpg/1920px-The_work_station_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Gabriel Beaudry gbeaudry",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_work_station_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-016-p1",
+     "x": 50,
+     "y": 35,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-016-p2",
+     "x": 49,
+     "y": 68,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Monitor Stand",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 280000,
+     "priceBasis": "공식몰 $199 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 모니터 받침대",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EB%B0%9B%EC%B9%A8%EB%8C%80",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-016-p3",
+     "x": 27,
+     "y": 62,
+     "match": "similar",
+     "brand": "Harman Kardon",
+     "modelName": "Aura Studio 4",
+     "category": "오디오",
+     "estimatedPriceKrw": 349000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "하만카돈 오라 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%95%98%EB%A7%8C%EC%B9%B4%EB%8F%88%20%EC%98%A4%EB%9D%BC%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+    },
+    {
+     "id": "curated-016-p4",
+     "x": 32,
+     "y": 72,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    },
+    {
+     "id": "curated-016-p5",
+     "x": 67,
+     "y": 72,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Wool Felt Desk Pad",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 140000,
+     "priceBasis": "공식몰 $100 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 매트",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%A7%A4%ED%8A%B8",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "curated-016-p6",
+     "x": 50,
+     "y": 90,
+     "match": "similar",
+     "brand": "Herman Miller",
+     "modelName": "Eames Molded Plastic Armchair",
+     "category": "체어",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "임스 체어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9E%84%EC%8A%A4%20%EC%B2%B4%EC%96%B4",
+     "officialUrl": "https://www.hermanmiller.com"
+    }
+   ],
+   "palette": [
+    "#FDFDFD",
+    "#F0F0F1",
+    "#D7D5D7",
+    "#0E0C11",
+    "#968F8B"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 139318
+   }
+  },
+  {
+   "id": "curated-017",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "캘린더 월 미니멀",
+   "subtitle": "대형 캘린더 아래 월넛 롱 테이블",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Clean_minimalist_office_%28Unsplash%29.jpg/1920px-Clean_minimalist_office_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1305
+   },
+   "credit": {
+    "author": "Roman Bozhko romanbozhko",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-017-p1",
+     "x": 93,
+     "y": 62,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-017-p2",
+     "x": 87,
+     "y": 80,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-017-p3",
+     "x": 68,
+     "y": 93,
+     "match": "similar",
+     "brand": "Herman Miller",
+     "modelName": "Eames Molded Plastic Armchair",
+     "category": "체어",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "임스 체어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9E%84%EC%8A%A4%20%EC%B2%B4%EC%96%B4",
+     "officialUrl": "https://www.hermanmiller.com"
+    }
+   ],
+   "palette": [
+    "#DEE4E8",
+    "#1A1E1D",
+    "#675B50",
+    "#C3BCB7",
+    "#9E968F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 405389
+   }
+  },
+  {
+   "id": "curated-018",
+   "track": "curated",
+   "mood": "minimal-silver",
+   "title": "듀얼 디스플레이 그린",
+   "subtitle": "iMac과 썬더볼트 디스플레이 L자 배치",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Apple_computer_monitors_desk_%28Unsplash%29.jpg/1920px-Apple_computer_monitors_desk_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Tran Mau Tri Tam tranmautritam",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_computer_monitors_desk_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-018-p1",
+     "x": 15,
+     "y": 60,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-018-p2",
+     "x": 45,
+     "y": 40,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Cinema / Thunderbolt Display (단종)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "후속 Studio Display 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "curated-018-p3",
+     "x": 50,
+     "y": 88,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    }
+   ],
+   "palette": [
+    "#D7DBD7",
+    "#C4C2B7",
+    "#A7A190",
+    "#6E6F5C",
+    "#333F32"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 634226
+   }
+  },
+  {
+   "id": "curated-019",
+   "track": "curated",
+   "mood": "vintage-analog",
+   "title": "세라믹 스피커 쉘프",
+   "subtitle": "도자기 스피커와 월넛 쉘프의 아날로그 온기",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Office_desk_with_computer_and_music_player_%28Unsplash%29.jpg/1920px-Office_desk_with_computer_and_music_player_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Jeff Sheldon ugmonk",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Office_desk_with_computer_and_music_player_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-019-p1",
+     "x": 30,
+     "y": 55,
+     "match": "similar",
+     "brand": "KEF",
+     "modelName": "LSX II 무선 스피커",
+     "category": "오디오",
+     "estimatedPriceKrw": 1790000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "KEF LSX",
+     "kreamUrl": "https://kream.co.kr/search?keyword=KEF%20LSX"
+    },
+    {
+     "id": "curated-019-p2",
+     "x": 55,
+     "y": 35,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-019-p3",
+     "x": 60,
+     "y": 75,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Shelf (Large)",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 420000,
+     "priceBasis": "공식몰 $299 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 데스크 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://grovemade.com"
+    }
+   ],
+   "palette": [
+    "#F2F1F2",
+    "#393132",
+    "#CAC8C6",
+    "#6E6461",
+    "#9D958F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 352082
+   }
+  },
+  {
+   "id": "curated-020",
+   "track": "curated",
+   "mood": "vintage-analog",
+   "title": "니콘 필름 데스크",
+   "subtitle": "오렌지 노트 위 필름 SLR 한 대",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Camera_-_Desk_-_Computer_-_Notepad_-_Life_%28Unsplash%29.jpg/1920px-Camera_-_Desk_-_Computer_-_Notepad_-_Life_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Lilly Rum rumandraisin",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_-_Desk_-_Computer_-_Notepad_-_Life_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-020-p1",
+     "x": 32,
+     "y": 40,
+     "match": "exact",
+     "brand": "Nikon",
+     "modelName": "EM 35mm 필름 SLR",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 250000,
+     "priceBasis": "중고 거래 시세 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "니콘 필름카메라",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8B%88%EC%BD%98%20%ED%95%84%EB%A6%84%EC%B9%B4%EB%A9%94%EB%9D%BC",
+     "deltaQuery": "Nikon",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Nikon"
+    },
+    {
+     "id": "curated-020-p2",
+     "x": 60,
+     "y": 35,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-020-p3",
+     "x": 85,
+     "y": 30,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-020-p4",
+     "x": 25,
+     "y": 15,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    }
+   ],
+   "palette": [
+    "#DAD4CB",
+    "#F0EEE9",
+    "#31231D",
+    "#A99887",
+    "#C24910"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 254992
+   }
+  },
+  {
+   "id": "curated-021",
+   "track": "curated",
+   "mood": "vintage-analog",
+   "title": "라임 램프 레트로 맥",
+   "subtitle": "2000년대 시네마 디스플레이와 라임 램프",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Workspace_%40_Nottingham_Flat.jpg/1920px-Workspace_%40_Nottingham_Flat.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "David Wellbeloved",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_@_Nottingham_Flat.jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-021-p1",
+     "x": 45,
+     "y": 25,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Cinema / Thunderbolt Display (단종)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "후속 Studio Display 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "curated-021-p2",
+     "x": 45,
+     "y": 85,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Apple Keyboard 숫자 키패드 (유선, 단종)",
+     "category": "키보드",
+     "estimatedPriceKrw": 199000,
+     "priceBasis": "후속 Magic Keyboard 숫자 키패드 국내가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-021-p3",
+     "x": 88,
+     "y": 30,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "curated-021-p4",
+     "x": 15,
+     "y": 25,
+     "match": "similar",
+     "brand": "Anglepoise",
+     "modelName": "Type 75 Mini 데스크 램프",
+     "category": "조명",
+     "estimatedPriceKrw": 390000,
+     "priceBasis": "공식몰 £215 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 램프",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%9E%A8%ED%94%84",
+     "officialUrl": "https://www.anglepoise.com"
+    },
+    {
+     "id": "curated-021-p5",
+     "x": 88,
+     "y": 90,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#816C4B",
+    "#858181",
+    "#5E5233",
+    "#DADAE0",
+    "#111112"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 473388
+   }
+  },
+  {
+   "id": "curated-022",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "라이트바 다크 스테이션",
+   "subtitle": "모니터 라이트바와 화이트 컴팩트 키보드",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Desk_setup_dc.jpg/1920px-Desk_setup_dc.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Pea santsbh",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_setup_dc.jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-022-p1",
+     "x": 40,
+     "y": 11,
+     "match": "similar",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    },
+    {
+     "id": "curated-022-p2",
+     "x": 45,
+     "y": 30,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    },
+    {
+     "id": "curated-022-p3",
+     "x": 12,
+     "y": 25,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    },
+    {
+     "id": "curated-022-p4",
+     "x": 55,
+     "y": 55,
+     "match": "similar",
+     "brand": "Keychron",
+     "modelName": "Q3 QMK 텐키리스",
+     "category": "키보드",
+     "estimatedPriceKrw": 279000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "키크론 Q3",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%82%A4%ED%81%AC%EB%A1%A0%20Q3",
+     "switchType": "linear"
+    },
+    {
+     "id": "curated-022-p5",
+     "x": 38,
+     "y": 47,
+     "match": "similar",
+     "brand": "Creative",
+     "modelName": "Pebble Pro 데스크톱 스피커",
+     "category": "오디오",
+     "estimatedPriceKrw": 79000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "크리에이티브 페블",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B8%8C%20%ED%8E%98%EB%B8%94"
+    },
+    {
+     "id": "curated-022-p6",
+     "x": 64,
+     "y": 53,
+     "match": "similar",
+     "brand": "Logitech G",
+     "modelName": "PRO X SUPERLIGHT 2",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 219000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "지슈라 2",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A7%80%EC%8A%88%EB%9D%BC%202"
+    }
+   ],
+   "palette": [
+    "#7F7666",
+    "#3E434C",
+    "#1A1C21",
+    "#B7BAB9",
+    "#1A8AC2"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 732828
+   }
+  },
+  {
+   "id": "curated-023",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "라이트바 스테이션 와이드",
+   "subtitle": "같은 데스크를 한 발 물러서서 본 풀샷",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Desk_setup_dv.jpg/1920px-Desk_setup_dv.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Pea santsbh",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desk_setup_dv.jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-023-p1",
+     "x": 55,
+     "y": 15,
+     "match": "similar",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    },
+    {
+     "id": "curated-023-p2",
+     "x": 45,
+     "y": 28,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    },
+    {
+     "id": "curated-023-p3",
+     "x": 24,
+     "y": 25,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    },
+    {
+     "id": "curated-023-p4",
+     "x": 45,
+     "y": 53,
+     "match": "similar",
+     "brand": "Keychron",
+     "modelName": "Q3 QMK 텐키리스",
+     "category": "키보드",
+     "estimatedPriceKrw": 279000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "키크론 Q3",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%82%A4%ED%81%AC%EB%A1%A0%20Q3",
+     "switchType": "linear"
+    },
+    {
+     "id": "curated-023-p5",
+     "x": 63,
+     "y": 53,
+     "match": "similar",
+     "brand": "Logitech G",
+     "modelName": "PRO X SUPERLIGHT 2",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 219000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "지슈라 2",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A7%80%EC%8A%88%EB%9D%BC%202"
+    }
+   ],
+   "palette": [
+    "#B6B5A6",
+    "#272625",
+    "#827B72",
+    "#52504E",
+    "#789DB0"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 712503
+   }
+  },
+  {
+   "id": "curated-024",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "코드 나이트 듀얼",
+   "subtitle": "레드 월 앞 듀얼 모니터와 원통형 맥 프로",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Coding_workstation_%28Unsplash%29.jpg/1920px-Coding_workstation_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1275
+   },
+   "credit": {
+    "author": "Farzad Nazifi euwars",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coding_workstation_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-024-p1",
+     "x": 30,
+     "y": 35,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    },
+    {
+     "id": "curated-024-p2",
+     "x": 97,
+     "y": 55,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac Pro (Late 2013, 단종)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 600000,
+     "priceBasis": "중고 거래 시세 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥 프로",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%20%ED%94%84%EB%A1%9C",
+     "deltaQuery": "Mac Pro",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20Pro"
+    },
+    {
+     "id": "curated-024-p3",
+     "x": 40,
+     "y": 75,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    },
+    {
+     "id": "curated-024-p4",
+     "x": 33,
+     "y": 70,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-024-p5",
+     "x": 58,
+     "y": 70,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#070B12",
+    "#E0CFCE",
+    "#383940",
+    "#857578",
+    "#DE5266"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 424480
+   }
+  },
+  {
+   "id": "curated-025",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "코르크 드로잉 스테이션",
+   "subtitle": "펜 디스플레이와 화이트 램프, 코르크 상판",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Workspace_%28Unsplash%29.jpg/1920px-Workspace_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Damian Patkowski damianpatkowski",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Workspace_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-025-p1",
+     "x": 52,
+     "y": 40,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "curated-025-p2",
+     "x": 73,
+     "y": 58,
+     "match": "similar",
+     "brand": "Wacom",
+     "modelName": "Cintiq 16 펜 디스플레이",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 799000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "와콤 신티크",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%99%80%EC%BD%A4%20%EC%8B%A0%ED%8B%B0%ED%81%AC",
+     "deltaQuery": "Wacom Cintiq 16",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Wacom%20Cintiq%2016"
+    },
+    {
+     "id": "curated-025-p3",
+     "x": 85,
+     "y": 80,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-025-p4",
+     "x": 95,
+     "y": 62,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-025-p5",
+     "x": 25,
+     "y": 30,
+     "match": "similar",
+     "brand": "Anglepoise",
+     "modelName": "Type 75 Mini 데스크 램프",
+     "category": "조명",
+     "estimatedPriceKrw": 390000,
+     "priceBasis": "공식몰 £215 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 램프",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%9E%A8%ED%94%84",
+     "officialUrl": "https://www.anglepoise.com"
+    }
+   ],
+   "palette": [
+    "#77665B",
+    "#B8947C",
+    "#1A150F",
+    "#4A4037",
+    "#DAD0C8"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 399819
+   }
+  },
+  {
+   "id": "curated-026",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "블랙 탑 리스닝",
+   "subtitle": "블랙 상판 위 헤드폰과 화이트 입력기기",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Black_and_white_computer_desk_%28Unsplash%29.jpg/1920px-Black_and_white_computer_desk_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1539
+   },
+   "credit": {
+    "author": "Oliur Rahman ultralinx",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_and_white_computer_desk_(Unsplash).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-026-p1",
+     "x": 60,
+     "y": 75,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    },
+    {
+     "id": "curated-026-p2",
+     "x": 40,
+     "y": 90,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "curated-026-p3",
+     "x": 85,
+     "y": 55,
+     "match": "similar",
+     "brand": "Sennheiser",
+     "modelName": "HD 25 모니터링 헤드폰",
+     "category": "오디오",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "젠하이저 HD 25",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%A0%ED%95%98%EC%9D%B4%EC%A0%80%20HD%2025",
+     "deltaQuery": "Sennheiser HD 25",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sennheiser%20HD%2025"
+    },
+    {
+     "id": "curated-026-p4",
+     "x": 20,
+     "y": 20,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 1990000,
+     "priceBasis": "현행 후속 iMac 24 (M4) 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아이맥",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EC%9D%B4%EB%A7%A5",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    }
+   ],
+   "palette": [
+    "#C4C8CE",
+    "#D6DAE0",
+    "#4E4D51",
+    "#2B2A30",
+    "#8C8F94"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 189133
+   }
+  },
+  {
+   "id": "curated-027",
+   "track": "curated",
+   "mood": "all-black",
+   "title": "듀얼 델 프로덕션",
+   "subtitle": "델 듀얼 모니터, 웹캠, 에르고 입력장치",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Old_office_setup_%2851381254519%29.jpg/1920px-Old_office_setup_%2851381254519%29.jpg",
+    "width": 1920,
+    "height": 1280
+   },
+   "credit": {
+    "author": "Mack Male from Edmonton, AB, Canada",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_office_setup_(51381254519).jpg"
+   },
+   "pins": [
+    {
+     "id": "curated-027-p1",
+     "x": 25,
+     "y": 40,
+     "match": "exact",
+     "brand": "Dell",
+     "modelName": "UltraSharp 24 (구형 베젤 세대)",
+     "category": "모니터",
+     "estimatedPriceKrw": 399000,
+     "priceBasis": "후속 UltraSharp U2424H 국내가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "델 울트라샤프",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B8%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%EC%83%A4%ED%94%84",
+     "deltaQuery": "Dell UltraSharp U2424H",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Dell%20UltraSharp%20U2424H"
+    },
+    {
+     "id": "curated-027-p2",
+     "x": 37,
+     "y": 16,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "C920 Pro HD 웹캠",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 웹캠",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20%EC%9B%B9%EC%BA%A0"
+    },
+    {
+     "id": "curated-027-p3",
+     "x": 25,
+     "y": 88,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "ERGO K860 스플릿 키보드",
+     "category": "키보드",
+     "estimatedPriceKrw": 159000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 K860",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20K860"
+    },
+    {
+     "id": "curated-027-p4",
+     "x": 60,
+     "y": 88,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "MX Ergo S 트랙볼",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Ergo",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Ergo"
+    },
+    {
+     "id": "curated-027-p5",
+     "x": 85,
+     "y": 85,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    }
+   ],
+   "palette": [
+    "#5E534B",
+    "#E6AE8A",
+    "#8F7865",
+    "#37231E",
+    "#F6F0E9"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 678667
+   }
+  },
+  {
+   "id": "press-028",
+   "track": "press",
+   "mood": "press",
+   "title": "에어론 & 리믹스 데스크",
+   "subtitle": "에어론 체어와 커스텀 카트 데스크",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Home_desk_remix_-_Flickr_-_jm3.jpg/1920px-Home_desk_remix_-_Flickr_-_jm3.jpg",
+    "width": 1920,
+    "height": 2188
+   },
+   "credit": {
+    "author": "jm3 on Flickr from California",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Home_desk_remix_-_Flickr_-_jm3.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-028-p1",
+     "x": 78,
+     "y": 55,
+     "match": "exact",
+     "brand": "Herman Miller",
+     "modelName": "Aeron Chair (Size B)",
+     "category": "체어",
+     "estimatedPriceKrw": 2190000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "허먼밀러 에어론",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%97%88%EB%A8%BC%EB%B0%80%EB%9F%AC%20%EC%97%90%EC%96%B4%EB%A1%A0",
+     "officialUrl": "https://www.hermanmiller.com"
+    },
+    {
+     "id": "press-028-p2",
+     "x": 38,
+     "y": 15,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "Cinema / Thunderbolt Display (단종)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "후속 Studio Display 국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "press-028-p3",
+     "x": 60,
+     "y": 35,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    }
+   ],
+   "palette": [
+    "#100906",
+    "#B9B098",
+    "#E6E0D0",
+    "#8D7F62",
+    "#4A3824"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 887698
+   }
+  },
+  {
+   "id": "press-029",
+   "track": "press",
+   "mood": "press",
+   "title": "에어론 데일리",
+   "subtitle": "홈 오피스 속 클래식 에어론",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aeron_Chair_%284446434022%29.jpg/1920px-Aeron_Chair_%284446434022%29.jpg",
+    "width": 1920,
+    "height": 2560
+   },
+   "credit": {
+    "author": "Robert from Zoetermeer, Netherlands",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeron_Chair_(4446434022).jpg"
+   },
+   "pins": [
+    {
+     "id": "press-029-p1",
+     "x": 40,
+     "y": 40,
+     "match": "exact",
+     "brand": "Herman Miller",
+     "modelName": "Aeron Chair (Size B)",
+     "category": "체어",
+     "estimatedPriceKrw": 2190000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "허먼밀러 에어론",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%97%88%EB%A8%BC%EB%B0%80%EB%9F%AC%20%EC%97%90%EC%96%B4%EB%A1%A0",
+     "officialUrl": "https://www.hermanmiller.com"
+    },
+    {
+     "id": "press-029-p2",
+     "x": 78,
+     "y": 5,
+     "match": "similar",
+     "brand": "Dell",
+     "modelName": "UltraSharp 24 (구형 베젤 세대)",
+     "category": "모니터",
+     "estimatedPriceKrw": 399000,
+     "priceBasis": "후속 UltraSharp U2424H 국내가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "델 울트라샤프",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B8%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%EC%83%A4%ED%94%84",
+     "deltaQuery": "Dell UltraSharp U2424H",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Dell%20UltraSharp%20U2424H"
+    }
+   ],
+   "palette": [
+    "#645E56",
+    "#C8D0D6",
+    "#A5A8A7",
+    "#8A8072",
+    "#1F211C"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 1455568
+   }
+  },
+  {
+   "id": "press-030",
+   "track": "press",
+   "mood": "press",
+   "title": "포켓 오퍼레이터 세션",
+   "subtitle": "PO-12와 HD 25, 붉은 조명",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Teenage_Engineering_Pocket_Operator_PO-12_with_Sennheiser_HD_25_headphone_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_%282016-01-12_03.08.21_by_Rafa%C3%ABl_Reverdy-Carrasco_%40Flickr_47260696451%29.jpg/1920px-thumbnail.jpg",
+    "width": 1920,
+    "height": 1080
+   },
+   "credit": {
+    "author": "Rafaël Reverdy-Carrasco from Bagnols-sur-Cèze, France",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_Pocket_Operator_PO-12_with_Sennheiser_HD_25_headphone_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_(2016-01-12_03.08.21_by_Rafa%C3%ABl_Reverdy-Carrasco_@Flickr_47260696451).jpg"
+   },
+   "pins": [
+    {
+     "id": "press-030-p1",
+     "x": 30,
+     "y": 60,
+     "match": "exact",
+     "brand": "Teenage Engineering",
+     "modelName": "PO-12 rhythm",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 129000,
+     "priceBasis": "공식몰 $89 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "포켓 오퍼레이터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%8F%AC%EC%BC%93%20%EC%98%A4%ED%8D%BC%EB%A0%88%EC%9D%B4%ED%84%B0",
+     "officialUrl": "https://teenage.engineering"
+    },
+    {
+     "id": "press-030-p2",
+     "x": 75,
+     "y": 30,
+     "match": "exact",
+     "brand": "Sennheiser",
+     "modelName": "HD 25 모니터링 헤드폰",
+     "category": "오디오",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "젠하이저 HD 25",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%A0%ED%95%98%EC%9D%B4%EC%A0%80%20HD%2025",
+     "deltaQuery": "Sennheiser HD 25",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sennheiser%20HD%2025"
+    }
+   ],
+   "palette": [
+    "#130808",
+    "#4E1A15",
+    "#684051",
+    "#A07EA1",
+    "#9C190F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 513615
+   }
+  },
+  {
+   "id": "press-031",
+   "track": "press",
+   "mood": "press",
+   "title": "OP-1 거실 잼",
+   "subtitle": "OP-1과 포켓 오퍼레이터, 붐박스",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/DiamondBoxx_BT_speaker%2C_Teenage_Engineering_OP-1_%26_Pocket_Operators%2C_Sennheiser_HD_25_headphone%2C_Korg_mini_kaoss_pad_2S_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_%282016-06-19_14.19.06_by_Rafa%C3%ABl_Reverdy-Carrasco_%40Flickr_34589958570%29.jpg/1920px-thumbnail.jpg",
+    "width": 1920,
+    "height": 1278
+   },
+   "credit": {
+    "author": "Rafaël Reverdy-Carrasco from Bagnols-sur-Cèze, France",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DiamondBoxx_BT_speaker,_Teenage_Engineering_OP-1_%26_Pocket_Operators,_Sennheiser_HD_25_headphone,_Korg_mini_kaoss_pad_2S_-_Rafa%C3%ABl_Reverdy-Carrasco%27s_musique_maison_(2016-06-19_14.19.06_by_Rafa%C3%ABl_Reverdy-Carrasco_@Flickr_34589958570).jpg"
+   },
+   "pins": [
+    {
+     "id": "press-031-p1",
+     "x": 45,
+     "y": 60,
+     "match": "exact",
+     "brand": "Teenage Engineering",
+     "modelName": "OP-1 field",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 2790000,
+     "priceBasis": "공식몰 $1,999 환산 (사진 속 1세대 후속)",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "틴에이지 엔지니어링",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%8B%B4%EC%97%90%EC%9D%B4%EC%A7%80%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81",
+     "officialUrl": "https://teenage.engineering"
+    },
+    {
+     "id": "press-031-p2",
+     "x": 22,
+     "y": 85,
+     "match": "exact",
+     "brand": "Teenage Engineering",
+     "modelName": "PO-12 rhythm",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 129000,
+     "priceBasis": "공식몰 $89 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "포켓 오퍼레이터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%8F%AC%EC%BC%93%20%EC%98%A4%ED%8D%BC%EB%A0%88%EC%9D%B4%ED%84%B0",
+     "officialUrl": "https://teenage.engineering"
+    },
+    {
+     "id": "press-031-p3",
+     "x": 63,
+     "y": 50,
+     "match": "exact",
+     "brand": "Sennheiser",
+     "modelName": "HD 25 모니터링 헤드폰",
+     "category": "오디오",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "젠하이저 HD 25",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%A0%ED%95%98%EC%9D%B4%EC%A0%80%20HD%2025",
+     "deltaQuery": "Sennheiser HD 25",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sennheiser%20HD%2025"
+    }
+   ],
+   "palette": [
+    "#301709",
+    "#863219",
+    "#F7D6C1",
+    "#C96E31",
+    "#E4A469"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 740100
+   }
+  },
+  {
+   "id": "press-032",
+   "track": "press",
+   "mood": "press",
+   "title": "OP-1 스튜디오 컷",
+   "subtitle": "무대 위의 OP-1 신시사이저",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg/1920px-Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "1904.CC",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1_Synthesizer_at_SMEM_Playroom.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-032-p1",
+     "x": 55,
+     "y": 55,
+     "match": "exact",
+     "brand": "Teenage Engineering",
+     "modelName": "OP-1 field",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 2790000,
+     "priceBasis": "공식몰 $1,999 환산 (사진 속 1세대 후속)",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "틴에이지 엔지니어링",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%8B%B4%EC%97%90%EC%9D%B4%EC%A7%80%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81",
+     "officialUrl": "https://teenage.engineering"
+    }
+   ],
+   "palette": [
+    "#252221",
+    "#C2C2C4",
+    "#E0BF8E",
+    "#A18A6D",
+    "#534A42"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 602675
+   }
+  },
+  {
+   "id": "press-033",
+   "track": "press",
+   "mood": "press",
+   "title": "606 유니버설 쉘빙",
+   "subtitle": "디터 람스의 모듈러 선반 시스템",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/606-Universal-Shelving-System.jpg/1920px-606-Universal-Shelving-System.jpg",
+    "width": 1920,
+    "height": 1409
+   },
+   "credit": {
+    "author": "Vitsoe at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:606-Universal-Shelving-System.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-033-p1",
+     "x": 50,
+     "y": 40,
+     "match": "exact",
+     "brand": "Vitsœ",
+     "modelName": "606 Universal Shelving System",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 2400000,
+     "priceBasis": "1베이 기본 구성 공식가 환산 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "모듈러 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%AA%A8%EB%93%88%EB%9F%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://www.vitsoe.com"
+    },
+    {
+     "id": "press-033-p2",
+     "x": 30,
+     "y": 75,
+     "match": "exact",
+     "brand": "Vitsœ",
+     "modelName": "606 서랍 캐비닛 모듈",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 1300000,
+     "priceBasis": "공식가 환산 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "모듈러 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%AA%A8%EB%93%88%EB%9F%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://www.vitsoe.com"
+    }
+   ],
+   "palette": [
+    "#F4F4F3",
+    "#E1E1E0",
+    "#CFCDCB",
+    "#A9A6A4",
+    "#666361"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 187084
+   }
+  },
+  {
+   "id": "press-034",
+   "track": "press",
+   "mood": "press",
+   "title": "람스 리빙 컷",
+   "subtitle": "620 체어와 브라운 오디오 시스템",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_%284945811417%29.jpg/1920px-Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_%284945811417%29.jpg",
+    "width": 1920,
+    "height": 2896
+   },
+   "credit": {
+    "author": "tomislav medak",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dieter_Rams_--_Braun_Stereo_System_%26_Vitsoe_Armchair_620_(4945811417).jpg"
+   },
+   "pins": [
+    {
+     "id": "press-034-p1",
+     "x": 30,
+     "y": 25,
+     "match": "exact",
+     "brand": "Vitsœ",
+     "modelName": "620 Chair Programme",
+     "category": "체어",
+     "estimatedPriceKrw": 6000000,
+     "priceBasis": "공식가 환산 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "디자이너 라운지 체어",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%20%EB%9D%BC%EC%9A%B4%EC%A7%80%20%EC%B2%B4%EC%96%B4",
+     "officialUrl": "https://www.vitsoe.com"
+    },
+    {
+     "id": "press-034-p2",
+     "x": 70,
+     "y": 60,
+     "match": "exact",
+     "brand": "Braun",
+     "modelName": "audio 시리즈 하이파이 (디터 람스)",
+     "category": "오디오",
+     "estimatedPriceKrw": 3800000,
+     "priceBasis": "빈티지 컬렉터 거래가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "브라운 빈티지 오디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EB%B9%88%ED%8B%B0%EC%A7%80%20%EC%98%A4%EB%94%94%EC%98%A4",
+     "officialUrl": "https://www.braun-audio.com"
+    }
+   ],
+   "palette": [
+    "#D9AF7C",
+    "#DEBF91",
+    "#CB9159",
+    "#BA753F",
+    "#7B1C11"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 646150
+   }
+  },
+  {
+   "id": "press-035",
+   "track": "press",
+   "mood": "press",
+   "title": "Genelec 8040 클로즈업",
+   "subtitle": "다이캐스트 알루미늄 니어필드 모니터",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Genelec_8040A%27s_at_NPS.jpg/1920px-Genelec_8040A%27s_at_NPS.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Hens Zimmerman",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genelec_8040A%27s_at_NPS.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-035-p1",
+     "x": 50,
+     "y": 50,
+     "match": "exact",
+     "brand": "Genelec",
+     "modelName": "8040B 액티브 스튜디오 모니터 (1통)",
+     "category": "오디오",
+     "estimatedPriceKrw": 1690000,
+     "priceBasis": "국내 정식 유통가 추정 (1통)",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "제네렉 스피커",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%9C%EB%84%A4%EB%A0%89%20%EC%8A%A4%ED%94%BC%EC%BB%A4",
+     "officialUrl": "https://www.genelec.com"
+    }
+   ],
+   "palette": [
+    "#4D3F3E",
+    "#61504E",
+    "#190D10",
+    "#352A2C",
+    "#75707F"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 570905
+   }
+  },
+  {
+   "id": "press-036",
+   "track": "press",
+   "mood": "press",
+   "title": "Genelec 8010 데스크톱",
+   "subtitle": "책상 위 최소 단위 스튜디오 모니터",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Genelec_8010A_Studio_Monitor_Speaker.jpg/1920px-Genelec_8010A_Studio_Monitor_Speaker.jpg",
+    "width": 1920,
+    "height": 2480
+   },
+   "credit": {
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genelec_8010A_Studio_Monitor_Speaker.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-036-p1",
+     "x": 50,
+     "y": 50,
+     "match": "exact",
+     "brand": "Genelec",
+     "modelName": "8010A 액티브 스튜디오 모니터 (1통)",
+     "category": "오디오",
+     "estimatedPriceKrw": 520000,
+     "priceBasis": "국내 정식 유통가 추정 (1통)",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "제네렉 스피커",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%A0%9C%EB%84%A4%EB%A0%89%20%EC%8A%A4%ED%94%BC%EC%BB%A4",
+     "officialUrl": "https://www.genelec.com"
+    }
+   ],
+   "palette": [
+    "#B0AD8E",
+    "#3E3E33",
+    "#161611",
+    "#7C8177",
+    "#EDC065"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 554580
+   }
+  },
+  {
+   "id": "press-037",
+   "track": "press",
+   "mood": "press",
+   "title": "브라운 SK 4",
+   "subtitle": "백설공주의 관, 1956년 오디오 디자인",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Braun_SK_4.1.jpg/1920px-Braun_SK_4.1.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "With Associates",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Braun_SK_4.1.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-037-p1",
+     "x": 50,
+     "y": 50,
+     "match": "exact",
+     "brand": "Braun",
+     "modelName": "SK 4 라디오-포노 (1956)",
+     "category": "오디오",
+     "estimatedPriceKrw": 4500000,
+     "priceBasis": "빈티지 컬렉터 거래가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "브라운 빈티지 오디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B8%8C%EB%9D%BC%EC%9A%B4%20%EB%B9%88%ED%8B%B0%EC%A7%80%20%EC%98%A4%EB%94%94%EC%98%A4",
+     "officialUrl": "https://www.braun-audio.com"
+    }
+   ],
+   "palette": [
+    "#7D6F64",
+    "#5B504A",
+    "#928275",
+    "#3F342F",
+    "#C0B1A8"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 467532
+   }
+  },
+  {
+   "id": "press-038",
+   "track": "press",
+   "mood": "press",
+   "title": "라이카 M6",
+   "subtitle": "레인지파인더 아이콘, 블랙 크롬",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leica_M6.jpg/1920px-Leica_M6.jpg",
+    "width": 1920,
+    "height": 1372
+   },
+   "credit": {
+    "author": "Noqqe",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leica_M6.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-038-p1",
+     "x": 50,
+     "y": 45,
+     "match": "exact",
+     "brand": "Leica",
+     "modelName": "M6 (2022 재발매)",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 7450000,
+     "priceBasis": "국내 출고가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "라이카 M6",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%9D%BC%EC%9D%B4%EC%B9%B4%20M6",
+     "deltaQuery": "Leica M6",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Leica%20M6"
+    }
+   ],
+   "palette": [
+    "#131113",
+    "#181A1E",
+    "#09080A",
+    "#3E372F",
+    "#95724C"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 387846
+   }
+  },
+  {
+   "id": "press-039",
+   "track": "press",
+   "mood": "press",
+   "title": "HHKB Professional 2 · 화이트",
+   "subtitle": "무각인 감성의 60% 정전용량 무접점",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Happy_Hacking_Keyboard_Professional_2.jpg/1920px-Happy_Hacking_Keyboard_Professional_2.jpg",
+    "width": 1920,
+    "height": 1031
+   },
+   "credit": {
+    "author": "Aon fi",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Happy_Hacking_Keyboard_Professional_2.jpg"
+   },
+   "pins": [
+    {
+     "id": "press-039-p1",
+     "x": 50,
+     "y": 50,
+     "match": "exact",
+     "brand": "HHKB",
+     "modelName": "Professional 2 (단종)",
+     "category": "키보드",
+     "estimatedPriceKrw": 279000,
+     "priceBasis": "후속 Professional Classic 국내가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "HHKB",
+     "kreamUrl": "https://kream.co.kr/search?keyword=HHKB",
+     "switchType": "topre"
+    }
+   ],
+   "palette": [
+    "#C1C0BF",
+    "#933105",
+    "#A7A3A0",
+    "#7F776F",
+    "#AD5012"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 266484
+   }
+  },
+  {
+   "id": "press-040",
+   "track": "press",
+   "mood": "press",
+   "title": "HHKB Professional 2 · 차콜",
+   "subtitle": "이젤 위 블랙 HHKB",
+   "media": {
+    "kind": "image",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2018_Bay_Area_Mechanical_Keyboard_Meetup_%2845034409185%29.jpg/1920px-2018_Bay_Area_Mechanical_Keyboard_Meetup_%2845034409185%29.jpg",
+    "width": 1920,
+    "height": 1440
+   },
+   "credit": {
+    "author": "Patrick Breen",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Bay_Area_Mechanical_Keyboard_Meetup_(45034409185).jpg"
+   },
+   "pins": [
+    {
+     "id": "press-040-p1",
+     "x": 55,
+     "y": 50,
+     "match": "exact",
+     "brand": "HHKB",
+     "modelName": "Professional 2 (단종)",
+     "category": "키보드",
+     "estimatedPriceKrw": 279000,
+     "priceBasis": "후속 Professional Classic 국내가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "HHKB",
+     "kreamUrl": "https://kream.co.kr/search?keyword=HHKB",
+     "switchType": "topre"
+    }
+   ],
+   "palette": [
+    "#3E3C3F",
+    "#DFD6CC",
+    "#211E1D",
+    "#625955",
+    "#B6A18D"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 431232
+   }
+  },
+  {
+   "id": "video-001",
+   "track": "video",
+   "mood": "video",
+   "title": "2026 드림 데스크 셋업 투어",
+   "subtitle": "3대 컴퓨터를 한 상판에 — 하드우드 스탠딩 데스크",
+   "media": {
+    "kind": "youtube",
+    "videoId": "S2viopaADmA",
+    "startSec": 36,
+    "endSec": 665,
+    "src": "https://i.ytimg.com/vi/S2viopaADmA/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "My Dream Desk Setup Tour 2026 | Hexcal Studio Plus"
+   },
+   "credit": {
+    "author": "Josh Eslami ",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=S2viopaADmA"
+   },
+   "pins": [
+    {
+     "id": "video-001-p1",
+     "atSec": 81,
+     "match": "exact",
+     "brand": "ASUS",
+     "modelName": "ROG Swift OLED PG32UCDM",
+     "category": "모니터",
+     "estimatedPriceKrw": 1690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "ASUS ROG OLED 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=ASUS%20ROG%20OLED%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "ASUS PG32UCDM",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=ASUS%20PG32UCDM"
+    },
+    {
+     "id": "video-001-p2",
+     "atSec": 167,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac mini (M4 Pro)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥 미니",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%20%EB%AF%B8%EB%8B%88",
+     "deltaQuery": "Mac mini M4 Pro",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20mini%20M4%20Pro"
+    },
+    {
+     "id": "video-001-p3",
+     "atSec": 440,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Master 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
+    },
+    {
+     "id": "video-001-p4",
+     "atSec": 557,
+     "match": "exact",
+     "brand": "Shure",
+     "modelName": "SM7B 다이내믹 마이크",
+     "category": "오디오",
+     "estimatedPriceKrw": 549000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "슈어 SM7B",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%8A%88%EC%96%B4%20SM7B"
+    },
+    {
+     "id": "video-001-p5",
+     "atSec": 557,
+     "match": "exact",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 2",
+     "category": "조명",
+     "estimatedPriceKrw": 289000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    },
+    {
+     "id": "video-001-p6",
+     "atSec": 665,
+     "match": "exact",
+     "brand": "Sony",
+     "modelName": "α6700 바디",
+     "category": "카메라·기어",
+     "estimatedPriceKrw": 1890000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "소니 a6700",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%86%8C%EB%8B%88%20a6700",
+     "deltaQuery": "Sony a6700",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20a6700"
+    }
+   ],
+   "palette": [
+    "#11120F",
+    "#433123",
+    "#665C5A",
+    "#AD8765",
+    "#BEC4CE"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 242171
+   }
+  },
+  {
+   "id": "video-002",
+   "track": "video",
+   "mood": "video",
+   "title": "프로덕티비티 데스크 셋업 투어 2025",
+   "subtitle": "스튜디오 디스플레이 + 무각 HHKB의 집중형 데스크",
+   "media": {
+    "kind": "youtube",
+    "videoId": "vIhgK26nDY8",
+    "startSec": 0,
+    "endSec": 180,
+    "src": "https://i.ytimg.com/vi/vIhgK26nDY8/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "productivity desk setup tour 2025"
+   },
+   "credit": {
+    "author": "Reysu",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=vIhgK26nDY8"
+   },
+   "pins": [
+    {
+     "id": "video-002-p1",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-002-p2",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "video-002-p3",
+     "atSec": null,
+     "match": "exact",
+     "brand": "HHKB",
+     "modelName": "Professional Classic 무각",
+     "category": "키보드",
+     "estimatedPriceKrw": 289000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "HHKB",
+     "kreamUrl": "https://kream.co.kr/search?keyword=HHKB",
+     "switchType": "topre"
+    },
+    {
+     "id": "video-002-p4",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Master 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
+    },
+    {
+     "id": "video-002-p5",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Trackpad",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 159000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 트랙패드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%8A%B8%EB%9E%99%ED%8C%A8%EB%93%9C"
+    }
+   ],
+   "palette": [
+    "#141717",
+    "#3E3E38",
+    "#696659",
+    "#958E83",
+    "#CBC6C2"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 245041
+   }
+  },
+  {
+   "id": "video-003",
+   "track": "video",
+   "mood": "video",
+   "title": "건축가의 클린 Mac/PC 하이브리드 데스크",
+   "subtitle": "Studio Display 한 대로 맥과 PC를 오가는 구성",
+   "media": {
+    "kind": "youtube",
+    "videoId": "TMumaHBl8P8",
+    "startSec": 74,
+    "endSec": 321,
+    "src": "https://i.ytimg.com/vi/TMumaHBl8P8/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "Architect's Clean & Minimal Mac/PC Hybrid Desk Setup"
+   },
+   "credit": {
+    "author": "Daniel Titchener",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=TMumaHBl8P8"
+   },
+   "pins": [
+    {
+     "id": "video-003-p1",
+     "atSec": 133,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "video-003-p2",
+     "atSec": 166,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-003-p3",
+     "atSec": 259,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Keys Mini",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Keys Mini",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Keys%20Mini"
+    },
+    {
+     "id": "video-003-p4",
+     "atSec": 259,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Anywhere 3S",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 109000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Anywhere 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Anywhere%203S"
+    }
+   ],
+   "palette": [
+    "#BEBDBA",
+    "#8E8D89",
+    "#1F1F20",
+    "#61605F",
+    "#DFDDDB"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 65907
+   }
+  },
+  {
+   "id": "video-004",
+   "track": "video",
+   "mood": "video",
+   "title": "뉴욕 소프트웨어 엔지니어의 타이니 데스크",
+   "subtitle": "에어론, 스튜디오 디스플레이, 비초에 606",
+   "media": {
+    "kind": "youtube",
+    "videoId": "OXA3tmmQJkc",
+    "startSec": 100,
+    "endSec": 390,
+    "src": "https://i.ytimg.com/vi/OXA3tmmQJkc/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "My Tiny Desk Setup in NYC as a Software Engineer | Ft Apple Studio Display"
+   },
+   "credit": {
+    "author": "Brian Ruiz",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=OXA3tmmQJkc"
+   },
+   "pins": [
+    {
+     "id": "video-004-p1",
+     "atSec": 100,
+     "match": "exact",
+     "brand": "Ergonofis",
+     "modelName": "Shift 원목 스탠딩 데스크",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 2300000,
+     "priceBasis": "공식몰 $1,649 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "원목 스탠딩 데스크",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%90%EB%AA%A9%20%EC%8A%A4%ED%83%A0%EB%94%A9%20%EB%8D%B0%EC%8A%A4%ED%81%AC",
+     "officialUrl": "https://ergonofis.com"
+    },
+    {
+     "id": "video-004-p2",
+     "atSec": 150,
+     "match": "exact",
+     "brand": "Herman Miller",
+     "modelName": "Aeron Chair (Size B)",
+     "category": "체어",
+     "estimatedPriceKrw": 2190000,
+     "priceBasis": "국내 공식 리테일가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "허먼밀러 에어론",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%97%88%EB%A8%BC%EB%B0%80%EB%9F%AC%20%EC%97%90%EC%96%B4%EB%A1%A0",
+     "officialUrl": "https://www.hermanmiller.com"
+    },
+    {
+     "id": "video-004-p3",
+     "atSec": 199,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-004-p4",
+     "atSec": 199,
+     "match": "exact",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    },
+    {
+     "id": "video-004-p5",
+     "atSec": 263,
+     "match": "exact",
+     "brand": "Mode Designs",
+     "modelName": "Envoy 65% 커스텀 키보드",
+     "category": "키보드",
+     "estimatedPriceKrw": 330000,
+     "priceBasis": "공식몰 $239 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "커스텀 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%BB%A4%EC%8A%A4%ED%85%80%20%ED%82%A4%EB%B3%B4%EB%93%9C",
+     "officialUrl": "https://modedesigns.com",
+     "switchType": "linear"
+    },
+    {
+     "id": "video-004-p6",
+     "atSec": 546,
+     "match": "exact",
+     "brand": "Vitsœ",
+     "modelName": "606 Universal Shelving System",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 2400000,
+     "priceBasis": "1베이 기본 구성 공식가 환산 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "모듈러 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%AA%A8%EB%93%88%EB%9F%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://www.vitsoe.com"
+    }
+   ],
+   "palette": [
+    "#C8C7C6",
+    "#A4A5A8",
+    "#ECEBEB",
+    "#706B69",
+    "#2A2929"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 94447
+   }
+  },
+  {
+   "id": "video-005",
+   "track": "video",
+   "mood": "video",
+   "title": "데스크 쉘프 비교: Grovemade vs BALOLO",
+   "subtitle": "월넛 데스크테리어 양대 브랜드 실사용 비교",
+   "media": {
+    "kind": "youtube",
+    "videoId": "chlr0JJu5QA",
+    "startSec": 69,
+    "endSec": 231,
+    "src": "https://i.ytimg.com/vi/chlr0JJu5QA/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "The ULTIMATE Desk Shelf: Grovemade vs BALOLO"
+   },
+   "credit": {
+    "author": "Mattia Di Lisio",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=chlr0JJu5QA"
+   },
+   "pins": [
+    {
+     "id": "video-005-p1",
+     "atSec": 69,
+     "match": "exact",
+     "brand": "BALOLO",
+     "modelName": "Setup Cockpit 원목 모니터 스탠드",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 480000,
+     "priceBasis": "공식몰 €329 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "원목 모니터 스탠드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%90%EB%AA%A9%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EC%8A%A4%ED%83%A0%EB%93%9C",
+     "officialUrl": "https://www.balolo.de"
+    },
+    {
+     "id": "video-005-p2",
+     "atSec": 69,
+     "match": "exact",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Shelf (Large)",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 420000,
+     "priceBasis": "공식몰 $299 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 데스크 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://grovemade.com"
+    }
+   ],
+   "palette": [
+    "#16191D",
+    "#624131",
+    "#2A2B2F",
+    "#E1E6E9",
+    "#A67C60"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 109935
+   }
+  },
+  {
+   "id": "video-006",
+   "track": "video",
+   "mood": "video",
+   "title": "미니멀 & 코지 Mac Studio 셋업 투어",
+   "subtitle": "RGB 없이 정돈된 맥 스튜디오 데스크",
+   "media": {
+    "kind": "youtube",
+    "videoId": "3sgHKw-_ndk",
+    "startSec": 153,
+    "endSec": 393,
+    "src": "https://i.ytimg.com/vi/3sgHKw-_ndk/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "My Minimal & Cozy Mac Studio Productivity Setup Tour | Desk Accessories & Lighting Tips For 2022"
+   },
+   "credit": {
+    "author": "patrick 2masso",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=3sgHKw-_ndk"
+   },
+   "pins": [
+    {
+     "id": "video-006-p1",
+     "atSec": 153,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac Studio (M4 Max)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 3290000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+     "deltaQuery": "Mac Studio M4 Max",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20Studio%20M4%20Max"
+    },
+    {
+     "id": "video-006-p2",
+     "atSec": 153,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-006-p3",
+     "atSec": 261,
+     "match": "exact",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Shelf (Large)",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 420000,
+     "priceBasis": "공식몰 $299 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 데스크 선반",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EC%84%A0%EB%B0%98",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "video-006-p4",
+     "atSec": 297,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Keys Mini",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Keys Mini",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Keys%20Mini"
+    },
+    {
+     "id": "video-006-p5",
+     "atSec": 153,
+     "match": "exact",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94"
+    }
+   ],
+   "palette": [
+    "#EBECEA",
+    "#C99174",
+    "#262118",
+    "#A96044",
+    "#DAC7AF"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 126601
+   }
+  },
+  {
+   "id": "video-007",
+   "track": "video",
+   "mood": "video",
+   "title": "5년에 걸쳐 완성한 드림 데스크",
+   "subtitle": "Grovemade 풀세트와 Mac Studio M4 Max",
+   "media": {
+    "kind": "youtube",
+    "videoId": "40YX7Jes0gI",
+    "startSec": 120,
+    "endSec": 600,
+    "src": "https://i.ytimg.com/vi/40YX7Jes0gI/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "I Spent 5 Years Building My Dream Desk Setup"
+   },
+   "credit": {
+    "author": "Austin Brady",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=40YX7Jes0gI"
+   },
+   "pins": [
+    {
+     "id": "video-007-p1",
+     "atSec": 120,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-007-p2",
+     "atSec": 177,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac Studio (M4 Max)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 3290000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+     "deltaQuery": "Mac Studio M4 Max",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20Studio%20M4%20Max"
+    },
+    {
+     "id": "video-007-p3",
+     "atSec": 337,
+     "match": "exact",
+     "brand": "Grovemade",
+     "modelName": "Walnut Monitor Stand",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 280000,
+     "priceBasis": "공식몰 $199 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "월넛 모니터 받침대",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9B%94%EB%84%9B%20%EB%AA%A8%EB%8B%88%ED%84%B0%20%EB%B0%9B%EC%B9%A8%EB%8C%80",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "video-007-p4",
+     "atSec": 372,
+     "match": "exact",
+     "brand": "Grovemade",
+     "modelName": "Walnut Desk Tray",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 125000,
+     "priceBasis": "공식몰 $89 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 트레이",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%ED%8A%B8%EB%A0%88%EC%9D%B4",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "video-007-p5",
+     "atSec": 393,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "video-007-p6",
+     "atSec": 422,
+     "match": "exact",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Master 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
+    },
+    {
+     "id": "video-007-p7",
+     "atSec": 453,
+     "match": "exact",
+     "brand": "Grovemade",
+     "modelName": "Wool Felt Desk Pad",
+     "category": "데스크·선반",
+     "estimatedPriceKrw": 140000,
+     "priceBasis": "공식몰 $100 환산",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "데스크 매트",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%A7%A4%ED%8A%B8",
+     "officialUrl": "https://grovemade.com"
+    },
+    {
+     "id": "video-007-p8",
+     "atSec": 477,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "AirPods Max (USB-C)",
+     "category": "오디오",
+     "estimatedPriceKrw": 769000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "에어팟 맥스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%97%90%EC%96%B4%ED%8C%9F%20%EB%A7%A5%EC%8A%A4",
+     "deltaQuery": "AirPods Max",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=AirPods%20Max"
+    }
+   ],
+   "palette": [
+    "#232423",
+    "#5B4D44",
+    "#B4A496",
+    "#D3D5D3",
+    "#9D735D"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 178016
+   }
+  },
+  {
+   "id": "video-008",
+   "track": "video",
+   "mood": "video",
+   "title": "Mac Studio & Studio Display 데스크 투어",
+   "subtitle": "콘텐츠 크리에이터의 맥 스튜디오 워크스테이션",
+   "media": {
+    "kind": "youtube",
+    "videoId": "sIrDSJmETN8",
+    "startSec": 0,
+    "endSec": 180,
+    "src": "https://i.ytimg.com/vi/sIrDSJmETN8/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720,
+    "oembedTitle": "My Mac Studio & Studio Display Desk Setup Tour | Desk Accessories & Productivity Tips for 2022"
+   },
+   "credit": {
+    "author": "Matthew O'Brien",
+    "license": "YouTube 표준 라이선스 · 공식 임베드",
+    "sourceUrl": "https://www.youtube.com/watch?v=sIrDSJmETN8"
+   },
+   "pins": [
+    {
+     "id": "video-008-p1",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac Studio (M4 Max)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 3290000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥 스튜디오",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+     "deltaQuery": "Mac Studio M4 Max",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20Studio%20M4%20Max"
+    },
+    {
+     "id": "video-008-p2",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "estimatedPriceKrw": 2090000,
+     "priceBasis": "국내 공식 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "Apple Studio Display",
+     "kreamUrl": "https://kream.co.kr/search?keyword=Apple%20Studio%20Display",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "video-008-p3",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "video-008-p4",
+     "atSec": null,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Trackpad",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 159000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 트랙패드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%8A%B8%EB%9E%99%ED%8C%A8%EB%93%9C"
+    }
+   ],
+   "palette": [
+    "#181615",
+    "#423732",
+    "#934E1F",
+    "#787065",
+    "#C1AF97"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 150345
+   }
+  }
+ ]
+}
