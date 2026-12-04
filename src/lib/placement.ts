@@ -8,9 +8,9 @@ export type VSide = 'top' | 'bottom';
 export type HAlign = 'left' | 'right';
 export interface Placement { v: VSide; h: HAlign; left: number; top: number }
 
-export const TAG_W = 236;
-export const GAP = 8; // IKEA tag ↔ dot distance
-export const MARGIN = 8; // minimum distance to the viewport edge
+export const TAG_W = 268;
+export const GAP = 10; // pin ↔ capsule distance (covered by transparent hover bridge)
+export const MARGIN = 10; // minimum distance to the viewport edge
 
 const clamp = (v: number, min: number, max: number) => Math.min(Math.max(v, min), Math.max(min, max));
 

@@ -2,8 +2,8 @@
 
 import type { Rect } from '@/lib/placement';
 
-// IKEA shoppable-image dot, dark-glass edition (docs/live-design-tokens.md §2):
-// 44px transparent hit box › 26px frosted ring › 7px white core. No numbers.
+// Apple visionOS optical crystal hotspot node:
+// 44px transparent hit box › 28px frosted crystal ring › 6px luminous core (inverts on active).
 interface Props {
   x: number;
   y: number;
@@ -27,6 +27,8 @@ export default function Hotspot({ x, y, label, state, revealOnGroupHover, onEnte
       ? 'pointer-events-none opacity-0 group-hover:pointer-events-auto group-hover:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100'
       : 'pointer-events-auto'
     : 'pointer-events-auto';
+  const ringState = state === 'active' ? 'is-active' : state === 'dim' ? 'is-dim' : '';
+
   return (
     <button
       type="button"
@@ -41,8 +43,8 @@ export default function Hotspot({ x, y, label, state, revealOnGroupHover, onEnte
       className={`hotspot absolute grid size-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full ${vis} ${state === 'dim' ? 'opacity-[0.22]' : ''}`}
       style={{ left: `${x}%`, top: `${y}%` }}
     >
-      <span className={`hotspot-ring grid size-[26px] place-items-center rounded-full ${state === 'active' ? 'is-active' : ''}`}>
-        <span className="hotspot-core block size-[7px] rounded-full bg-white" />
+      <span className={`hotspot-ring grid size-[28px] place-items-center rounded-full ${ringState}`}>
+        <span className="hotspot-core block size-[6px] rounded-full" />
       </span>
     </button>
   );

@@ -9,7 +9,7 @@ import { renderRecipeCard } from '@/lib/recipeCard';
 import Hotspot from './Hotspot';
 import GearTag from './GearTag';
 import PaletteBar from './PaletteBar';
-import { CategoryIcon, IconArrowUpRight, IconBookmark, IconChevronLeft, IconChevronRight, IconClose, IconDownload, IconNote } from './icons';
+import { IconArrowUpRight, IconBookmark, IconChevronLeft, IconChevronRight, IconClose, IconDownload, IconNote } from './icons';
 
 interface Props {
   setup: Setup;
@@ -190,40 +190,43 @@ export default function SetupDetailModal({ setup, saved, onToggleSave, onClose, 
             <h3 className="mt-8 text-[13px] font-semibold text-ink-meta">
               태그 상품 <span className="tnum">({setup.pins.length})</span>
             </h3>
-            <ul ref={listRef} className="mt-1 divide-y divide-white/[0.06]" data-testid="gear-list">
+            <ul ref={listRef} className="mt-2 divide-y divide-white/[0.06]" data-testid="gear-list">
               {setup.pins.map((p) => {
                 const on = activeId === p.id;
                 return (
-                  <li key={p.id} data-pin={p.id} onMouseEnter={() => { setTag(null); setHoverPin(p.id); }} onMouseLeave={() => setHoverPin(null)}>
-                    <div className={`relative -mx-2 flex cursor-pointer items-center gap-3 rounded-[10px] px-2 py-3.5 transition-colors duration-150 [transition-timing-function:var(--ease-out-quint)] hover:bg-white/[0.04] ${on ? 'bg-white/[0.04]' : ''}`}>
-                      <span className="grid size-11 shrink-0 place-items-center rounded-[8px] bg-white/[0.06] text-ink-soft">
-                        <CategoryIcon category={p.category} size={20} />
-                      </span>
+                  <li key={p.id} data-pin={p.id} className="py-1 first:pt-0" onMouseEnter={() => { setTag(null); setHoverPin(p.id); }} onMouseLeave={() => setHoverPin(null)}>
+                    <div
+                      className={`group/row relative -mx-2.5 flex cursor-pointer items-center gap-3 rounded-[14px] px-3 py-3 transition-[background-color,box-shadow] duration-200 [transition-timing-function:var(--ease-ios-glide)] hover:bg-white/[0.055] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] ${
+                        on ? 'bg-white/[0.055] shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]' : ''
+                      }`}
+                    >
                       <span className="min-w-0 flex-1">
-                        <span className="flex items-center gap-1.5 text-[12px] font-bold leading-4 text-white">
+                        <span className="flex items-center gap-1.5 text-[11px] font-medium leading-[14px] tracking-[0.02em] text-white/55">
                           <span className="truncate">{p.brand}</span>
-                          {p.catalogType === 'brand_expansion' && <span aria-label="입점 제안 브랜드" className="size-[5px] shrink-0 rounded-full bg-walnut" />}
+                          {p.catalogType === 'brand_expansion' && <span aria-label="입점 제안 브랜드" className="size-[5px] shrink-0 rounded-full bg-[#E5A93B]" />}
+                          <span aria-hidden className="text-white/25">·</span>
+                          <span className="shrink-0 text-white/40">{p.category}</span>
                         </span>
-                        <span className="mt-0.5 block truncate text-[13px] leading-[18px] text-ink-meta">{p.modelName}</span>
-                        <span className="tnum mt-0.5 block text-[13px] font-semibold leading-[18px] text-ink">{formatKrw(p.estimatedPriceKrw)}</span>
+                        <span className="mt-0.5 block truncate text-[13.5px] font-semibold leading-[1.3] tracking-[-0.015em] text-white">{p.modelName}</span>
+                        <span className="tnum mt-0.5 block text-[12.5px] font-medium leading-[16px] text-white/80">{formatKrw(p.estimatedPriceKrw)}</span>
                       </span>
                       {(p.category === '키보드' || p.deltaUrl) && (
                         <span className="relative z-10 flex shrink-0 items-center gap-2">
                           {p.category === '키보드' && (
-                            <button type="button" onClick={() => playDemo(p.switchType ?? 'topre')} aria-label={`${p.brand} ${p.modelName} 타건음 듣기`} className="inline-flex h-7 items-center gap-1 rounded-full border border-line px-2.5 text-[12px] text-ink-meta transition-colors hover:border-line-hover hover:text-ink">
+                            <button type="button" onClick={() => playDemo(p.switchType ?? 'topre')} aria-label={`${p.brand} ${p.modelName} 타건음 듣기`} className="inline-flex h-7 items-center gap-1 rounded-full border border-white/[0.12] bg-white/[0.04] px-2.5 text-[11.5px] font-medium text-white/75 transition-colors hover:border-white/25 hover:text-white">
                               <IconNote size={12} /> 타건음
                             </button>
                           )}
                           {p.deltaUrl && (
-                            <a href={p.deltaUrl} target="_blank" rel="noopener noreferrer" className="text-[12px] text-ink-muted underline-offset-2 transition-colors hover:text-ink hover:underline">
+                            <a href={p.deltaUrl} target="_blank" rel="noopener noreferrer" className="text-[11.5px] text-white/45 underline-offset-2 transition-colors hover:text-white hover:underline">
                               스펙 비교
                             </a>
                           )}
                         </span>
                       )}
                       {/* stretched link: the whole row opens KREAM */}
-                      <a href={p.kreamUrl} target="_blank" rel="noopener noreferrer" aria-label={`${p.brand} ${p.modelName} KREAM에서 보기`} className="shrink-0 text-ink-muted transition-colors after:absolute after:inset-0 after:rounded-[10px] after:content-[''] hover:text-ink">
-                        <IconArrowUpRight size={16} />
+                      <a href={p.kreamUrl} target="_blank" rel="noopener noreferrer" aria-label={`${p.brand} ${p.modelName} KREAM에서 보기`} className="grid size-7 shrink-0 place-items-center rounded-full bg-white/[0.08] text-white/75 transition-all duration-200 [transition-timing-function:var(--ease-ios-glide)] after:absolute after:inset-0 after:rounded-[14px] after:content-[''] group-hover/row:bg-white group-hover/row:text-[#09090B]">
+                        <IconArrowUpRight size={12} />
                       </a>
                     </div>
                   </li>

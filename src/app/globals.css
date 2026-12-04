@@ -127,38 +127,69 @@ body {
 .kt-backdrop {
   animation: kt-fade 200ms var(--ease-ios-glide) both;
 }
-/* IKEA hotspot, dark glass (brief): 26px ring · blur 12px · 1px white/28 · 7px core with IKEA ::after shadow */
+/* Apple visionOS optical crystal hotspot: 28px frosted crystal node · specular rim · 6px core */
 .hotspot {
-  transition: opacity 180ms var(--ease-out-quint);
+  transition: opacity 240ms var(--ease-ios-glide);
 }
 .hotspot-ring {
-  background: rgba(15, 15, 18, 0.56);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  transition: transform 180ms var(--ease-out-quint), border-color 180ms var(--ease-out-quint);
+  background: rgba(22, 22, 26, 0.48);
+  -webkit-backdrop-filter: saturate(200%) blur(16px);
+  backdrop-filter: saturate(200%) blur(16px);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.42),
+    0 0 0 1px rgba(255, 255, 255, 0.18),
+    0 6px 18px rgba(0, 0, 0, 0.45);
+  transition:
+    transform 240ms var(--ease-ios-glide),
+    background-color 240ms var(--ease-ios-glide),
+    box-shadow 240ms var(--ease-ios-glide);
 }
 .hotspot-ring.is-active {
   transform: scale(1.12);
-  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.95),
+    0 0 0 1px rgba(255, 255, 255, 0.65),
+    0 8px 22px rgba(0, 0, 0, 0.5);
+}
+.hotspot-ring.is-dim {
+  transform: scale(0.92);
 }
 .hotspot-core {
-  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.55);
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+  transition:
+    background-color 240ms var(--ease-ios-glide),
+    box-shadow 240ms var(--ease-ios-glide);
 }
-/* product tag: rgba(20,20,23,.86) · blur(24px) saturate(180%) · 1px white/14 · 0 16px 40px black/55 */
+.hotspot-ring.is-active .hotspot-core {
+  background: #09090b;
+  box-shadow: none;
+}
+/* Apple Dark Smoke Liquid Glass capsule */
 .gear-tag {
-  background: rgba(20, 20, 23, 0.86);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
-  backdrop-filter: blur(24px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+  background: linear-gradient(180deg, rgba(38, 38, 44, 0.66) 0%, rgba(22, 22, 26, 0.74) 100%);
+  -webkit-backdrop-filter: blur(30px) saturate(210%);
+  backdrop-filter: blur(30px) saturate(210%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    inset 0 -0.5px 0 rgba(255, 255, 255, 0.06),
+    0 0 0 0.5px rgba(0, 0, 0, 0.55),
+    0 20px 44px -8px rgba(0, 0, 0, 0.65);
 }
-@keyframes kt-tag-in {
-  from { opacity: 0; transform: translate3d(0, 4px, 0) scale(0.98); }
-  to { opacity: 1; transform: none; }
+@keyframes kt-tag-in-top {
+  from { opacity: 0; transform: scale(0.92) translate3d(0, 4px, 0); }
+  to { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
 }
-.kt-tag-in {
-  animation: kt-tag-in 180ms var(--ease-out-quint) both;
+@keyframes kt-tag-in-bottom {
+  from { opacity: 0; transform: scale(0.92) translate3d(0, -4px, 0); }
+  to { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
+}
+.kt-tag-in-top {
+  animation: kt-tag-in-top 240ms var(--ease-ios-glide) both;
+}
+.kt-tag-in-bottom {
+  animation: kt-tag-in-bottom 240ms var(--ease-ios-glide) both;
 }
 .kt-fade {
   animation: kt-fade 220ms var(--ease-ios-glide) both;

@@ -4,7 +4,7 @@ import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
 import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
 import { filterSetups, interleaveByMood, moodCounts, MOOD_TABS } from '@/lib/filters';
-import { placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
+import { GAP, placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
 import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
 import { kmeansPalette } from '@/lib/palette';
@@ -182,10 +182,10 @@ describe('IKEA product tag placement never leaves the viewport', () => {
     }
   });
   it('sits above the dot, left-aligned (IKEA --top-left), and flips at the edges', () => {
-    const mid = placeTag({ left: 400, top: 400, width: 26, height: 26 }, tag, 1440, 900);
-    expect([mid.v, mid.h, mid.left, mid.top]).toEqual(['top', 'left', 400, 400 - 8 - 74]);
-    expect(placeTag({ left: 400, top: 20, width: 26, height: 26 }, tag, 1440, 900).v).toBe('bottom');
-    expect(placeTag({ left: 1400, top: 400, width: 26, height: 26 }, tag, 1440, 900).h).toBe('right');
+    const mid = placeTag({ left: 400, top: 400, width: 28, height: 28 }, tag, 1440, 900);
+    expect([mid.v, mid.h, mid.left, mid.top]).toEqual(['top', 'left', 400, 400 - GAP - 74]);
+    expect(placeTag({ left: 400, top: 20, width: 28, height: 28 }, tag, 1440, 900).v).toBe('bottom');
+    expect(placeTag({ left: 1400, top: 400, width: 28, height: 28 }, tag, 1440, 900).h).toBe('right');
   });
 });
 
