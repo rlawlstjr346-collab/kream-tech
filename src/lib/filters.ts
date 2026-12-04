@@ -4,9 +4,9 @@ import { MOODS } from './types';
 export type MoodTab = 'all' | Mood;
 
 export const MOOD_LABEL: Record<Mood, string> = {
-  apple: '맥미니 · 애플 데스크',
+  apple: '애플 데스크',
   walnut: '월넛 · 우드',
-  mono: '모노톤 · 스튜디오',
+  mono: '모노톤',
 };
 
 export const MOOD_TABS: { id: MoodTab; label: string }[] = [

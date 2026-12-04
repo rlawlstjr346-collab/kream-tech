@@ -152,6 +152,7 @@ describe('④ pin coordinates & reverse gear filter', () => {
 
   it('mood tabs + counts + search compose', () => {
     expect(MOOD_TABS.map((t) => t.id)).toEqual(['all', 'apple', 'walnut', 'mono']);
+    expect(MOOD_TABS.map((t) => t.label)).toEqual(['전체', '애플 데스크', '월넛 · 우드', '모노톤']);
     const counts = moodCounts(setups);
     expect(counts.all).toBe(12);
     expect(counts.apple + counts.walnut + counts.mono).toBe(12);
@@ -213,6 +214,16 @@ describe('⑤ design contamination contract — no invented chrome survives', ()
   });
   it('removed components stay removed', () => {
     for (const f of ['GearHoverCard.tsx', 'KeyboardSoundBar.tsx']) expect(fs.existsSync(path.join(ROOT, 'src/components', f))).toBe(false);
+  });
+  it('single-row slim header has no 2-tier tab bar, underline indicator, or parenthetical counts', () => {
+    const hdr = read('src/components/Header.tsx');
+    expect(hdr).toContain('h-14');
+    expect(hdr).toContain('브랜드 맵');
+    expect(hdr).toContain('보드');
+    expect(hdr).toContain('기기 · 브랜드 검색');
+    for (const re of [/STYLE 아카이브/, /내 보드/, /border-b-2/, /h-\[2px\]/, /\(\{p\.counts/, /\(\{p\.boardCount\}\)/]) {
+      expect(hdr, String(re)).not.toMatch(re);
+    }
   });
   it('the measured token sheet exists and records every reference', () => {
     const doc = read('docs/live-design-tokens.md');

@@ -2,7 +2,7 @@
 export default function Wordmark({ className }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2 ${className ?? ''}`}>
-      <svg viewBox="0 0 150 30" className="h-[22px] w-auto lg:h-[24px]" role="img" aria-label="KREAM TECH">
+      <svg viewBox="0 0 156 30" className="h-[20px] w-auto sm:h-[22px]" role="img" aria-label="KREAM TECH">
         <text
           x="0"
           y="24.5"

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import type { Setup } from '@/lib/types';
-import { filterSetups, moodCounts, MOOD_TABS, type MoodTab } from '@/lib/filters';
+import { filterSetups, MOOD_TABS, type MoodTab } from '@/lib/filters';
 import { loadMyDesk, type MyDeskRecord } from '@/lib/myDeskStore';
 import { buildMyDeskSetup } from '@/lib/myDesk';
 import { extractPalette } from '@/lib/palette';
@@ -79,7 +79,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
 
   const allSetups = useMemo(() => (myDesk ? [myDesk.setup, ...seedSetups.filter((s) => !s.pinned)] : seedSetups), [myDesk, seedSetups]);
   const visible = useMemo(() => filterSetups(allSetups, { mood, query }), [allSetups, mood, query]);
-  const counts = useMemo(() => moodCounts(allSetups), [allSetups]);
   const boardSetups = useMemo(() => board.map((id) => allSetups.find((s) => s.id === id)).filter((s): s is Setup => !!s), [board, allSetups]);
   const list = view === 'board' ? boardSetups : visible;
 
@@ -127,8 +126,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
         query={query}
         onQuery={(q) => { setQuery(q); if (view !== 'style') setView('style'); }}
         mood={mood}
-        onMood={setMood}
-        counts={counts}
+        onMood={(m) => { setMood(m); if (view !== 'style') setView('style'); window.scrollTo({ top: 0 }); }}
         onReset={reset}
         onOpenStudio={() => setStudioOpen(true)}
       />
@@ -138,13 +136,13 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
           <BrandMapView setups={allSetups} />
         ) : (
           <>
-            <h1 className="sr-only">{view === 'board' ? `내 보드 ${boardSetups.length}` : `KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
+            <h1 className="sr-only">{view === 'board' ? `보드 ${boardSetups.length}` : `KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
             <div className="h-6" aria-hidden />
             <SetupWall
               setups={list}
               onOpen={setOpenId}
               emptyText={view === 'board' ? '저장한 셋업이 없습니다.' : '조건에 맞는 셋업이 없습니다.'}
-              emptyAction={view === 'board' ? { label: 'STYLE 아카이브 보기', onClick: () => setView('style') } : { label: '필터 초기화', onClick: reset }}
+              emptyAction={view === 'board' ? { label: '아카이브 보기', onClick: () => setView('style') } : { label: '필터 초기화', onClick: reset }}
             />
           </>
         )}
