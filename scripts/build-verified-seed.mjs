@@ -27,6 +27,12 @@ async function fetchWithRetry(url, init = {}, tries = 5) {
 }
 
 async function verifyImage(url) {
+  // own photos shipped in public/ (e.g. /images/my-desk.jpg) are read from disk
+  if (url.startsWith('/')) {
+    const buf = await fs.readFile(path.join(ROOT, 'public', url));
+    const type = /\.png$/i.test(url) ? 'image/png' : /\.webp$/i.test(url) ? 'image/webp' : 'image/jpeg';
+    return { status: 200, type, bytes: buf.length, dataUrl: `data:${type};base64,${buf.toString('base64')}` };
+  }
   const res = await fetchWithRetry(url);
   const type = res.headers.get('content-type') || '';
   const buf = Buffer.from(await res.arrayBuffer());
@@ -85,12 +91,12 @@ function resolvePin(setupId, pin) {
     brand: item.brand,
     modelName: item.modelName,
     category: item.category,
-    estimatedPriceKrw: item.estimatedPriceKrw,
-    priceBasis: item.priceBasis,
     catalogType: item.catalogType,
-    kreamKeyword: item.kreamKeyword,
-    kreamUrl: KREAM_SEARCH(item.kreamKeyword),
   };
+  // KREAM 미판매 품목은 kreamKeyword가 없음 → kreamUrl·가격 없이 호버 전용
+  if (item.kreamKeyword) {
+    Object.assign(out, { estimatedPriceKrw: item.estimatedPriceKrw, priceBasis: item.priceBasis, kreamKeyword: item.kreamKeyword, kreamUrl: KREAM_SEARCH(item.kreamKeyword) });
+  }
   if (item.deltaQuery && item.catalogType === 'kream_tech') { out.deltaQuery = item.deltaQuery; out.deltaUrl = DELTA_URL(item.deltaQuery); }
   if (item.officialUrl) out.officialUrl = item.officialUrl;
   if (item.switchType) out.switchType = item.switchType;

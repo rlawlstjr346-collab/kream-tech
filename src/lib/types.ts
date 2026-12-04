@@ -17,11 +17,13 @@ export interface Pin {
   brand: string;
   modelName: string;
   category: GearCategory;
-  estimatedPriceKrw: number;
-  priceBasis: string;
+  /** KREAM 판매 품목만 보유 (호버 전용 핀은 가격 미표기) */
+  estimatedPriceKrw?: number;
+  priceBasis?: string;
   catalogType: CatalogType;
-  kreamKeyword: string;
-  kreamUrl: string;
+  /** 없으면 KREAM 미판매 → 클릭 불가 순수 정보 호버 캡슐 */
+  kreamKeyword?: string;
+  kreamUrl?: string;
   deltaQuery?: string;
   deltaUrl?: string;
   officialUrl?: string;

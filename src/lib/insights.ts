@@ -22,7 +22,7 @@ export interface BrandInsights {
   pairs: { tech: string; expansion: string; count: number }[];
 }
 
-const sum = (pins: Pin[]) => pins.reduce((a, p) => a + p.estimatedPriceKrw, 0);
+const sum = (pins: Pin[]) => pins.reduce((a, p) => a + (p.estimatedPriceKrw ?? 0), 0);
 
 function stats(setups: Setup[], type: Pin['catalogType']): BrandStat[] {
   type Acc = { setups: Set<string>; exact: number; similar: number; prices: number[]; cats: Set<string>; partners: Map<string, number> };
@@ -35,7 +35,7 @@ function stats(setups: Setup[], type: Pin['catalogType']): BrandStat[] {
       if (!e.setups.has(s.id)) for (const o of others) e.partners.set(o, (e.partners.get(o) ?? 0) + 1);
       e.setups.add(s.id);
       if (p.match === 'exact') e.exact++; else e.similar++;
-      e.prices.push(p.estimatedPriceKrw);
+      if (p.estimatedPriceKrw) e.prices.push(p.estimatedPriceKrw);
       e.cats.add(p.category);
       map.set(p.brand, e);
     }
@@ -46,7 +46,7 @@ function stats(setups: Setup[], type: Pin['catalogType']): BrandStat[] {
       setups: e.setups.size,
       exactPins: e.exact,
       similarPins: e.similar,
-      avgPriceKrw: Math.round(e.prices.reduce((a, b) => a + b, 0) / e.prices.length),
+      avgPriceKrw: e.prices.length ? Math.round(e.prices.reduce((a, b) => a + b, 0) / e.prices.length) : 0,
       categories: [...e.cats],
       topPartners: [...e.partners.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([label, count]) => ({ label, count })),
     }))

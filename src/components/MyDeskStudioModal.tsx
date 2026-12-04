@@ -46,7 +46,7 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
       url = URL.createObjectURL(rec.blob);
       setPhoto({ blob: rec.blob, url, width: rec.width, height: rec.height, fileName: rec.fileName });
       setTitle(rec.title);
-      setPins(rec.pins.map((p) => ({ id: p.id, x: p.x ?? 50, y: p.y ?? 50, brand: p.brand, modelName: p.modelName, category: p.category, catalogType: p.catalogType, estimatedPriceKrw: p.estimatedPriceKrw, kreamKeyword: p.kreamKeyword })));
+      setPins(rec.pins.map((p) => ({ id: p.id, x: p.x ?? 50, y: p.y ?? 50, brand: p.brand, modelName: p.modelName, category: p.category, catalogType: p.catalogType, estimatedPriceKrw: p.estimatedPriceKrw ?? 0, kreamKeyword: p.kreamKeyword ?? '' })));
       setDetails((rec.details ?? []).map((d) => {
         const u = URL.createObjectURL(d.blob);
         detailUrls.current.push(u);

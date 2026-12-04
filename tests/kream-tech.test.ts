@@ -36,7 +36,9 @@ describe('① seed schema', () => {
       expect(s.palette).toHaveLength(5);
       s.palette.forEach((h) => expect(h).toMatch(/^#[0-9A-F]{6}$/));
       expect(s.credit.author.length).toBeGreaterThan(0);
-      expect(s.credit.sourceUrl).toMatch(/^https:\/\//);
+      // own photo (public/images) has no external source page; every stock photo links its source
+      if (s.media.src.startsWith('/images/')) expect(s.credit.license).toBe('본인 촬영');
+      else expect(s.credit.sourceUrl).toMatch(/^https:\/\//);
       expect((s as Setup & { verified: { status: number; contentType: string } }).verified.status).toBe(200);
       expect((s as Setup & { verified: { status: number; contentType: string } }).verified.contentType).toMatch(/^image\//);
     }
@@ -49,9 +51,15 @@ describe('① seed schema', () => {
       expect(GEAR_CATEGORIES).toContain(p.category);
       expect(['kream_tech', 'brand_expansion']).toContain(p.catalogType);
       expect(['exact', 'similar']).toContain(p.match);
-      expect(Number.isInteger(p.estimatedPriceKrw)).toBe(true);
-      expect(p.estimatedPriceKrw).toBeGreaterThan(0);
-      expect(p.priceBasis.length).toBeGreaterThan(0);
+      if (p.kreamUrl) {
+        expect(Number.isInteger(p.estimatedPriceKrw)).toBe(true);
+        expect(p.estimatedPriceKrw!).toBeGreaterThan(0);
+        expect(p.priceBasis!.length).toBeGreaterThan(0);
+      } else {
+        // KREAM 미판매 → 순수 호버 핀: 링크·키워드·가격 모두 없음
+        expect(p.kreamKeyword, p.id).toBeUndefined();
+        expect(p.estimatedPriceKrw, p.id).toBeUndefined();
+      }
     }
   });
 
@@ -67,7 +75,7 @@ describe('① seed schema', () => {
 
   it('detail cuts: verified Unsplash URLs, max 4 per setup, links point at real pins', () => {
     const withDetails = setups.filter((s) => s.detailImages?.length);
-    expect(withDetails.map((s) => s.id)).toContain('my-desk-001');
+    expect(withDetails.length).toBeGreaterThan(0);
     for (const s of withDetails) {
       expect(s.detailImages!.length).toBeLessThanOrEqual(4);
       for (const d of s.detailImages!) {
@@ -79,8 +87,12 @@ describe('① seed schema', () => {
 });
 
 describe('② URL integrity', () => {
-  it('media URLs are Unsplash 1400w/q85 photo URLs', () => {
+  it('media URLs are Unsplash 1400w/q85 photo URLs, or an own photo shipped in public/images', () => {
     for (const s of setups) {
+      if (s.media.src.startsWith('/images/')) {
+        expect(fs.existsSync(path.join(ROOT, 'public', s.media.src)), s.media.src).toBe(true);
+        continue;
+      }
       const u = new URL(s.media.src);
       expect(u.protocol).toBe('https:');
       expect(u.hostname).toBe('images.unsplash.com');
@@ -93,9 +105,9 @@ describe('② URL integrity', () => {
   });
 
   it('KREAM search URL is exactly https://kream.co.kr/search?keyword=<encoded>', () => {
-    for (const { p } of allPins) {
-      expect(p.kreamUrl).toBe(`https://kream.co.kr/search?keyword=${encodeURIComponent(p.kreamKeyword)}`);
-      const u = new URL(p.kreamUrl);
+    for (const { p } of allPins.filter(({ p }) => p.kreamUrl)) {
+      expect(p.kreamUrl).toBe(`https://kream.co.kr/search?keyword=${encodeURIComponent(p.kreamKeyword!)}`);
+      const u = new URL(p.kreamUrl!);
       expect(u.origin + u.pathname).toBe('https://kream.co.kr/search');
       expect(u.searchParams.get('keyword')).toBe(p.kreamKeyword);
     }
@@ -228,6 +240,50 @@ describe('⑤ design contamination contract — no invented chrome survives', ()
   it('the measured token sheet exists and records every reference', () => {
     const doc = read('docs/live-design-tokens.md');
     for (const ref of ['savee.com', 'cosmos.so', 'ikea.com', 'kream.co.kr', 'linear.app', '#08090A', 'pxmf__shoppable-image__dot', 'social-product__item']) expect(doc).toContain(ref);
+  });
+});
+
+describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 라이트박스', () => {
+  const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+  const mine = setups.find((s) => s.id === 'my-desk-001')!;
+
+  it('slot 1 is the own desk photo with the 4 confirmed gear pins', () => {
+    expect(filterSetups(setups, { mood: 'all', query: '' })[0].id).toBe('my-desk-001');
+    expect(mine.media.src).toBe('/images/my-desk.jpg');
+    expect(mine.detailImages).toBeUndefined();
+    expect(mine.pins.map((p) => [p.brand, p.modelName])).toEqual([
+      ['PFU', 'HHKB Professional HYBRID Type-S'],
+      ['Logitech', 'MX Master 4'],
+      ['BenQ', 'ScreenBar Halo 2'],
+      ['Herman Miller', 'New Aeron Chair'],
+    ]);
+    expect(mine.pins.every((p) => p.match === 'exact')).toBe(true);
+    const chair = mine.pins[3];
+    expect(chair.x!).toBeGreaterThan(80); // right edge → capsule must flip left
+  });
+
+  it('only gear verified on KREAM links out; the rest are hover-only', () => {
+    const linked = mine.pins.filter((p) => p.kreamUrl).map((p) => p.modelName);
+    expect(linked).toEqual(['MX Master 4', 'New Aeron Chair']);
+    for (const p of mine.pins.filter((p) => !p.kreamUrl)) expect(p.kreamUrl).toBeUndefined();
+  });
+
+  it('GearTag renders a KREAM link capsule with the ↗ button, else a non-clickable info capsule', () => {
+    const tag = read('src/components/GearTag.tsx');
+    expect(tag).toMatch(/pin\.kreamUrl \? \(/);
+    expect(tag).toContain('data-kind="info"');
+    expect(tag).toContain('cursor-default');
+    expect(tag).toContain('size-7'); // 28px ↗
+  });
+
+  it('detail view is a single photo lightbox: no side panel, 0ms open/close', () => {
+    const modal = read('src/components/SetupDetailModal.tsx');
+    for (const re of [/<aside/, /gear-list/, /PaletteBar/, /renderRecipeCard/, /IconBookmark/, /IconDownload/, /kt-sheet/, /kt-backdrop/, /kt-fade/, /animate-/, /backdrop-blur/]) {
+      expect(modal, String(re)).not.toMatch(re);
+    }
+    expect(modal).toContain('bg-[rgba(0,0,0,0.88)]');
+    expect(modal).toContain('aria-label="닫기"');
+    expect(modal).toContain('@{setup.credit.handle}');
   });
 });
 

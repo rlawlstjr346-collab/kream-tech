@@ -93,14 +93,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
     window.scrollTo({ top: 0 });
   }, []);
 
-  const toggleSave = useCallback((id: string) => {
-    setBoard((b) => {
-      const next = b.includes(id) ? b.filter((x) => x !== id) : [id, ...b];
-      try { window.localStorage.setItem(BOARD_KEY, JSON.stringify(next)); } catch { /* storage blocked */ }
-      return next;
-    });
-  }, []);
-
   const step = useCallback((dir: 1 | -1) => {
     if (!list.length) return;
     const i = openIndex >= 0 ? openIndex : 0;
@@ -155,8 +147,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
       {openSetup && (
         <SetupDetailModal
           setup={openSetup}
-          saved={board.includes(openSetup.id)}
-          onToggleSave={toggleSave}
           onClose={() => setOpenId(null)}
           onPrev={() => step(-1)}
           onNext={() => step(1)}

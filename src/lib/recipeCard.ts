@@ -112,7 +112,7 @@ export async function renderRecipeCard(setup: Setup): Promise<Blob> {
     ctx.fillText(p.catalogType === 'kream_tech' ? 'KREAM TECH' : 'BRAND EXPANSION', PAD + 900, y + 3);
     ctx.fillStyle = '#FFFFFF';
     ctx.font = font(700, 18);
-    const price = formatKrw(p.estimatedPriceKrw);
+    const price = p.estimatedPriceKrw ? formatKrw(p.estimatedPriceKrw) : '';
     ctx.fillText(price, W - PAD - ctx.measureText(price).width, y);
     y += 64;
   });

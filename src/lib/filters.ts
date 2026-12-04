@@ -73,5 +73,5 @@ export function moodCounts(setups: Setup[]): Record<MoodTab, number> {
 }
 
 export function setupTotalKrw(s: Setup): number {
-  return s.pins.reduce((sum, p) => sum + p.estimatedPriceKrw, 0);
+  return s.pins.reduce((sum, p) => sum + (p.estimatedPriceKrw ?? 0), 0);
 }

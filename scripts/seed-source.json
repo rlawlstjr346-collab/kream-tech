@@ -2,73 +2,49 @@
  {
   "id": "my-desk-001",
   "track": "creator",
-  "mood": "apple",
+  "mood": "walnut",
   "pinned": true,
-  "title": "월넛 데스크 위 Studio Display와 매직 키보드",
+  "title": "월넛 데스크 위 HHKB 키보드, MX Master 4, BenQ 스크린바와 허먼밀러 뉴 에어론",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1625655164399-6e7b172727d3?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
+   "src": "/images/my-desk.jpg",
+   "width": 3200,
+   "height": 2400
   },
   "credit": {
-   "author": "Oliur",
-   "handle": "ultralinx",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU"
+   "author": "rlawlstjr346",
+   "handle": "rlawlstjr346",
+   "license": "본인 촬영",
+   "sourceUrl": ""
   },
   "pins": [
    {
     "id": "my-desk-001-p1",
-    "x": 70,
-    "y": 25,
-    "item": "apple-studio-display",
-    "match": "similar"
+    "x": 42.3,
+    "y": 53.6,
+    "item": "my-pfu-hhkb-hybrid-type-s",
+    "match": "exact"
    },
    {
     "id": "my-desk-001-p2",
-    "x": 14,
-    "y": 12,
-    "item": "apple-macbook-pro",
-    "match": "similar"
+    "x": 53.0,
+    "y": 48.7,
+    "item": "my-logitech-mx-master-4",
+    "match": "exact"
    },
    {
     "id": "my-desk-001-p3",
-    "x": 60,
-    "y": 45,
-    "item": "apple-magic-keyboard",
+    "x": 28.5,
+    "y": 7.8,
+    "item": "my-benq-screenbar-halo-2",
     "match": "exact"
    },
    {
     "id": "my-desk-001-p4",
-    "x": 63,
-    "y": 53,
-    "item": "apple-magic-mouse",
+    "x": 83.5,
+    "y": 54.0,
+    "item": "my-herman-miller-new-aeron",
     "match": "exact"
-   },
-   {
-    "id": "my-desk-001-p5",
-    "x": 8,
-    "y": 82,
-    "item": "herman-miller-aeron",
-    "match": "similar"
-   }
-  ],
-  "detailImages": [
-   {
-    "url": "https://images.unsplash.com/photo-1625655164422-a954607ebca4?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "측면 앵글",
-    "linkedGearId": "my-desk-001-p1"
-   },
-   {
-    "url": "https://images.unsplash.com/photo-1625655164397-08d7b11ab280?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "Magic Keyboard · 레더 매트",
-    "linkedGearId": "my-desk-001-p3"
-   },
-   {
-    "url": "https://images.unsplash.com/photo-1625655164412-0c08755ba052?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "Magic Mouse",
-    "linkedGearId": "my-desk-001-p4"
    }
   ]
  },

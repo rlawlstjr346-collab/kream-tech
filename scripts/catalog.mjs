@@ -3,7 +3,9 @@
 // catalogType: 'kream_tech' = KREAM 테크에서 거래되는 하드웨어, 'brand_expansion' = 입점 제안 데스크테리어 브랜드.
 // deltaQuery: 연산·모니터·카메라·헤드폰 계열에만 부여 (DELTA 스펙 비교 링크).
 
-/** @type {Record<string, {brand:string, modelName:string, category:string, catalogType:'kream_tech'|'brand_expansion', estimatedPriceKrw:number, priceBasis:string, kreamKeyword:string, deltaQuery?:string, officialUrl?:string, switchType?:'topre'|'linear'}>} */
+// kreamKeyword 없음 = KREAM 미판매 확인 품목 → kreamUrl·가격 없이 순수 정보 호버 핀으로 렌더.
+
+/** @type {Record<string, {brand:string, modelName:string, category:string, catalogType:'kream_tech'|'brand_expansion', estimatedPriceKrw?:number, priceBasis?:string, kreamKeyword?:string, deltaQuery?:string, officialUrl?:string, switchType?:'topre'|'linear'}>} */
 export const CATALOG = {
   // ── Apple (KREAM TECH)
   'apple-imac': { brand: 'Apple', modelName: 'iMac 실버 알루미늄 (Intel 세대)', category: '맥·PC', catalogType: 'kream_tech', estimatedPriceKrw: 1990000, priceBasis: '현행 후속 iMac 24 (M4) 국내 출고가', kreamKeyword: '아이맥', deltaQuery: 'iMac' },
@@ -144,6 +146,12 @@ export const CATALOG = {
   'nikon-em': { brand: 'Nikon', modelName: 'EM 35mm 필름 SLR', category: '카메라·기어', catalogType: 'kream_tech', estimatedPriceKrw: 250000, priceBasis: '중고 거래 시세 추정', kreamKeyword: '니콘 필름카메라', deltaQuery: 'Nikon' },
   'sony-a6700': { brand: 'Sony', modelName: 'α6700 바디', category: '카메라·기어', catalogType: 'kream_tech', estimatedPriceKrw: 1890000, priceBasis: '국내 출고가', kreamKeyword: '소니 a6700', deltaQuery: 'Sony a6700' },
   'logitech-c920': { brand: 'Logitech', modelName: 'C920 Pro HD 웹캠', category: '카메라·기어', catalogType: 'kream_tech', estimatedPriceKrw: 99000, priceBasis: '국내 정식 유통가', kreamKeyword: '로지텍 웹캠' },
+
+  // ── 내 방 (my-desk-001) — KREAM 검색으로 판매 여부 확인 (2026-12-04)
+  'my-pfu-hhkb-hybrid-type-s': { brand: 'PFU', modelName: 'HHKB Professional HYBRID Type-S', category: '키보드', catalogType: 'kream_tech', switchType: 'topre' },
+  'my-logitech-mx-master-4': { brand: 'Logitech', modelName: 'MX Master 4', category: '맥·PC', catalogType: 'kream_tech', estimatedPriceKrw: 169000, priceBasis: 'KREAM 판매가 (쿠폰 적용 전, 2026-12-04 확인)', kreamKeyword: 'MX Master 4' },
+  'my-benq-screenbar-halo-2': { brand: 'BenQ', modelName: 'ScreenBar Halo 2', category: '조명', catalogType: 'brand_expansion', officialUrl: 'https://www.benq.com' },
+  'my-herman-miller-new-aeron': { brand: 'Herman Miller', modelName: 'New Aeron Chair', category: '체어', catalogType: 'kream_tech', estimatedPriceKrw: 2680000, priceBasis: 'KREAM 판매가 · 풀 옵션 그라파이트 (2026-12-04 확인)', kreamKeyword: '허먼밀러 뉴 에어론' },
 };
 
 export const KREAM_SEARCH = (kw) => `https://kream.co.kr/search?keyword=${encodeURIComponent(kw)}`;
