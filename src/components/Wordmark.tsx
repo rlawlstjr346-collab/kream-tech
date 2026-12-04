@@ -30,9 +30,6 @@ export default function Wordmark({ className }: { className?: string }) {
           TECH
         </text>
       </svg>
-      <span className="hidden rounded-[3px] border border-line-hover px-[5px] py-[1px] text-[9.5px] font-semibold tracking-[0.12em] text-ink-meta sm:inline">
-        STYLE ARCHIVE
-      </span>
     </span>
   );
 }

@@ -1,0 +1,1399 @@
+{
+ "measuredAt": "2026-12-04T03:33:12.817Z",
+ "viewport": "1440x900",
+ "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+ "results": {
+  "savee": {
+   "url": "https://savee.it",
+   "finalUrl": "https://savee.com/",
+   "status": 200,
+   "bodyBg": "rgb(253, 253, 253)",
+   "htmlBg": "rgb(253, 253, 253)",
+   "canvasUnderGrid": "rgb(228, 228, 228)",
+   "header": {
+    "tag": "nav",
+    "cls": "relative mx-auto flex h-16 w-full max-w-400 items-center justify-between px-(--page-margin) max-sm:px-4",
+    "w": 1440,
+    "h": 64,
+    "x": 0,
+    "y": 0,
+    "height": "64px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-bottom": "0px solid rgb(50, 50, 50)",
+    "backdrop-filter": "none",
+    "position": "relative"
+   },
+   "input": null,
+   "tileXs": [
+    33,
+    311,
+    589,
+    867,
+    1139,
+    1145
+   ],
+   "tileWidths": [
+    262,
+    262,
+    262,
+    262,
+    262,
+    262,
+    262,
+    262
+   ],
+   "firstImgs": [
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 328,
+      "x": 33,
+      "y": 792,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 328,
+      "x": 33,
+      "y": 792,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 328,
+      "x": 33,
+      "y": 1136,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 328,
+      "x": 33,
+      "y": 1136,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 349,
+      "x": 33,
+      "y": 1479,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 349,
+      "x": 33,
+      "y": 1479,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 393,
+      "x": 33,
+      "y": 1844,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 393,
+      "x": 33,
+      "y": 1844,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 328,
+      "x": 311,
+      "y": 856,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 328,
+      "x": 311,
+      "y": 856,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 197,
+      "x": 311,
+      "y": 1200,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 197,
+      "x": 311,
+      "y": 1200,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 349,
+      "x": 311,
+      "y": 1412,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 349,
+      "x": 311,
+      "y": 1412,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "h-full w-full object-cover transition-[opacity,scale] ease-out motion-reduce:transition-none scale-100 opacity-100",
+      "w": 262,
+      "h": 328,
+      "x": 311,
+      "y": 1777,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "figure",
+      "cls": "group relative overflow-hidden rounded-xl bg-muted transition-[translate,scale] duration-500 ease-out hover:-translate-y",
+      "w": 262,
+      "h": 328,
+      "x": 311,
+      "y": 1777,
+      "border-radius": "12px",
+      "overflow": "hidden",
+      "background-color": "rgb(228, 228, 228)",
+      "border": "0px solid rgb(50, 50, 50)"
+     }
+    }
+   ],
+   "containers": [
+    {
+     "tag": "div",
+     "cls": "grow mx-(--page-margin) max-sm:mx-4 flex flex-col items-center pb-32 max-md:pb-24",
+     "w": 1374,
+     "h": 8298,
+     "x": 33,
+     "y": 0,
+     "display": "flex",
+     "gap": "normal",
+     "column-gap": "normal",
+     "row-gap": "normal",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    },
+    {
+     "tag": "div",
+     "cls": "grid grid-cols-5 gap-4 max-mdp:grid-cols-4 max-sm:grid-cols-2 max-sm:gap-3",
+     "w": 1374,
+     "h": 1445,
+     "x": 33,
+     "y": 792,
+     "display": "grid",
+     "gap": "16px",
+     "column-gap": "16px",
+     "row-gap": "16px",
+     "grid-template-columns": "262px 262px 262px 262px 262px",
+     "column-count": "auto"
+    },
+    {
+     "tag": "div",
+     "cls": "relative left-1/2 mt-6 grid w-screen -translate-x-1/2 grid-cols-[100%] overflow-x-clip max-md:mt-2",
+     "w": 1440,
+     "h": 368,
+     "x": 0,
+     "y": 2791,
+     "display": "grid",
+     "gap": "normal",
+     "column-gap": "normal",
+     "row-gap": "normal",
+     "grid-template-columns": "1440px",
+     "column-count": "auto"
+    },
+    {
+     "tag": "ul",
+     "cls": "mx-auto mt-16 grid max-w-5xl grid-cols-2 gap-10 max-md:mt-10 max-md:max-w-2xl max-md:grid-cols-1 max-md:gap-6",
+     "w": 1024,
+     "h": 467,
+     "x": 208,
+     "y": 4413,
+     "display": "grid",
+     "gap": "40px",
+     "column-gap": "40px",
+     "row-gap": "40px",
+     "grid-template-columns": "492px 492px",
+     "column-count": "auto"
+    }
+   ],
+   "textUnderFirstTile": ""
+  },
+  "cosmos": {
+   "url": "https://www.cosmos.so",
+   "finalUrl": "https://www.cosmos.so/",
+   "status": 200,
+   "bodyBg": "lab(100 0 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "canvasUnderGrid": null,
+   "header": {
+    "tag": "header",
+    "cls": "sticky top-0 z-sticky hidden h-(--layout-header-outer-height) w-full items-center justify-between gap-18 px-3 py-6 text-",
+    "w": 1430,
+    "h": 92,
+    "x": 0,
+    "y": 0,
+    "height": "92px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-bottom": "0px solid lab(3.63782 -0.00000745058 0)",
+    "backdrop-filter": "none",
+    "position": "sticky"
+   },
+   "input": {
+    "tag": "input",
+    "cls": "size-full font-normal outline-none placeholder:text-tertiary autofill:shadow-[0_0_0px_1000px_var(--background-color-prim",
+    "w": 476,
+    "h": 24,
+    "x": 467,
+    "y": 524,
+    "border-radius": "0px",
+    "height": "24px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border": "0px solid lab(3.63782 -0.00000745058 0)",
+    "font-size": "20px",
+    "padding": "0px"
+   },
+   "tileXs": [],
+   "tileWidths": [],
+   "firstImgs": [],
+   "containers": [
+    {
+     "tag": "span",
+     "cls": "perspective-midrange mx-auto grid h-18 w-fit items-center lg:h-22",
+     "w": 745,
+     "h": 88,
+     "x": 342,
+     "y": 391,
+     "display": "grid",
+     "gap": "normal",
+     "column-gap": "normal",
+     "row-gap": "normal",
+     "grid-template-columns": "745.281px",
+     "column-count": "auto"
+    },
+    {
+     "tag": "div",
+     "cls": "relative flex h-full flex-row touch-manipulation overflow-x-auto no-scrollbar transition-fade duration-200 fade-x-20 fad",
+     "w": 1430,
+     "h": 288,
+     "x": 0,
+     "y": 2623,
+     "display": "flex",
+     "gap": "24px",
+     "column-gap": "24px",
+     "row-gap": "24px",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    },
+    {
+     "tag": "div",
+     "cls": "flex shrink-0 items-center gap-6 pr-6",
+     "w": 2592,
+     "h": 64,
+     "x": -2560,
+     "y": 3037,
+     "display": "flex",
+     "gap": "24px",
+     "column-gap": "24px",
+     "row-gap": "24px",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    },
+    {
+     "tag": "div",
+     "cls": "flex shrink-0 items-center gap-6 pr-6",
+     "w": 2592,
+     "h": 64,
+     "x": 32,
+     "y": 3037,
+     "display": "flex",
+     "gap": "24px",
+     "column-gap": "24px",
+     "row-gap": "24px",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    }
+   ],
+   "textUnderFirstTile": null
+  },
+  "cosmosDiscover": {
+   "url": "https://www.cosmos.so/discover",
+   "finalUrl": "https://www.cosmos.so/explore",
+   "status": 200,
+   "bodyBg": "lab(100 0 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "canvasUnderGrid": "lab(96.648 0.426352 1.20401)",
+   "header": {
+    "tag": "header",
+    "cls": "pointer-events-auto sticky top-0 z-sticky hidden h-(--layout-header-outer-height) w-full items-center justify-between ga",
+    "w": 1430,
+    "h": 92,
+    "x": 0,
+    "y": 0,
+    "height": "92px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-bottom": "0px solid lab(3.63782 -0.00000745058 0)",
+    "backdrop-filter": "none",
+    "position": "sticky"
+   },
+   "input": {
+    "tag": "input",
+    "cls": "size-full font-normal outline-none placeholder:text-tertiary autofill:shadow-[0_0_0px_1000px_var(--background-color-prim",
+    "w": 325,
+    "h": 17,
+    "x": 534,
+    "y": 38,
+    "border-radius": "0px",
+    "height": "17px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border": "0px solid lab(3.63782 -0.00000745058 0)",
+    "font-size": "14px",
+    "padding": "0px"
+   },
+   "tileXs": [
+    33,
+    313,
+    592,
+    872,
+    1151
+   ],
+   "tileWidths": [
+    246,
+    246,
+    246,
+    246,
+    246,
+    246,
+    246,
+    246
+   ],
+   "firstImgs": [
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 246,
+      "x": 33,
+      "y": 512,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 307,
+      "x": 313,
+      "y": 512,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 294,
+      "x": 592,
+      "y": 512,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 251,
+      "x": 872,
+      "y": 512,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 307,
+      "x": 1151,
+      "y": 512,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 307,
+      "x": 33,
+      "y": 792,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 380,
+      "x": 872,
+      "y": 797,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "absolute inset-0 h-full w-full object-cover opacity-100",
+      "w": 246,
+      "h": 307,
+      "x": 592,
+      "y": 840,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": null
+    }
+   ],
+   "containers": [
+    {
+     "tag": "div",
+     "cls": "relative flex h-full flex-row touch-manipulation overflow-x-auto no-scrollbar transition-fade duration-200 fade-x-20 fad",
+     "w": 1430,
+     "h": 217,
+     "x": 0,
+     "y": 203,
+     "display": "flex",
+     "gap": "normal 32px",
+     "column-gap": "32px",
+     "row-gap": "normal",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    }
+   ],
+   "textUnderFirstTile": ""
+  },
+  "ikea": {
+   "url": "https://www.ikea.com/kr/ko/rooms/living-room/",
+   "finalUrl": "https://www.ikea.com/kr/ko/rooms/living-room/",
+   "status": 200,
+   "roomUrl": "https://www.ikea.com/kr/ko/rooms/living-room/",
+   "count": 121,
+   "dot": {
+    "tag": "a",
+    "cls": "pxmf__shoppable-image__dot",
+    "w": 32,
+    "h": 32,
+    "x": 260,
+    "y": 512,
+    "width": "32px",
+    "height": "32px",
+    "background-color": "rgba(17, 17, 17, 0.48)",
+    "border": "2px solid rgba(223, 223, 223, 0.48)",
+    "border-radius": "64px",
+    "backdrop-filter": "none",
+    "box-shadow": "none",
+    "transition": "border-color 0.25s ease-in-out, opacity 0.25s ease-in-out, visibility 0.25s ease-in-out",
+    "opacity": "1"
+   },
+   "inner": [],
+   "after": {
+    "content": "\"\"",
+    "width": "12px",
+    "height": "12px",
+    "bg": "rgb(255, 255, 255)",
+    "radius": "64px",
+    "border": "0px none rgb(72, 72, 72)",
+    "boxShadow": "rgba(17, 17, 17, 0.55) 0px 1px 4px 0px",
+    "backdrop": "none"
+   },
+   "before": {
+    "content": "\"\"",
+    "width": "44px",
+    "height": "44px",
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "border": "0px none rgb(72, 72, 72)",
+    "boxShadow": "none",
+    "backdrop": "none"
+   },
+   "area": {
+    "tag": "li",
+    "cls": "pxmf__shoppable-image__area",
+    "w": 0,
+    "h": 0,
+    "x": 276,
+    "y": 528,
+    "width": "0px",
+    "height": "0px",
+    "transition": "all",
+    "opacity": "1"
+   },
+   "hoverTag": {
+    "tag": {
+     "tag": "div",
+     "cls": "pxmf__shoppable-image__tag pxmf__shoppable-image__tag--top-left",
+     "w": 174,
+     "h": 123,
+     "x": 260,
+     "y": 381,
+     "background-color": "rgba(0, 0, 0, 0)",
+     "border-radius": "0px",
+     "padding": "0px",
+     "box-shadow": "none",
+     "backdrop-filter": "none",
+     "transition": "opacity 0.25s ease-in-out, visibility 0.25s ease-in-out",
+     "opacity": "1"
+    },
+    "inner": {
+     "tag": "div",
+     "cls": "pxmf__shoppable-image__tag-inner",
+     "w": 174,
+     "h": 123,
+     "x": 260,
+     "y": 381,
+     "background-color": "rgb(255, 255, 255)",
+     "border-radius": "0px",
+     "padding": "0px",
+     "box-shadow": "rgba(0, 0, 0, 0.1) 0px 4px 16px 0px",
+     "min-width": "0px",
+     "max-width": "none"
+    },
+    "card": {
+     "tag": "div",
+     "cls": "pipf-shoppable",
+     "w": 172,
+     "h": 121,
+     "x": 261,
+     "y": 382,
+     "display": "inline-flex",
+     "gap": "normal",
+     "padding": "0px",
+     "cursor": "auto"
+    },
+    "leaves": [
+     {
+      "text": "신제품",
+      "tag": "div",
+      "cls": "pipcom-typography-label-s pipcom-commercial-message pipcom-commercial-message--subtle pipcom-commercial-message--subtle-",
+      "w": 123,
+      "h": 15,
+      "x": 273,
+      "y": 394,
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "15px",
+      "color": "rgb(202, 80, 8)",
+      "font-variant-numeric": "normal"
+     },
+     {
+      "text": "SÖDERHAMN 쇠데르함",
+      "tag": "span",
+      "cls": "pipcom-price-module__name-decorator notranslate",
+      "w": 116,
+      "h": 32,
+      "x": 273,
+      "y": 412,
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "15px",
+      "color": "rgb(17, 17, 17)",
+      "font-variant-numeric": "normal"
+     },
+     {
+      "text": "4인용 소파베드",
+      "tag": "span",
+      "cls": "pipcom-text pipcom-typography-label-s pipcom-typography-regular pipcom-price-module__description",
+      "w": 123,
+      "h": 15,
+      "x": 273,
+      "y": 443,
+      "font-size": "12px",
+      "font-weight": "400",
+      "line-height": "15px",
+      "color": "rgb(17, 17, 17)",
+      "font-variant-numeric": "normal"
+     },
+     {
+      "text": "￦",
+      "tag": "span",
+      "cls": "pipcom-price__currency",
+      "w": 12,
+      "h": 17,
+      "x": 273,
+      "y": 466,
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "15.6px",
+      "color": "rgb(17, 17, 17)",
+      "font-variant-numeric": "normal"
+     },
+     {
+      "text": "1,749,000",
+      "tag": "span",
+      "cls": "pipcom-price__integer",
+      "w": 111,
+      "h": 33,
+      "x": 285,
+      "y": 461,
+      "font-size": "24px",
+      "font-weight": "700",
+      "line-height": "24px",
+      "color": "rgb(17, 17, 17)",
+      "font-variant-numeric": "normal"
+     },
+     {
+      "text": "가격 ￦ 1749000",
+      "tag": "span",
+      "cls": "pipcom-price__sr-text",
+      "w": 1,
+      "h": 1,
+      "x": 272,
+      "y": 465,
+      "font-size": "24px",
+      "font-weight": "700",
+      "line-height": "24px",
+      "color": "rgb(17, 17, 17)",
+      "font-variant-numeric": "normal"
+     }
+    ],
+    "chevron": {
+     "tag": "div",
+     "cls": "pipf-shoppable__chevron",
+     "w": 25,
+     "h": 121,
+     "x": 408,
+     "y": 382,
+     "width": "25px",
+     "height": "120.594px",
+     "color": "rgb(72, 72, 72)",
+     "margin-left": "0px"
+    },
+    "position": "pxmf__shoppable-image__tag pxmf__shoppable-image__tag--top-left",
+    "isLink": true
+   }
+  },
+  "kream": {
+   "url": "https://kream.co.kr/social",
+   "finalUrl": "https://kream.co.kr/social/posts/2012827",
+   "status": 200,
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "canvasUnderGrid": null,
+   "header": {
+    "tag": "header",
+    "cls": "header social",
+    "w": 1440,
+    "h": 86,
+    "x": 0,
+    "y": 0,
+    "height": "86px",
+    "background-color": "rgb(255, 255, 255)",
+    "border-bottom": "0px none rgb(34, 34, 34)",
+    "backdrop-filter": "none",
+    "position": "static"
+   },
+   "input": null,
+   "tileXs": [
+    120,
+    424,
+    728,
+    1032
+   ],
+   "tileWidths": [
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288
+   ],
+   "firstImgs": [
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 120,
+      "y": 390,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 120,
+      "y": 390,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 424,
+      "y": 390,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 424,
+      "y": 390,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 728,
+      "y": 390,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 728,
+      "y": 390,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 1032,
+      "y": 390,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 1032,
+      "y": 390,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 120,
+      "y": 904,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 120,
+      "y": 904,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 424,
+      "y": 904,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 424,
+      "y": 904,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 728,
+      "y": 884,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 728,
+      "y": 884,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    },
+    {
+     "img": {
+      "tag": "img",
+      "cls": "base-image__image full_width",
+      "w": 288,
+      "h": 388,
+      "x": 1032,
+      "y": 904,
+      "border-radius": "0px",
+      "object-fit": "cover"
+     },
+     "clip": {
+      "tag": "div",
+      "cls": "social_image_box vertical",
+      "w": 288,
+      "h": 388,
+      "x": 1032,
+      "y": 904,
+      "border-radius": "10px",
+      "overflow": "hidden",
+      "background-color": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(34, 34, 34)"
+     }
+    }
+   ],
+   "containers": [
+    {
+     "tag": "article",
+     "cls": "social_tag_shortcuts with_sort",
+     "w": 1200,
+     "h": 143,
+     "x": 120,
+     "y": 198,
+     "display": "flex",
+     "gap": "normal 24px",
+     "column-gap": "24px",
+     "row-gap": "normal",
+     "grid-template-columns": "none",
+     "column-count": "auto"
+    }
+   ],
+   "textUnderFirstTile": "kream.challenge\n150\n\n#KREAM이바꿔줌 나의 잘쓴템을 KREAM이 직접 새로 바꿔준다고? 🔁 몇 년째 즐겨 입는 옷부터 매일 신는 운동화까지 👟 나만의 잘쓴템을 곁들인 코디와 사연을 공유해주세요! 진심이 담긴 베스트 3인에게는 취",
+   "cardMeta": [
+    [
+     {
+      "text": "kream.challenge",
+      "tag": "span",
+      "cls": "",
+      "w": 110,
+      "h": 18,
+      "x": 156,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.8)",
+      "letter-spacing": "-0.15px"
+     },
+     {
+      "text": "150",
+      "tag": "span",
+      "cls": "like_count",
+      "w": 27,
+      "h": 18,
+      "x": 377,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.5)",
+      "letter-spacing": "normal"
+     },
+     {
+      "text": "#KREAM이바꿔줌 나의 잘쓴템을 KREAM이 직접 새",
+      "tag": "p",
+      "cls": "text_box",
+      "w": 280,
+      "h": 40,
+      "x": 124,
+      "y": 820,
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "20px",
+      "color": "rgb(34, 34, 34)",
+      "letter-spacing": "-0.21px"
+     }
+    ],
+    [
+     {
+      "text": "helldaddy",
+      "tag": "span",
+      "cls": "",
+      "w": 65,
+      "h": 18,
+      "x": 460,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.8)",
+      "letter-spacing": "-0.15px"
+     },
+     {
+      "text": "7",
+      "tag": "span",
+      "cls": "like_count",
+      "w": 12,
+      "h": 18,
+      "x": 696,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.5)",
+      "letter-spacing": "normal"
+     },
+     {
+      "text": "#KREAM이바꿔줌 #보부상백 #스타일챌린지 #스타일랭",
+      "tag": "p",
+      "cls": "text_box",
+      "w": 280,
+      "h": 40,
+      "x": 428,
+      "y": 820,
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "20px",
+      "color": "rgb(34, 34, 34)",
+      "letter-spacing": "-0.21px"
+     }
+    ],
+    [
+     {
+      "text": "suwood",
+      "tag": "span",
+      "cls": "",
+      "w": 54,
+      "h": 18,
+      "x": 764,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.8)",
+      "letter-spacing": "-0.15px"
+     },
+     {
+      "text": "6",
+      "tag": "span",
+      "cls": "like_count",
+      "w": 12,
+      "h": 18,
+      "x": 1000,
+      "y": 791,
+      "font-size": "15px",
+      "font-weight": "400",
+      "line-height": "normal",
+      "color": "rgba(34, 34, 34, 0.5)",
+      "letter-spacing": "normal"
+     },
+     {
+      "text": "Yessman🥵🔥",
+      "tag": "p",
+      "cls": "text_box",
+      "w": 280,
+      "h": 20,
+      "x": 732,
+      "y": 820,
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "20px",
+      "color": "rgb(34, 34, 34)",
+      "letter-spacing": "-0.21px"
+     }
+    ]
+   ],
+   "postUrl": "https://kream.co.kr/social/posts/2012827",
+   "taggedProducts": [
+    {
+     "row": {
+      "tag": "li",
+      "cls": "social-product__item",
+      "w": 320,
+      "h": 96,
+      "x": 400,
+      "y": 989,
+      "padding": "8px 4px",
+      "display": "list-item",
+      "gap": "normal",
+      "border-bottom": "0px none rgb(34, 34, 34)",
+      "cursor": "auto"
+     },
+     "thumb": {
+      "tag": "div",
+      "cls": "product social-product__thumbnail",
+      "w": 80,
+      "h": 80,
+      "x": 404,
+      "y": 997,
+      "width": "80px",
+      "height": "80px",
+      "border-radius": "8px",
+      "background-color": "rgba(0, 0, 0, 0)"
+     },
+     "leaves": [
+      {
+       "text": "닥터마틴 1461 쿼드 블랙",
+       "tag": "p",
+       "cls": "social-product__name",
+       "w": 222,
+       "h": 14,
+       "x": 492,
+       "y": 1023,
+       "font-size": "12px",
+       "font-weight": "400",
+       "line-height": "14px",
+       "color": "rgb(51, 51, 51)",
+       "font-variant-numeric": "normal"
+      },
+      {
+       "text": "30%",
+       "tag": "span",
+       "cls": "semibold text-lookup display_paragraph line_break_by_truncating_tail social-product__discount-rate",
+       "w": 26,
+       "h": 14,
+       "x": 492,
+       "y": 1039,
+       "font-size": "12px",
+       "font-weight": "600",
+       "line-height": "14px",
+       "color": "rgb(241, 87, 70)",
+       "font-variant-numeric": "normal"
+      },
+      {
+       "text": "175,000원",
+       "tag": "span",
+       "cls": "semibold text-lookup display_paragraph line_break_by_truncating_tail social-product__amount",
+       "w": 58,
+       "h": 14,
+       "x": 520,
+       "y": 1039,
+       "font-size": "12px",
+       "font-weight": "600",
+       "line-height": "14px",
+       "color": "rgb(34, 34, 34)",
+       "font-variant-numeric": "normal"
+      }
+     ],
+     "buttonsInRow": 0,
+     "isLink": true
+    },
+    {
+     "row": {
+      "tag": "li",
+      "cls": "social-product__item",
+      "w": 320,
+      "h": 96,
+      "x": 720,
+      "y": 989,
+      "padding": "8px 4px",
+      "display": "list-item",
+      "gap": "normal",
+      "border-bottom": "0px none rgb(34, 34, 34)",
+      "cursor": "auto"
+     },
+     "thumb": {
+      "tag": "div",
+      "cls": "product social-product__thumbnail",
+      "w": 80,
+      "h": 80,
+      "x": 724,
+      "y": 997,
+      "width": "80px",
+      "height": "80px",
+      "border-radius": "8px",
+      "background-color": "rgba(0, 0, 0, 0)"
+     },
+     "leaves": [
+      {
+       "text": "아노에틱 스터드 링 백 블랙",
+       "tag": "p",
+       "cls": "social-product__name",
+       "w": 222,
+       "h": 14,
+       "x": 812,
+       "y": 1015,
+       "font-size": "12px",
+       "font-weight": "400",
+       "line-height": "14px",
+       "color": "rgb(51, 51, 51)",
+       "font-variant-numeric": "normal"
+      },
+      {
+       "text": "179,000원",
+       "tag": "span",
+       "cls": "semibold text-lookup display_paragraph line_break_by_truncating_tail social-product__amount",
+       "w": 59,
+       "h": 14,
+       "x": 812,
+       "y": 1031,
+       "font-size": "12px",
+       "font-weight": "600",
+       "line-height": "14px",
+       "color": "rgb(34, 34, 34)",
+       "font-variant-numeric": "normal"
+      },
+      {
+       "text": "ONE SIZE",
+       "tag": "p",
+       "cls": "social-product__option-name",
+       "w": 226,
+       "h": 13,
+       "x": 810,
+       "y": 1049,
+       "font-size": "11px",
+       "font-weight": "400",
+       "line-height": "13px",
+       "color": "rgb(144, 144, 144)",
+       "font-variant-numeric": "normal"
+      }
+     ],
+     "buttonsInRow": 0,
+     "isLink": true
+    }
+   ]
+  },
+  "linear": {
+   "url": "https://linear.app",
+   "finalUrl": "https://linear.app/",
+   "status": 200,
+   "bodyBg": "rgb(8, 9, 10)",
+   "vars": {
+    "--color-bg-primary": "#08090a",
+    "--color-bg-secondary": "#1c1c1f",
+    "--color-bg-tertiary": "#232326",
+    "--color-border-primary": "#23252a",
+    "--color-border-secondary": "#34343a",
+    "--color-text-primary": "#f7f8f8",
+    "--color-text-secondary": "#d0d6e0",
+    "--color-text-tertiary": "#8a8f98",
+    "--color-text-quaternary": "#62666d",
+    "--radius-8": "8px",
+    "--radius-12": "12px",
+    "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)",
+    "--font-weight-medium": "510",
+    "--font-weight-semibold": "590"
+   },
+   "topHairlines": [
+    [
+     "rgba(255, 255, 255, 0.08)",
+     65
+    ],
+    [
+     "rgba(255, 255, 255, 0.12)",
+     10
+    ],
+    [
+     "rgba(255, 255, 255, 0.05)",
+     5
+    ],
+    [
+     "rgb(229, 229, 230)",
+     4
+    ],
+    [
+     "rgb(35, 37, 42)",
+     3
+    ],
+    [
+     "rgb(46, 46, 50)",
+     2
+    ]
+   ],
+   "topSurfaces": [
+    [
+     "rgb(15, 16, 17)",
+     37
+    ],
+    [
+     "rgba(255, 255, 255, 0.08)",
+     36
+    ],
+    [
+     "rgba(0, 255, 5, 0.1)",
+     18
+    ],
+    [
+     "rgba(255, 255, 255, 0.02)",
+     9
+    ],
+    [
+     "rgb(8, 9, 10)",
+     8
+    ],
+    [
+     "rgba(243, 78, 82, 0.1)",
+     7
+    ],
+    [
+     "rgba(39, 166, 68, 0.07)",
+     7
+    ],
+    [
+     "rgba(255, 0, 0, 0.12)",
+     6
+    ]
+   ],
+   "h1": {
+    "tag": "h1",
+    "cls": "sc-KOGVz gzhKHg Fzcv4W_insetLarge QI8oKG_title",
+    "w": 1282,
+    "h": 128,
+    "x": 78,
+    "y": 272,
+    "font-size": "64px",
+    "font-weight": "510",
+    "letter-spacing": "-1.408px",
+    "color": "rgb(247, 248, 248)",
+    "font-family": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif"
+   }
+  }
+ }
+}

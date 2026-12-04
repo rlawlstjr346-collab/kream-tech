@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 
+// 6px five-colour bar (brief) — HEX tooltip on hover, click copies.
 export default function PaletteBar({ colors }: { colors: string[] }) {
   const [copied, setCopied] = useState<string | null>(null);
   const copy = async (hex: string) => {
@@ -14,27 +15,22 @@ export default function PaletteBar({ colors }: { colors: string[] }) {
     }
   };
   return (
-    <div>
-      <div className="flex items-center justify-between">
-        <h3 className="text-[13px] font-bold text-ink">공간 5색 팔레트</h3>
-        <span className="text-[11px] text-ink-meta" aria-live="polite">{copied ? `${copied} 복사됨` : '클릭해 HEX 복사'}</span>
-      </div>
-      <div className="mt-2 flex h-11 overflow-hidden rounded-[8px] ring-1 ring-line" data-testid="palette-bar">
-        {colors.map((c) => (
-          <button
-            key={c}
-            type="button"
-            onClick={() => copy(c)}
-            className="group/sw relative flex-1 outline-offset-[-2px] hover:shadow-[inset_0_0_0_2px_rgba(255,255,255,0.55)]"
-            style={{ background: c }}
-            aria-label={`${c} 복사`}
-          >
-            <span className="tnum absolute inset-x-0 bottom-1 mx-auto w-fit rounded-[3px] bg-black/70 px-1 text-[10px] font-semibold text-white opacity-0 transition-opacity duration-150 group-hover/sw:opacity-100 group-focus-visible/sw:opacity-100">
-              {c}
-            </span>
-          </button>
-        ))}
-      </div>
+    <div className="flex h-[6px] rounded-full" data-testid="palette-bar" role="list" aria-label="공간 컬러 팔레트">
+      {colors.map((c, i) => (
+        <button
+          key={c}
+          type="button"
+          role="listitem"
+          onClick={() => copy(c)}
+          aria-label={`${c} 복사`}
+          className={`group/sw relative h-full flex-1 outline-offset-2 ${i === 0 ? 'rounded-l-full' : ''} ${i === colors.length - 1 ? 'rounded-r-full' : ''}`}
+          style={{ background: c }}
+        >
+          <span className="tnum pointer-events-none absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-[6px] bg-[#1C1C1F] px-1.5 py-0.5 text-[11px] font-medium text-ink opacity-0 transition-opacity duration-150 group-hover/sw:opacity-100 group-focus-visible/sw:opacity-100">
+            {copied === c ? '복사됨' : c}
+          </span>
+        </button>
+      ))}
     </div>
   );
 }

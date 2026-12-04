@@ -44,7 +44,7 @@ export default function Header(p: Props) {
   return (
     <header className="sticky top-0 z-40">
       {/* 1단 GNB — KREAM header_main 64px */}
-      <div className="border-b border-line bg-[#09090B]/95 backdrop-blur-md">
+      <div className="border-b border-line bg-[#08090A]/95 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-[var(--content-max)] items-center gap-4 px-[var(--gutter)]">
           <button type="button" onClick={p.onReset} className="shrink-0 rounded-sm" aria-label="KREAM TECH 홈 · 필터 초기화">
             <Wordmark />
@@ -143,7 +143,7 @@ export default function Header(p: Props) {
 
       {/* 2단 슬림 무드 탭 — STYLE sub-tab row (46px) */}
       {p.view === 'style' && (
-        <div className="border-b border-line bg-[#09090B]/95 backdrop-blur-md">
+        <div className="border-b border-line bg-[#08090A]/95 backdrop-blur-md">
           <div className="mx-auto max-w-[var(--content-max)] px-[var(--gutter)]">
             <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 gap-6 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:px-0" role="tablist" aria-label="무드">
               {MOOD_TABS.map((t) => {

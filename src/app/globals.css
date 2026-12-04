@@ -1,18 +1,20 @@
 @import "tailwindcss";
 
-/* KREAM TECH — BLACK EDITION tokens. Geometry from docs/kream-ui-benchmark.md (LIVE DOM), colours inverted. */
+/* KREAM TECH tokens — every value is traced in docs/live-design-tokens.md (LIVE getComputedStyle). */
 :root {
-  --canvas: #09090b;
-  --surface: #121317;
-  --surface-2: #18181b;
-  --glass: rgba(18, 19, 23, 0.94);
-  --line: rgba(255, 255, 255, 0.08);
-  --line-hover: rgba(255, 255, 255, 0.22);
+  --canvas: #08090a; /* Linear body */
+  --surface: #0e0f12; /* detail panel (brief) */
+  --surface-2: #111215; /* tile placeholder / inputs (Linear surface step) */
+  --line: rgba(255, 255, 255, 0.08); /* Linear hairline (65 nodes) */
+  --line-hover: rgba(255, 255, 255, 0.16);
   --ink: #f4f4f5;
   --ink-strong: #ffffff;
+  --ink-soft: #e4e4e7;
   --ink-meta: #a1a1aa;
+  --ink-muted: #71717a;
   --chip-ink: #d4d4d8;
   --walnut: #d99b52;
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1); /* Linear --ease-out-quint */
 
   /* motion (KREAM live curves + tactile physics) */
   --ease-kream-tab: cubic-bezier(0.33, 1, 0.68, 1);
@@ -37,6 +39,8 @@
   --color-ink-strong: var(--ink-strong);
   --color-ink-meta: var(--ink-meta);
   --color-chip-ink: var(--chip-ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
   --color-walnut: var(--walnut);
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
@@ -69,7 +73,7 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* KREAM masonry: CSS columns keep the original aspect ratio of every photo */
+/* masonry: CSS columns keep every photo's aspect ratio · gap 16px (Savee grid gap-4 / KREAM gutter) · 8px mobile (KREAM 390) */
 .masonry {
   column-gap: 8px;
   column-count: 2;
@@ -122,6 +126,39 @@ body {
 }
 .kt-backdrop {
   animation: kt-fade 200ms var(--ease-ios-glide) both;
+}
+/* IKEA hotspot, dark glass (brief): 26px ring · blur 12px · 1px white/28 · 7px core with IKEA ::after shadow */
+.hotspot {
+  transition: opacity 180ms var(--ease-out-quint);
+}
+.hotspot-ring {
+  background: rgba(15, 15, 18, 0.56);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: transform 180ms var(--ease-out-quint), border-color 180ms var(--ease-out-quint);
+}
+.hotspot-ring.is-active {
+  transform: scale(1.12);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+.hotspot-core {
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.55);
+}
+/* product tag: rgba(20,20,23,.86) · blur(24px) saturate(180%) · 1px white/14 · 0 16px 40px black/55 */
+.gear-tag {
+  background: rgba(20, 20, 23, 0.86);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+@keyframes kt-tag-in {
+  from { opacity: 0; transform: translate3d(0, 4px, 0) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.kt-tag-in {
+  animation: kt-tag-in 180ms var(--ease-out-quint) both;
 }
 .kt-fade {
   animation: kt-fade 220ms var(--ease-ios-glide) both;

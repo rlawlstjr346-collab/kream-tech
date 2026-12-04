@@ -4,8 +4,7 @@
   "track": "creator",
   "mood": "apple",
   "pinned": true,
-  "title": "MY DESK · PINNED #001",
-  "subtitle": "월넛 상판 위 Studio Display · 매직 키보드 · 레더 매트 — 자연광 한 줄",
+  "title": "월넛 데스크 위 Studio Display와 매직 키보드",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1625655164399-6e7b172727d3?w=1400&q=85&fm=jpg&fit=max",
@@ -14,9 +13,9 @@
   },
   "credit": {
    "author": "Oliur",
+   "handle": "ultralinx",
    "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU",
-   "note": "대표 레퍼런스 컷 — [+ 내 데스크 등록]으로 내 D5 풀샷 + 마크로 디테일 컷으로 교체"
+   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU"
   },
   "pins": [
    {
@@ -58,17 +57,17 @@
   "detailImages": [
    {
     "url": "https://images.unsplash.com/photo-1625655164422-a954607ebca4?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "측면 앵글 — Studio Display와 월넛 상판 비율",
+    "caption": "측면 앵글",
     "linkedGearId": "my-desk-001-p1"
    },
    {
     "url": "https://images.unsplash.com/photo-1625655164397-08d7b11ab280?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "Magic Keyboard · 레더 데스크 매트 디테일",
+    "caption": "Magic Keyboard · 레더 매트",
     "linkedGearId": "my-desk-001-p3"
    },
    {
     "url": "https://images.unsplash.com/photo-1625655164412-0c08755ba052?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "Magic Mouse 마크로",
+    "caption": "Magic Mouse",
     "linkedGearId": "my-desk-001-p4"
    }
   ]
@@ -77,8 +76,7 @@
   "id": "apple-02",
   "track": "curated",
   "mood": "apple",
-  "title": "오크 쉘프 맥 미니 데스크",
-  "subtitle": "오크 선반 아래 Mac mini, 스크린바가 비추는 Studio Display",
+  "title": "오크 선반 아래 Mac mini가 놓인 데스크",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?w=1400&q=85&fm=jpg&fit=max",
@@ -87,6 +85,7 @@
   },
   "credit": {
    "author": "Faizur Rehman",
+   "handle": "fazurrehman",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/modern-home-office-desk-setup-with-computer-and-plants-xqh-RlfJVx4"
   },
@@ -132,8 +131,7 @@
   "id": "apple-03",
   "track": "curated",
   "mood": "apple",
-  "title": "와이드 모니터 & 맥북 프로",
-  "subtitle": "넓은 화면 아래 맥북 프로 서브, 노이즈캔슬링 헤드폰",
+  "title": "와이드 모니터와 맥북 프로",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1545665277-5937489579f2?w=1400&q=85&fm=jpg&fit=max",
@@ -142,6 +140,7 @@
   },
   "credit": {
    "author": "Joshua Aragon",
+   "handle": "goshua13",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/laptop-and-monitor-displaying-code-workspace-BMnhuwFYr7w"
   },
@@ -170,11 +169,65 @@
   ]
  },
  {
+  "id": "apple-04",
+  "track": "curated",
+  "mood": "apple",
+  "title": "세로 모니터와 맥북 프로 트리플 스크린",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1542315192-1f61a1792f33?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Jannis Brandt",
+   "handle": "jannisbrandt",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/turned-on-flat-screen-monitors-and-macbook-pro-4mHaSX8zvJI"
+  },
+  "pins": [
+   {
+    "id": "apple-04-p1",
+    "x": 25,
+    "y": 30,
+    "item": "lg-dualup",
+    "match": "similar"
+   },
+   {
+    "id": "apple-04-p2",
+    "x": 46,
+    "y": 25,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "apple-04-p3",
+    "x": 72,
+    "y": 32,
+    "item": "apple-macbook-pro",
+    "match": "similar"
+   },
+   {
+    "id": "apple-04-p4",
+    "x": 49,
+    "y": 61,
+    "item": "apple-magic-keyboard",
+    "match": "exact"
+   },
+   {
+    "id": "apple-04-p5",
+    "x": 62,
+    "y": 57,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   }
+  ]
+ },
+ {
   "id": "walnut-01",
   "track": "curated",
   "mood": "walnut",
-  "title": "정글 월넛 라이저",
-  "subtitle": "식물 사이 원목 라이저 · 헤드폰 · 우드 손목 받침",
+  "title": "식물 사이 원목 모니터 라이저",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1628702111864-3a335c9c016d?w=1400&q=85&fm=jpg&fit=max",
@@ -183,6 +236,7 @@
   },
   "credit": {
    "author": "Amari James",
+   "handle": "greaterbythehour2020",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-NVDNGQw2Wwg"
   },
@@ -226,7 +280,7 @@
   "detailImages": [
    {
     "url": "https://images.unsplash.com/photo-1628702112874-2e8c6808a3b1?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "같은 책상 측면 — 키보드 · 우드 손목 받침 · 헤드폰",
+    "caption": "키보드 · 우드 손목 받침",
     "linkedGearId": "walnut-01-p3"
    }
   ]
@@ -235,8 +289,7 @@
   "id": "walnut-02",
   "track": "curated",
   "mood": "walnut",
-  "title": "킨포크 무드 데스크",
-  "subtitle": "월넛 스탠드 위 맥북 · 레트로 키캡 · 에어팟 맥스",
+  "title": "월넛 스탠드 위 맥북과 레트로 키캡",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1758640920659-0bb864175983?w=1400&q=85&fm=jpg&fit=max",
@@ -245,6 +298,7 @@
   },
   "credit": {
    "author": "LOGAN WEAVER",
+   "handle": "lgnwvr",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/a-modern-desk-setup-with-laptop-and-books-xjyHDnA93Pk"
   },
@@ -283,8 +337,7 @@
   "id": "walnut-03",
   "track": "curated",
   "mood": "walnut",
-  "title": "스팟 라이트 월넛 데스크",
-  "subtitle": "펠트 매트 위 로우프로파일 키보드 · 맥북 · MX 마우스",
+  "title": "펠트 매트 위 로우프로파일 키보드와 맥북",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1736102790530-7c08d19911d4?w=1400&q=85&fm=jpg&fit=max",
@@ -293,6 +346,7 @@
   },
   "credit": {
    "author": "Jacob",
+   "handle": "kowalsky_studios_",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GullDyp-j10"
   },
@@ -329,12 +383,60 @@
   "detailImages": [
    {
     "url": "https://images.unsplash.com/photo-1736102790508-7ea2b19d6183?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "로우프로파일 키보드 · 애플워치 디테일",
+    "caption": "로우프로파일 키보드",
     "linkedGearId": "walnut-03-p3"
    },
    {
     "url": "https://images.unsplash.com/photo-1736102790521-dac1502db9ba?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "아이폰 · 에어팟 프로 · 펠트 매트"
+    "caption": "아이폰 · 에어팟 프로"
+   }
+  ]
+ },
+ {
+  "id": "walnut-04",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "스크린바 아래 월넛 상판 데스크",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1659958661414-59d7bd483853?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2100
+  },
+  "credit": {
+   "author": "Rafal Jedrzejek",
+   "handle": "snik3rs",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-computer-on-a-desk-wCgkkP0xVK4"
+  },
+  "pins": [
+   {
+    "id": "walnut-04-p1",
+    "x": 25,
+    "y": 24,
+    "item": "benq-screenbar-halo",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-04-p2",
+    "x": 40,
+    "y": 38,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-04-p3",
+    "x": 35,
+    "y": 62,
+    "item": "keychron-k3-pro",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-04-p4",
+    "x": 45,
+    "y": 64,
+    "item": "logitech-mx-master-3s",
+    "match": "similar"
    }
   ]
  },
@@ -342,56 +444,7 @@
   "id": "mono-01",
   "track": "curated",
   "mood": "mono",
-  "title": "블랙 월 시메트리",
-  "subtitle": "검은 벽 앞 울트라와이드와 우드 스피커 한 쌍",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Dillon Shook",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-on-top-of-it-TJjTEJt0iHA"
-  },
-  "pins": [
-   {
-    "id": "mono-01-p1",
-    "x": 50,
-    "y": 55,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p2",
-    "x": 26,
-    "y": 58,
-    "item": "audioengine-a2",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p3",
-    "x": 50,
-    "y": 71,
-    "item": "apple-magic-keyboard",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p4",
-    "x": 48,
-    "y": 88,
-    "item": "herman-miller-eames-shell",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "mono-02",
-  "track": "curated",
-  "mood": "mono",
-  "title": "몬스테라 듀얼 스튜디오",
-  "subtitle": "세로 모니터 · 키라이트 · 키크론 키보드",
+  "title": "세로 모니터와 키라이트가 있는 데스크",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1616440347437-b1c73416efc2?w=1400&q=85&fm=jpg&fit=max",
@@ -400,40 +453,41 @@
   },
   "credit": {
    "author": "Roberto Nickson",
+   "handle": "rpnickson",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-white-wooden-desk-Gvm2wM3V5PA"
   },
   "pins": [
    {
-    "id": "mono-02-p1",
+    "id": "mono-01-p1",
     "x": 35,
     "y": 50,
     "item": "lg-dualup",
     "match": "similar"
    },
    {
-    "id": "mono-02-p2",
+    "id": "mono-01-p2",
     "x": 62,
     "y": 45,
     "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
-    "id": "mono-02-p3",
+    "id": "mono-01-p3",
     "x": 50,
     "y": 72,
     "item": "keychron-q1-pro",
     "match": "similar"
    },
    {
-    "id": "mono-02-p4",
+    "id": "mono-01-p4",
     "x": 65,
     "y": 75,
     "item": "logitech-mx-master-3s",
     "match": "similar"
    },
    {
-    "id": "mono-02-p5",
+    "id": "mono-01-p5",
     "x": 5,
     "y": 72,
     "item": "herman-miller-aeron",
@@ -442,11 +496,10 @@
   ]
  },
  {
-  "id": "mono-03",
+  "id": "mono-02",
   "track": "curated",
   "mood": "mono",
-  "title": "플랜트 홈 스튜디오",
-  "subtitle": "자연광 속 스탠드 스피커 · 미니 건반 · 맥북",
+  "title": "자연광 홈 스튜디오",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1794645808003-4bcdf6fa9590?w=1400&q=85&fm=jpg&fit=max",
@@ -455,33 +508,34 @@
   },
   "credit": {
    "author": "Hanna Lazar",
+   "handle": "potokvarte",
    "license": "Unsplash License",
    "sourceUrl": "https://unsplash.com/photos/home-music-studio-with-desk-equipment-ldySpw0PySY"
   },
   "pins": [
    {
-    "id": "mono-03-p1",
+    "id": "mono-02-p1",
     "x": 13,
     "y": 20,
     "item": "adam-t7v",
     "match": "similar"
    },
    {
-    "id": "mono-03-p2",
+    "id": "mono-02-p2",
     "x": 45,
     "y": 35,
     "item": "apple-macbook-pro",
     "match": "similar"
    },
    {
-    "id": "mono-03-p3",
+    "id": "mono-02-p3",
     "x": 20,
     "y": 55,
     "item": "sony-mdr-mv1",
     "match": "similar"
    },
    {
-    "id": "mono-03-p4",
+    "id": "mono-02-p4",
     "x": 88,
     "y": 55,
     "item": "arturia-keylab-49",
@@ -490,49 +544,104 @@
   ]
  },
  {
+  "id": "mono-03",
+  "track": "curated",
+  "mood": "mono",
+  "title": "KRK 스피커와 88건반 작업실",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1681683967405-7efef2cd810c?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 999
+  },
+  "credit": {
+   "author": "Techivation",
+   "handle": "techivation",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg"
+  },
+  "pins": [
+   {
+    "id": "mono-03-p1",
+    "x": 13,
+    "y": 32,
+    "item": "krk-rokit-5",
+    "match": "exact"
+   },
+   {
+    "id": "mono-03-p2",
+    "x": 55,
+    "y": 68,
+    "item": "ni-komplete-kontrol-s61",
+    "match": "similar"
+   },
+   {
+    "id": "mono-03-p3",
+    "x": 64,
+    "y": 56,
+    "item": "ua-apollo-twin-x",
+    "match": "similar"
+   },
+   {
+    "id": "mono-03-p4",
+    "x": 55,
+    "y": 12,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   }
+  ]
+ },
+ {
   "id": "mono-04",
   "track": "curated",
   "mood": "mono",
-  "title": "어쿠스틱 패널 탑뷰",
-  "subtitle": "흡음재 벽 · 펠트 매트 · 매직 키보드",
+  "title": "LG 모니터와 노트북 클램쉘 데스크",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1633227107351-68efdbd70432?w=1400&q=85&fm=jpg&fit=max",
+   "src": "https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=1400&q=85&fm=jpg&fit=max",
    "width": 1400,
-   "height": 2100
+   "height": 1120
   },
   "credit": {
-   "author": "isaac.",
+   "author": "Pakata Goh",
+   "handle": "pakata",
    "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-laptop-and-a-lamp-on-it-RZ9IvvvhC88"
+   "sourceUrl": "https://unsplash.com/photos/laptop-computer-beside-monitor-with-keyboard-and-mouse-EJMTKCZ00I0"
   },
   "pins": [
    {
     "id": "mono-04-p1",
-    "x": 48,
-    "y": 47,
+    "x": 60,
+    "y": 25,
     "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
     "id": "mono-04-p2",
-    "x": 33,
-    "y": 65,
-    "item": "apple-magic-keyboard",
-    "match": "exact"
+    "x": 88,
+    "y": 55,
+    "item": "lenovo-thinkpad-x1",
+    "match": "similar"
    },
    {
     "id": "mono-04-p3",
-    "x": 40,
-    "y": 72,
-    "item": "apple-magic-mouse",
-    "match": "exact"
+    "x": 55,
+    "y": 88,
+    "item": "logitech-mx-keys-mini",
+    "match": "similar"
    },
    {
     "id": "mono-04-p4",
-    "x": 55,
-    "y": 36,
-    "item": "benq-screenbar-halo",
+    "x": 70,
+    "y": 90,
+    "item": "logitech-mx-master-3s",
+    "match": "similar"
+   },
+   {
+    "id": "mono-04-p5",
+    "x": 12,
+    "y": 72,
+    "item": "sony-wh1000xm5",
     "match": "similar"
    }
   ]

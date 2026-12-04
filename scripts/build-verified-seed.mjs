@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds public/data/setups-seed.json from scripts/seed-source.json + scripts/catalog.mjs.
-// Every media URL (and every detail cut) is fetched for real (HTTP 200 + image/*), every YouTube ID is checked through
-// the official oEmbed endpoint, every brand official URL must answer 2xx/3xx, and the 5-colour
+// Every media URL (and every detail cut) is fetched for real (HTTP 200 + image/*), every brand official URL
+// a pin uses must answer 2xx/3xx, and the 5-colour
 // palette is extracted from the actual image pixels (k-means in headless Chromium).
 // Any failure aborts the build — no unverified entry is ever written.
 import fs from 'node:fs/promises';
@@ -32,14 +32,6 @@ async function verifyImage(url) {
   const buf = Buffer.from(await res.arrayBuffer());
   if (res.status !== 200 || !type.startsWith('image/')) throw new Error(`image check failed ${url} (${res.status} ${type})`);
   return { status: res.status, type, bytes: buf.length, dataUrl: `data:${type};base64,${buf.toString('base64')}` };
-}
-
-async function verifyOEmbed(videoId) {
-  const url = `https://www.youtube.com/oembed?url=${encodeURIComponent(`https://www.youtube.com/watch?v=${videoId}`)}&format=json`;
-  const res = await fetchWithRetry(url);
-  if (res.status !== 200) throw new Error(`oEmbed ${videoId} → ${res.status}`);
-  const j = await res.json();
-  return { title: j.title, author: j.author_name };
 }
 
 async function verifyLink(url) {
@@ -89,7 +81,6 @@ function resolvePin(setupId, pin) {
   const out = {
     id: pin.id,
     ...(typeof pin.x === 'number' ? { x: pin.x, y: pin.y } : {}),
-    ...(pin.atSec !== undefined ? { atSec: pin.atSec } : {}),
     match: pin.match,
     brand: item.brand,
     modelName: item.modelName,
@@ -109,7 +100,7 @@ function resolvePin(setupId, pin) {
 async function main() {
   const source = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/seed-source.json'), 'utf8'));
   const palette = await makePaletteExtractor();
-  const report = { images: 0, detailImages: 0, thumbnails: 0, oembed: 0, officialLinks: 0 };
+  const report = { images: 0, detailImages: 0, officialLinks: 0 };
   const setups = [];
   try {
     // only brand links that a pin actually resolves to are published, so only those are verified
@@ -119,12 +110,7 @@ async function main() {
 
     for (const s of source) {
       const img = await verifyImage(s.media.src);
-      if (s.media.kind === 'youtube') {
-        const o = await verifyOEmbed(s.media.videoId);
-        s.media.oembedTitle = o.title;
-        s.credit.author = o.author;
-        report.oembed++; report.thumbnails++;
-      } else report.images++;
+      report.images++;
       for (const d of s.detailImages ?? []) {
         const di = await verifyImage(d.url);
         if (d.linkedGearId && !s.pins.some((p) => p.id === d.linkedGearId)) throw new Error(`${s.id}: detail links unknown pin ${d.linkedGearId}`);

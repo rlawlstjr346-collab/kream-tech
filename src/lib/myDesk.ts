@@ -57,9 +57,8 @@ export function buildMyDeskSetup(args: { title: string; src: string; width: numb
     pinned: true,
     local: true,
     title: args.title.trim() || 'MY DESK',
-    subtitle: `내 데스크 · 기기 ${args.pins.length}개 태그`,
     media: { kind: 'image', src: args.src, width: args.width, height: args.height },
-    credit: { author: '본인 촬영', license: '등록자 소유 사진', sourceUrl: '', note: '이 브라우저의 IndexedDB에 원본이 저장되어 있습니다' },
+    credit: { author: 'MY DESK', handle: 'my.desk', license: '등록자 소유 사진', sourceUrl: '' },
     palette: args.palette,
     pins: args.pins,
     ...(args.detailImages?.length ? { detailImages: args.detailImages } : {}),
@@ -75,7 +74,6 @@ export function toSeedJson(setup: Setup, fileName: string): string {
     ...rest,
     id: 'my-desk-001',
     media: { ...setup.media, src: `/data/my-desk-001.${ext}` },
-    credit: { ...setup.credit, note: `원본 사진을 public/data/my-desk-001.${ext} 로 저장하세요` },
     pins: setup.pins.map((p, i) => ({ ...p, id: `my-desk-001-p${i + 1}` })),
     ...(setup.detailImages?.length
       ? {

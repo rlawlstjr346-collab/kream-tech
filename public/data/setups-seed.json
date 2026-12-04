@@ -1,21 +1,18 @@
 {
- "generatedAt": "2026-12-04T02:11:55.488Z",
+ "generatedAt": "2026-12-04T03:37:25.063Z",
  "verification": {
-  "images": 10,
+  "images": 12,
   "detailImages": 6,
-  "thumbnails": 0,
-  "oembed": 0,
   "officialLinks": 3
  },
- "count": 10,
+ "count": 12,
  "setups": [
   {
    "id": "my-desk-001",
    "track": "creator",
    "mood": "apple",
    "pinned": true,
-   "title": "MY DESK · PINNED #001",
-   "subtitle": "월넛 상판 위 Studio Display · 매직 키보드 · 레더 매트 — 자연광 한 줄",
+   "title": "월넛 데스크 위 Studio Display와 매직 키보드",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1625655164399-6e7b172727d3?w=1400&q=85&fm=jpg&fit=max",
@@ -24,9 +21,9 @@
    },
    "credit": {
     "author": "Oliur",
+    "handle": "ultralinx",
     "license": "Unsplash License",
-    "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU",
-    "note": "대표 레퍼런스 컷 — [+ 내 데스크 등록]으로 내 D5 풀샷 + 마크로 디테일 컷으로 교체"
+    "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU"
    },
    "pins": [
     {
@@ -108,17 +105,17 @@
    "detailImages": [
     {
      "url": "https://images.unsplash.com/photo-1625655164422-a954607ebca4?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "측면 앵글 — Studio Display와 월넛 상판 비율",
+     "caption": "측면 앵글",
      "linkedGearId": "my-desk-001-p1"
     },
     {
      "url": "https://images.unsplash.com/photo-1625655164397-08d7b11ab280?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "Magic Keyboard · 레더 데스크 매트 디테일",
+     "caption": "Magic Keyboard · 레더 매트",
      "linkedGearId": "my-desk-001-p3"
     },
     {
      "url": "https://images.unsplash.com/photo-1625655164412-0c08755ba052?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "Magic Mouse 마크로",
+     "caption": "Magic Mouse",
      "linkedGearId": "my-desk-001-p4"
     }
    ],
@@ -139,8 +136,7 @@
    "id": "apple-02",
    "track": "curated",
    "mood": "apple",
-   "title": "오크 쉘프 맥 미니 데스크",
-   "subtitle": "오크 선반 아래 Mac mini, 스크린바가 비추는 Studio Display",
+   "title": "오크 선반 아래 Mac mini가 놓인 데스크",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?w=1400&q=85&fm=jpg&fit=max",
@@ -149,6 +145,7 @@
    },
    "credit": {
     "author": "Faizur Rehman",
+    "handle": "fazurrehman",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/modern-home-office-desk-setup-with-computer-and-plants-xqh-RlfJVx4"
    },
@@ -247,8 +244,7 @@
    "id": "apple-03",
    "track": "curated",
    "mood": "apple",
-   "title": "와이드 모니터 & 맥북 프로",
-   "subtitle": "넓은 화면 아래 맥북 프로 서브, 노이즈캔슬링 헤드폰",
+   "title": "와이드 모니터와 맥북 프로",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1545665277-5937489579f2?w=1400&q=85&fm=jpg&fit=max",
@@ -257,6 +253,7 @@
    },
    "credit": {
     "author": "Joshua Aragon",
+    "handle": "goshua13",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/laptop-and-monitor-displaying-code-workspace-BMnhuwFYr7w"
    },
@@ -324,11 +321,118 @@
    }
   },
   {
+   "id": "apple-04",
+   "track": "curated",
+   "mood": "apple",
+   "title": "세로 모니터와 맥북 프로 트리플 스크린",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1542315192-1f61a1792f33?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Jannis Brandt",
+    "handle": "jannisbrandt",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/turned-on-flat-screen-monitors-and-macbook-pro-4mHaSX8zvJI"
+   },
+   "pins": [
+    {
+     "id": "apple-04-p1",
+     "x": 25,
+     "y": 30,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "DualUp 28MQ780 세로형 모니터",
+     "category": "모니터",
+     "estimatedPriceKrw": 790000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 듀얼업",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EB%93%80%EC%96%BC%EC%97%85",
+     "deltaQuery": "LG DualUp 28MQ780",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20DualUp%2028MQ780"
+    },
+    {
+     "id": "apple-04-p2",
+     "x": 46,
+     "y": 25,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    },
+    {
+     "id": "apple-04-p3",
+     "x": 72,
+     "y": 32,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2390000,
+     "priceBasis": "국내 출고가 (기본 구성)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "맥북 프로 14",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A7%A5%EB%B6%81%20%ED%94%84%EB%A1%9C%2014",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "apple-04-p4",
+     "x": 49,
+     "y": 61,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 키보드",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+    },
+    {
+     "id": "apple-04-p5",
+     "x": 62,
+     "y": 57,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 99000,
+     "priceBasis": "국내 공식가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "애플 매직 마우스",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+    }
+   ],
+   "palette": [
+    "#120F07",
+    "#2E2213",
+    "#714B2E",
+    "#447481",
+    "#A3AFB6"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 255927
+   }
+  },
+  {
    "id": "walnut-01",
    "track": "curated",
    "mood": "walnut",
-   "title": "정글 월넛 라이저",
-   "subtitle": "식물 사이 원목 라이저 · 헤드폰 · 우드 손목 받침",
+   "title": "식물 사이 원목 모니터 라이저",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1628702111864-3a335c9c016d?w=1400&q=85&fm=jpg&fit=max",
@@ -337,6 +441,7 @@
    },
    "credit": {
     "author": "Amari James",
+    "handle": "greaterbythehour2020",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-NVDNGQw2Wwg"
    },
@@ -420,7 +525,7 @@
    "detailImages": [
     {
      "url": "https://images.unsplash.com/photo-1628702112874-2e8c6808a3b1?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "같은 책상 측면 — 키보드 · 우드 손목 받침 · 헤드폰",
+     "caption": "키보드 · 우드 손목 받침",
      "linkedGearId": "walnut-01-p3"
     }
    ],
@@ -441,8 +546,7 @@
    "id": "walnut-02",
    "track": "curated",
    "mood": "walnut",
-   "title": "킨포크 무드 데스크",
-   "subtitle": "월넛 스탠드 위 맥북 · 레트로 키캡 · 에어팟 맥스",
+   "title": "월넛 스탠드 위 맥북과 레트로 키캡",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1758640920659-0bb864175983?w=1400&q=85&fm=jpg&fit=max",
@@ -451,6 +555,7 @@
    },
    "credit": {
     "author": "LOGAN WEAVER",
+    "handle": "lgnwvr",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/a-modern-desk-setup-with-laptop-and-books-xjyHDnA93Pk"
    },
@@ -535,8 +640,7 @@
    "id": "walnut-03",
    "track": "curated",
    "mood": "walnut",
-   "title": "스팟 라이트 월넛 데스크",
-   "subtitle": "펠트 매트 위 로우프로파일 키보드 · 맥북 · MX 마우스",
+   "title": "펠트 매트 위 로우프로파일 키보드와 맥북",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1736102790530-7c08d19911d4?w=1400&q=85&fm=jpg&fit=max",
@@ -545,6 +649,7 @@
    },
    "credit": {
     "author": "Jacob",
+    "handle": "kowalsky_studios_",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GullDyp-j10"
    },
@@ -614,12 +719,12 @@
    "detailImages": [
     {
      "url": "https://images.unsplash.com/photo-1736102790508-7ea2b19d6183?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "로우프로파일 키보드 · 애플워치 디테일",
+     "caption": "로우프로파일 키보드",
      "linkedGearId": "walnut-03-p3"
     },
     {
      "url": "https://images.unsplash.com/photo-1736102790521-dac1502db9ba?w=1400&q=85&fm=jpg&fit=max",
-     "caption": "아이폰 · 에어팟 프로 · 펠트 매트"
+     "caption": "아이폰 · 에어팟 프로"
     }
    ],
    "palette": [
@@ -636,27 +741,42 @@
    }
   },
   {
-   "id": "mono-01",
+   "id": "walnut-04",
    "track": "curated",
-   "mood": "mono",
-   "title": "블랙 월 시메트리",
-   "subtitle": "검은 벽 앞 울트라와이드와 우드 스피커 한 쌍",
+   "mood": "walnut",
+   "title": "스크린바 아래 월넛 상판 데스크",
    "media": {
     "kind": "image",
-    "src": "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?w=1400&q=85&fm=jpg&fit=max",
+    "src": "https://images.unsplash.com/photo-1659958661414-59d7bd483853?w=1400&q=85&fm=jpg&fit=max",
     "width": 1400,
-    "height": 933
+    "height": 2100
    },
    "credit": {
-    "author": "Dillon Shook",
+    "author": "Rafal Jedrzejek",
+    "handle": "snik3rs",
     "license": "Unsplash License",
-    "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-on-top-of-it-TJjTEJt0iHA"
+    "sourceUrl": "https://unsplash.com/photos/a-computer-on-a-desk-wCgkkP0xVK4"
    },
    "pins": [
     {
-     "id": "mono-01-p1",
-     "x": 50,
-     "y": 55,
+     "id": "walnut-04-p1",
+     "x": 25,
+     "y": 24,
+     "match": "similar",
+     "brand": "BenQ",
+     "modelName": "ScreenBar Halo 모니터 라이트",
+     "category": "조명",
+     "estimatedPriceKrw": 239000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "brand_expansion",
+     "kreamKeyword": "벤큐 스크린바",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94",
+     "officialUrl": "https://www.benq.com"
+    },
+    {
+     "id": "walnut-04-p2",
+     "x": 40,
+     "y": 38,
      "match": "similar",
      "brand": "LG",
      "modelName": "UltraFine 27UQ850 4K",
@@ -670,68 +790,53 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
     },
     {
-     "id": "mono-01-p2",
-     "x": 26,
-     "y": 58,
+     "id": "walnut-04-p3",
+     "x": 35,
+     "y": 62,
      "match": "similar",
-     "brand": "Audioengine",
-     "modelName": "A2+ Wireless",
-     "category": "오디오",
-     "estimatedPriceKrw": 399000,
+     "brand": "Keychron",
+     "modelName": "K3 Pro 로우프로파일 키보드",
+     "category": "키보드",
+     "estimatedPriceKrw": 159000,
      "priceBasis": "국내 정식 유통가 추정",
      "catalogType": "kream_tech",
-     "kreamKeyword": "오디오엔진 A2",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%98%A4%EB%94%94%EC%98%A4%EC%97%94%EC%A7%84%20A2"
+     "kreamKeyword": "키크론 K3",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%ED%82%A4%ED%81%AC%EB%A1%A0%20K3",
+     "switchType": "linear"
     },
     {
-     "id": "mono-01-p3",
-     "x": 50,
-     "y": 71,
+     "id": "walnut-04-p4",
+     "x": 45,
+     "y": 64,
      "match": "similar",
-     "brand": "Apple",
-     "modelName": "Magic Keyboard (한국어)",
-     "category": "키보드",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
      "estimatedPriceKrw": 139000,
-     "priceBasis": "국내 공식가",
+     "priceBasis": "국내 정식 유통가",
      "catalogType": "kream_tech",
-     "kreamKeyword": "애플 매직 키보드",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
-    },
-    {
-     "id": "mono-01-p4",
-     "x": 48,
-     "y": 88,
-     "match": "similar",
-     "brand": "Herman Miller",
-     "modelName": "Eames Molded Plastic Armchair",
-     "category": "체어",
-     "estimatedPriceKrw": 690000,
-     "priceBasis": "국내 공식 리테일가 추정",
-     "catalogType": "brand_expansion",
-     "kreamKeyword": "임스 체어",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%9E%84%EC%8A%A4%20%EC%B2%B4%EC%96%B4",
-     "officialUrl": "https://www.hermanmiller.com"
+     "kreamKeyword": "로지텍 MX Master 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
     }
    ],
    "palette": [
-    "#0B090A",
-    "#161311",
-    "#26221F",
-    "#3A3632",
-    "#968B83"
+    "#0E1316",
+    "#242524",
+    "#26454B",
+    "#6C361C",
+    "#9D6B48"
    ],
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
-    "bytes": 188857
+    "bytes": 238970
    }
   },
   {
-   "id": "mono-02",
+   "id": "mono-01",
    "track": "curated",
    "mood": "mono",
-   "title": "몬스테라 듀얼 스튜디오",
-   "subtitle": "세로 모니터 · 키라이트 · 키크론 키보드",
+   "title": "세로 모니터와 키라이트가 있는 데스크",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1616440347437-b1c73416efc2?w=1400&q=85&fm=jpg&fit=max",
@@ -740,12 +845,13 @@
    },
    "credit": {
     "author": "Roberto Nickson",
+    "handle": "rpnickson",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-white-wooden-desk-Gvm2wM3V5PA"
    },
    "pins": [
     {
-     "id": "mono-02-p1",
+     "id": "mono-01-p1",
      "x": 35,
      "y": 50,
      "match": "similar",
@@ -761,7 +867,7 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20DualUp%2028MQ780"
     },
     {
-     "id": "mono-02-p2",
+     "id": "mono-01-p2",
      "x": 62,
      "y": 45,
      "match": "similar",
@@ -777,7 +883,7 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
     },
     {
-     "id": "mono-02-p3",
+     "id": "mono-01-p3",
      "x": 50,
      "y": 72,
      "match": "similar",
@@ -792,7 +898,7 @@
      "switchType": "linear"
     },
     {
-     "id": "mono-02-p4",
+     "id": "mono-01-p4",
      "x": 65,
      "y": 75,
      "match": "similar",
@@ -806,7 +912,7 @@
      "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
     },
     {
-     "id": "mono-02-p5",
+     "id": "mono-01-p5",
      "x": 5,
      "y": 72,
      "match": "similar",
@@ -835,11 +941,10 @@
    }
   },
   {
-   "id": "mono-03",
+   "id": "mono-02",
    "track": "curated",
    "mood": "mono",
-   "title": "플랜트 홈 스튜디오",
-   "subtitle": "자연광 속 스탠드 스피커 · 미니 건반 · 맥북",
+   "title": "자연광 홈 스튜디오",
    "media": {
     "kind": "image",
     "src": "https://images.unsplash.com/photo-1794645808003-4bcdf6fa9590?w=1400&q=85&fm=jpg&fit=max",
@@ -848,12 +953,13 @@
    },
    "credit": {
     "author": "Hanna Lazar",
+    "handle": "potokvarte",
     "license": "Unsplash License",
     "sourceUrl": "https://unsplash.com/photos/home-music-studio-with-desk-equipment-ldySpw0PySY"
    },
    "pins": [
     {
-     "id": "mono-03-p1",
+     "id": "mono-02-p1",
      "x": 13,
      "y": 20,
      "match": "similar",
@@ -867,7 +973,7 @@
      "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%EB%8B%B4%20%EC%98%A4%EB%94%94%EC%98%A4%20%EC%8A%A4%ED%94%BC%EC%BB%A4"
     },
     {
-     "id": "mono-03-p2",
+     "id": "mono-02-p2",
      "x": 45,
      "y": 35,
      "match": "similar",
@@ -883,7 +989,7 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
     },
     {
-     "id": "mono-03-p3",
+     "id": "mono-02-p3",
      "x": 20,
      "y": 55,
      "match": "similar",
@@ -899,7 +1005,7 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20MDR-MV1"
     },
     {
-     "id": "mono-03-p4",
+     "id": "mono-02-p4",
      "x": 88,
      "y": 55,
      "match": "similar",
@@ -927,27 +1033,117 @@
    }
   },
   {
+   "id": "mono-03",
+   "track": "curated",
+   "mood": "mono",
+   "title": "KRK 스피커와 88건반 작업실",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1681683967405-7efef2cd810c?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 999
+   },
+   "credit": {
+    "author": "Techivation",
+    "handle": "techivation",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg"
+   },
+   "pins": [
+    {
+     "id": "mono-03-p1",
+     "x": 13,
+     "y": 32,
+     "match": "exact",
+     "brand": "KRK",
+     "modelName": "ROKIT 5 G4 스튜디오 모니터 스피커 (1통)",
+     "category": "오디오",
+     "estimatedPriceKrw": 250000,
+     "priceBasis": "국내 정식 유통가 추정 (1통)",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "KRK 로킷",
+     "kreamUrl": "https://kream.co.kr/search?keyword=KRK%20%EB%A1%9C%ED%82%B7"
+    },
+    {
+     "id": "mono-03-p2",
+     "x": 55,
+     "y": 68,
+     "match": "similar",
+     "brand": "Native Instruments",
+     "modelName": "Komplete Kontrol S61 MK3 마스터 건반",
+     "category": "악기·신디",
+     "estimatedPriceKrw": 1090000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "컴플리트 컨트롤",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%BB%B4%ED%94%8C%EB%A6%AC%ED%8A%B8%20%EC%BB%A8%ED%8A%B8%EB%A1%A4"
+    },
+    {
+     "id": "mono-03-p3",
+     "x": 64,
+     "y": 56,
+     "match": "similar",
+     "brand": "Universal Audio",
+     "modelName": "Apollo Twin X DUO 오디오 인터페이스",
+     "category": "오디오",
+     "estimatedPriceKrw": 1390000,
+     "priceBasis": "국내 정식 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "아폴로 트윈",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%ED%8F%B4%EB%A1%9C%20%ED%8A%B8%EC%9C%88"
+    },
+    {
+     "id": "mono-03-p4",
+     "x": 55,
+     "y": 12,
+     "match": "similar",
+     "brand": "LG",
+     "modelName": "UltraFine 27UQ850 4K",
+     "category": "모니터",
+     "estimatedPriceKrw": 690000,
+     "priceBasis": "국내 유통가 추정",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "LG 울트라파인 모니터",
+     "kreamUrl": "https://kream.co.kr/search?keyword=LG%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%ED%8C%8C%EC%9D%B8%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+     "deltaQuery": "LG UltraFine 27",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
+    }
+   ],
+   "palette": [
+    "#191716",
+    "#322D2A",
+    "#514A44",
+    "#796B66",
+    "#C6AD91"
+   ],
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 276093
+   }
+  },
+  {
    "id": "mono-04",
    "track": "curated",
    "mood": "mono",
-   "title": "어쿠스틱 패널 탑뷰",
-   "subtitle": "흡음재 벽 · 펠트 매트 · 매직 키보드",
+   "title": "LG 모니터와 노트북 클램쉘 데스크",
    "media": {
     "kind": "image",
-    "src": "https://images.unsplash.com/photo-1633227107351-68efdbd70432?w=1400&q=85&fm=jpg&fit=max",
+    "src": "https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=1400&q=85&fm=jpg&fit=max",
     "width": 1400,
-    "height": 2100
+    "height": 1120
    },
    "credit": {
-    "author": "isaac.",
+    "author": "Pakata Goh",
+    "handle": "pakata",
     "license": "Unsplash License",
-    "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-laptop-and-a-lamp-on-it-RZ9IvvvhC88"
+    "sourceUrl": "https://unsplash.com/photos/laptop-computer-beside-monitor-with-keyboard-and-mouse-EJMTKCZ00I0"
    },
    "pins": [
     {
      "id": "mono-04-p1",
-     "x": 48,
-     "y": 47,
+     "x": 60,
+     "y": 25,
      "match": "similar",
      "brand": "LG",
      "modelName": "UltraFine 27UQ850 4K",
@@ -962,59 +1158,76 @@
     },
     {
      "id": "mono-04-p2",
-     "x": 33,
-     "y": 65,
-     "match": "exact",
-     "brand": "Apple",
-     "modelName": "Magic Keyboard (한국어)",
-     "category": "키보드",
-     "estimatedPriceKrw": 139000,
-     "priceBasis": "국내 공식가",
+     "x": 88,
+     "y": 55,
+     "match": "similar",
+     "brand": "Lenovo",
+     "modelName": "ThinkPad X1 Carbon Gen 13",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 2590000,
+     "priceBasis": "국내 출고가 추정",
      "catalogType": "kream_tech",
-     "kreamKeyword": "애플 매직 키보드",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%ED%82%A4%EB%B3%B4%EB%93%9C"
+     "kreamKeyword": "씽크패드 X1 카본",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C%20X1%20%EC%B9%B4%EB%B3%B8",
+     "deltaQuery": "ThinkPad X1 Carbon",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=ThinkPad%20X1%20Carbon"
     },
     {
      "id": "mono-04-p3",
-     "x": 40,
-     "y": 72,
-     "match": "exact",
-     "brand": "Apple",
-     "modelName": "Magic Mouse",
-     "category": "맥·PC",
-     "estimatedPriceKrw": 99000,
-     "priceBasis": "국내 공식가",
+     "x": 55,
+     "y": 88,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "MX Keys Mini",
+     "category": "키보드",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
      "catalogType": "kream_tech",
-     "kreamKeyword": "애플 매직 마우스",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
+     "kreamKeyword": "로지텍 MX Keys Mini",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Keys%20Mini"
     },
     {
      "id": "mono-04-p4",
-     "x": 55,
-     "y": 36,
+     "x": 70,
+     "y": 90,
      "match": "similar",
-     "brand": "BenQ",
-     "modelName": "ScreenBar Halo 모니터 라이트",
-     "category": "조명",
-     "estimatedPriceKrw": 239000,
-     "priceBasis": "국내 정식 유통가 추정",
-     "catalogType": "brand_expansion",
-     "kreamKeyword": "벤큐 스크린바",
-     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%B2%A4%ED%81%90%20%EC%8A%A4%ED%81%AC%EB%A6%B0%EB%B0%94",
-     "officialUrl": "https://www.benq.com"
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "estimatedPriceKrw": 139000,
+     "priceBasis": "국내 정식 유통가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "로지텍 MX Master 3S",
+     "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
+    },
+    {
+     "id": "mono-04-p5",
+     "x": 12,
+     "y": 72,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "estimatedPriceKrw": 429000,
+     "priceBasis": "국내 출고가",
+     "catalogType": "kream_tech",
+     "kreamKeyword": "WH-1000XM5",
+     "kreamUrl": "https://kream.co.kr/search?keyword=WH-1000XM5",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
     }
    ],
    "palette": [
-    "#0F140E",
-    "#322F24",
-    "#5C5548",
-    "#948C82",
-    "#D2CDC7"
+    "#061522",
+    "#1C3040",
+    "#C5BDBA",
+    "#485762",
+    "#8B898B"
    ],
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
-    "bytes": 369589
+    "bytes": 242149
    }
   }
  ]

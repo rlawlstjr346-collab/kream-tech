@@ -84,3 +84,8 @@ export function playKey(profile: SwitchProfile, keySeed = 0, isSpace = false) {
     ring.stop(t + 0.05);
   }
 }
+
+/** four-stroke demo burst (Q · W · E · Space rhythm) for the 28px ♪ 타건음 pill */
+export function playDemo(profile: SwitchProfile) {
+  [0, 110, 190, 300].forEach((ms, i) => setTimeout(() => playKey(profile, i * 3 + 1, i === 3), ms));
+}

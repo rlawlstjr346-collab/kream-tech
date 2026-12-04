@@ -1,4 +1,4 @@
-import type { Mood, Setup, Track } from './types';
+import type { Mood, Setup } from './types';
 import { MOODS } from './types';
 
 export type MoodTab = 'all' | Mood;
@@ -13,12 +13,6 @@ export const MOOD_TABS: { id: MoodTab; label: string }[] = [
   { id: 'all', label: '전체' },
   ...MOODS.map((m) => ({ id: m, label: MOOD_LABEL[m] })),
 ];
-
-export const TRACK_BADGE: Record<Track, string> = {
-  curated: 'CURATED',
-  video: 'VIDEO TOUR',
-  creator: 'MY DESK',
-};
 
 const SYNONYMS: [RegExp, string][] = [
   [/월넛|호두|우드|원목/, 'walnut'],
@@ -44,7 +38,7 @@ export function normalizeQuery(q: string): string[] {
 
 function haystack(s: Setup): string {
   return [
-    s.title, s.subtitle, s.mood, s.track,
+    s.title, s.credit.handle, s.mood,
     ...s.pins.flatMap((p) => [p.brand, p.modelName, p.category, p.kreamKeyword]),
   ].join(' ').toLowerCase();
 }

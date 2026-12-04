@@ -1,4 +1,4 @@
-export type Track = 'curated' | 'video' | 'creator';
+export type Track = 'curated' | 'creator';
 /** 정적 데스크테리어 3무드 */
 export type Mood = 'apple' | 'walnut' | 'mono';
 export const MOODS: Mood[] = ['apple', 'walnut', 'mono'];
@@ -8,12 +8,10 @@ export const GEAR_CATEGORIES: GearCategory[] = ['키보드', '모니터', '맥·
 
 export interface Pin {
   id: string;
-  /** % from left (0–100). Absent for video gear rows. */
+  /** % from left (0–100) */
   x?: number;
   /** % from top (0–100). */
   y?: number;
-  /** seconds into the video where this gear is shown (video track). null = 설명란 기재, 구간 미지정 */
-  atSec?: number | null;
   /** exact = 사진 속 실물과 동일 모델, similar = 사진 속 사물과 같은 계열의 KREAM 연결 추천 */
   match: 'exact' | 'similar';
   brand: string;
@@ -31,7 +29,6 @@ export interface Pin {
 }
 
 export interface ImageMedia { kind: 'image'; src: string; width: number; height: number }
-export interface YoutubeMedia { kind: 'youtube'; videoId: string; startSec: number; endSec: number; src: string; width: number; height: number; oembedTitle?: string }
 
 /** 상세 모달 2~5장째: 같은 책상의 기기 마크로 · 디테일 컷 */
 export interface DetailImage {
@@ -46,10 +43,11 @@ export interface Setup {
   track: Track;
   mood: Mood;
   pinned?: boolean;
+  /** alt text only — never rendered as a caption */
   title: string;
-  subtitle: string;
-  media: ImageMedia | YoutubeMedia;
-  credit: { author: string; license: string; sourceUrl: string; note?: string };
+  media: ImageMedia;
+  /** handle = photographer's Unsplash username (shown as @handle under the tile) */
+  credit: { author: string; handle: string; license: string; sourceUrl: string };
   palette: string[];
   pins: Pin[];
   detailImages?: DetailImage[];
@@ -59,7 +57,7 @@ export interface Setup {
 
 export interface SeedFile {
   generatedAt: string;
-  verification: { images: number; thumbnails: number; oembed: number; officialLinks: number };
+  verification: { images: number; detailImages: number; officialLinks: number };
   count: number;
   setups: Setup[];
 }

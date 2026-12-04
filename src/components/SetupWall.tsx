@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Pin, Setup } from '@/lib/types';
 import type { Rect } from '@/lib/placement';
 import SetupCard from './SetupCard';
-import GearHoverCard from './GearHoverCard';
+import GearTag from './GearTag';
 
 interface Props {
   setups: Setup[];
@@ -13,7 +13,7 @@ interface Props {
   emptyText?: string;
 }
 
-interface Active { setupId: string; pin: Pin; index: number; rect: Rect }
+interface Active { setupId: string; pin: Pin; rect: Rect }
 
 export default function SetupWall({ setups, onOpen, emptyAction, emptyText }: Props) {
   const [active, setActive] = useState<Active | null>(null);
@@ -28,9 +28,9 @@ export default function SetupWall({ setups, onOpen, emptyAction, emptyText }: Pr
     closeTimer.current = setTimeout(() => setActive(null), 140);
   }, [cancelClose]);
 
-  const onPinEnter = useCallback((setup: Setup, pin: Pin, index: number, rect: Rect) => {
+  const onPinEnter = useCallback((setup: Setup, pin: Pin, rect: Rect) => {
     cancelClose();
-    setActive({ setupId: setup.id, pin, index, rect });
+    setActive({ setupId: setup.id, pin, rect });
   }, [cancelClose]);
 
   useEffect(() => {
@@ -47,9 +47,9 @@ export default function SetupWall({ setups, onOpen, emptyAction, emptyText }: Pr
   if (!setups.length) {
     return (
       <div className="flex flex-col items-center gap-3 py-24 text-center">
-        <p className="text-[15px] text-ink">{emptyText ?? '조건에 맞는 셋업이 없습니다.'}</p>
+        <p className="text-[15px] text-ink-meta">{emptyText ?? '조건에 맞는 셋업이 없습니다.'}</p>
         {emptyAction && (
-          <button type="button" onClick={emptyAction.onClick} className="h-[30px] rounded-[30px] bg-white px-3 text-[13px] font-semibold text-[#09090B]">
+          <button type="button" onClick={emptyAction.onClick} className="h-8 rounded-full border border-line-hover px-3.5 text-[13px] font-medium text-ink transition-colors duration-150 hover:bg-white/[0.04]">
             {emptyAction.label}
           </button>
         )}
@@ -73,10 +73,9 @@ export default function SetupWall({ setups, onOpen, emptyAction, emptyText }: Pr
         ))}
       </div>
       {active && (
-        <GearHoverCard
+        <GearTag
           key={active.pin.id}
           pin={active.pin}
-          index={active.index}
           anchor={active.rect}
           onEnter={cancelClose}
           onLeave={scheduleClose}

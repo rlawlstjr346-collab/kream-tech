@@ -232,7 +232,7 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
         {/* form */}
         <aside className="scroll-thin flex min-h-0 flex-1 flex-col lg:w-[32%] lg:overflow-y-auto">
           <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-surface/95 px-5 py-3 backdrop-blur-md">
-            <span className="rounded-[3px] bg-white px-1.5 py-[2px] text-[10px] font-extrabold tracking-[0.08em] text-[#09090B]">MY DESK STUDIO</span>
+            <span className="text-[13px] font-medium text-ink-meta">내 데스크 등록</span>
             <button type="button" onClick={onClose} aria-label="닫기 (ESC)" className="grid size-8 place-items-center rounded-full text-ink hover:bg-white/10"><IconClose size={18} /></button>
           </div>
           <div className="flex flex-1 flex-col gap-4 px-5 pb-4 pt-4">

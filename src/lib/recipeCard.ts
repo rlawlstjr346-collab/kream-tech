@@ -1,6 +1,6 @@
 // Canvas API: setup photo + 5-colour palette + gear list → one editorial spec card PNG.
 import type { Setup } from './types';
-import { MOOD_LABEL, TRACK_BADGE } from './filters';
+import { MOOD_LABEL } from './filters';
 import { formatKrw } from './format';
 
 function loadImage(src: string): Promise<HTMLImageElement> {
@@ -47,7 +47,7 @@ export async function renderRecipeCard(setup: Setup): Promise<Blob> {
   ctx.fillText('KREAM TECH', PAD, y);
   ctx.font = font(600, 16);
   ctx.fillStyle = '#A1A1AA';
-  const meta = `${TRACK_BADGE[setup.track]} · ${MOOD_LABEL[setup.mood]} · SETUP RECIPE`;
+  const meta = `@${setup.credit.handle} · ${MOOD_LABEL[setup.mood]} · SETUP RECIPE`;
   ctx.fillText(meta, W - PAD - ctx.measureText(meta).width, y + 12);
   y += 64;
   ctx.fillStyle = '#F4F4F5';

@@ -4,7 +4,7 @@ import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
 import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
 import { filterSetups, interleaveByMood, moodCounts, MOOD_TABS } from '@/lib/filters';
-import { computePlacement, isInsideViewport, CARD_W } from '@/lib/placement';
+import { placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
 import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
 import { kmeansPalette } from '@/lib/palette';
@@ -15,10 +15,11 @@ const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
 describe('① seed schema', () => {
-  it('is exactly 10 static photo setups across the three moods, MY DESK pinned first', () => {
-    expect(setups).toHaveLength(10);
-    expect(seed.count).toBe(10);
-    expect(setups.every((s) => s.media.kind === 'image' && s.track !== 'video')).toBe(true);
+  it('is exactly 12 real desk photos across the three moods, MY DESK pinned first, every tile credited by @handle', () => {
+    expect(setups).toHaveLength(12);
+    expect(seed.count).toBe(12);
+    expect(setups.every((s) => s.media.kind === 'image')).toBe(true);
+    for (const s of setups) expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._]+$/i);
     for (const m of MOODS) expect(setups.filter((s) => s.mood === m).length, m).toBeGreaterThanOrEqual(3);
     expect(setups.filter((s) => s.pinned).map((s) => s.id)).toEqual(['my-desk-001']);
   });
@@ -132,8 +133,7 @@ describe('③ banned copy', () => {
 describe('④ pin coordinates & reverse gear filter', () => {
   it('all image pins are inside 0 ≤ x, y ≤ 100', () => {
     for (const { s, p } of allPins) {
-      if (s.media.kind === 'youtube') continue;
-      expect(typeof p.x).toBe('number');
+      expect(typeof p.x, s.id).toBe('number');
       expect(p.x!).toBeGreaterThanOrEqual(0);
       expect(p.x!).toBeLessThanOrEqual(100);
       expect(p.y!).toBeGreaterThanOrEqual(0);
@@ -143,7 +143,7 @@ describe('④ pin coordinates & reverse gear filter', () => {
 
   it('전체 feed: pinned first, then moods round-robin with no two adjacent tiles of the same mood', () => {
     const all = filterSetups(setups, { mood: 'all', query: '' });
-    expect(all).toHaveLength(10);
+    expect(all).toHaveLength(12);
     expect(all[0].id).toBe('my-desk-001');
     const rest = all.slice(1).map((s) => s.mood);
     for (let i = 1; i < rest.length - 1; i++) expect(rest[i]).not.toBe(rest[i - 1]);
@@ -153,8 +153,8 @@ describe('④ pin coordinates & reverse gear filter', () => {
   it('mood tabs + counts + search compose', () => {
     expect(MOOD_TABS.map((t) => t.id)).toEqual(['all', 'apple', 'walnut', 'mono']);
     const counts = moodCounts(setups);
-    expect(counts.all).toBe(10);
-    expect(counts.apple + counts.walnut + counts.mono).toBe(10);
+    expect(counts.all).toBe(12);
+    expect(counts.apple + counts.walnut + counts.mono).toBe(12);
     for (const m of MOODS) {
       const r = filterSetups(setups, { mood: m, query: '' });
       expect(r.length, m).toBe(counts[m]);
@@ -169,21 +169,54 @@ describe('④ pin coordinates & reverse gear filter', () => {
   });
 });
 
-describe('hover card placement never leaves the viewport', () => {
-  const card = { width: CARD_W, height: 330 };
+describe('IKEA product tag placement never leaves the viewport', () => {
+  const tag = { width: TAG_W, height: 74 };
   const viewports = [[390, 844], [1440, 900], [2560, 1440]];
-  it.each(viewports)('%ix%i — every pin position', (vw, vh) => {
-    for (let x = 0; x <= vw; x += vw / 20) {
-      for (let y = 60; y <= vh; y += vh / 12) {
-        const pin = { left: x - 5, top: y - 5, width: 10, height: 10 };
-        const pl = computePlacement(pin, card, vw, vh, (x / vw) * 100);
-        expect(isInsideViewport(pl, card, vw, vh), `${vw}x${vh} @${x},${y}`).toBe(true);
+  it.each(viewports)('%ix%i — every hotspot position', (vw, vh) => {
+    for (let x = 0; x <= vw - 26; x += vw / 24) {
+      for (let y = 0; y <= vh - 26; y += vh / 16) {
+        const pl = placeTag({ left: x, top: y, width: 26, height: 26 }, tag, vw, vh);
+        expect(isInsideViewport(pl, tag, vw, vh), `${vw}x${vh} @${x},${y}`).toBe(true);
       }
     }
   });
-  it('opens toward the inside of the image (left half → right side)', () => {
-    expect(computePlacement({ left: 200, top: 400, width: 10, height: 10 }, card, 1440, 900, 20).side).toBe('right');
-    expect(computePlacement({ left: 1300, top: 400, width: 10, height: 10 }, card, 1440, 900, 90).side).toBe('left');
+  it('sits above the dot, left-aligned (IKEA --top-left), and flips at the edges', () => {
+    const mid = placeTag({ left: 400, top: 400, width: 26, height: 26 }, tag, 1440, 900);
+    expect([mid.v, mid.h, mid.left, mid.top]).toEqual(['top', 'left', 400, 400 - 8 - 74]);
+    expect(placeTag({ left: 400, top: 20, width: 26, height: 26 }, tag, 1440, 900).v).toBe('bottom');
+    expect(placeTag({ left: 1400, top: 400, width: 26, height: 26 }, tag, 1440, 900).h).toBe('right');
+  });
+});
+
+describe('⑤ design contamination contract — no invented chrome survives', () => {
+  const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+  const sources = [
+    'public/data/setups-seed.json',
+    'scripts/seed-source.json',
+    ...fs.readdirSync(path.join(ROOT, 'src/components')).map((f) => `src/components/${f}`),
+    ...fs.readdirSync(path.join(ROOT, 'src/lib')).map((f) => `src/lib/${f}`),
+    'src/app/page.tsx',
+    'src/app/layout.tsx',
+  ];
+  // the brief's explicit list — banned everywhere, data included
+  const banned = [/PINNED #001/, /CURATED/, /내 D5 풀샷/, /합계\s*[~≈]/, /셋업 레시피 PNG/];
+  it.each(sources.map((f) => [f]))('%s is clean', (f) => {
+    const text = read(f as string);
+    for (const re of banned) expect(text, `${f} ${re}`).not.toMatch(re);
+  });
+  // removed wall / tag / modal chrome — banned in the components that render the archive
+  const uiFiles = ['SetupCard.tsx', 'SetupWall.tsx', 'GearTag.tsx', 'Hotspot.tsx', 'SetupDetailModal.tsx', 'Header.tsx', 'KreamTechApp.tsx', 'PaletteBar.tsx'].map((f) => `src/components/${f}`);
+  const uiBanned = [/KREAM 시세/, /DELTA 스펙/, /KREAM TECH<\/span>/, /유사 추천|유사 모델/, /priceBasis/, /국내 공식 출고가/, /사진에 마우스를 올리면/, /태그 기기/, /pad2\(/, /setupTotalKrw/, /Q', 'W', 'E', 'R'/];
+  it.each(uiFiles.map((f) => [f]))('%s renders none of the removed chrome', (f) => {
+    const text = read(f as string);
+    for (const re of uiBanned) expect(text, `${f} ${re}`).not.toMatch(re);
+  });
+  it('removed components stay removed', () => {
+    for (const f of ['GearHoverCard.tsx', 'KeyboardSoundBar.tsx']) expect(fs.existsSync(path.join(ROOT, 'src/components', f))).toBe(false);
+  });
+  it('the measured token sheet exists and records every reference', () => {
+    const doc = read('docs/live-design-tokens.md');
+    for (const ref of ['savee.com', 'cosmos.so', 'ikea.com', 'kream.co.kr', 'linear.app', '#08090A', 'pxmf__shoppable-image__dot', 'social-product__item']) expect(doc).toContain(ref);
   });
 });
 

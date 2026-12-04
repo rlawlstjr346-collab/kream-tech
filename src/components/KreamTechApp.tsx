@@ -117,7 +117,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
     window.scrollTo({ top: 0 });
   }, []);
 
-  const gearCount = useMemo(() => visible.reduce((a, s) => a + s.pins.length, 0), [visible]);
 
   return (
     <div className="min-h-dvh bg-canvas">
@@ -139,39 +138,25 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
           <BrandMapView setups={allSetups} />
         ) : (
           <>
-            <div className="flex h-12 items-center justify-between text-[13px] text-ink-meta">
-              <h1 className="text-[13px] font-normal">
-                {view === 'board' ? (
-                  <>내 보드 <span className="tnum font-bold text-ink">{boardSetups.length}</span></>
-                ) : (
-                  <>
-                    셋업 <span className="tnum font-bold text-ink">{visible.length}</span>
-                    <span className="mx-2 text-white/20">|</span>
-                    태그 기기 <span className="tnum font-bold text-ink">{gearCount}</span>
-                  </>
-                )}
-              </h1>
-              <span className="hidden sm:inline">사진에 마우스를 올리면 기기 핀이 켜집니다</span>
-            </div>
+            <h1 className="sr-only">{view === 'board' ? `내 보드 ${boardSetups.length}` : `KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
+            <div className="h-6" aria-hidden />
             <SetupWall
               setups={list}
               onOpen={setOpenId}
-              emptyText={view === 'board' ? '보드에 저장한 셋업이 없습니다. 상세 화면에서 [보드 저장]을 눌러 모아보세요.' : '조건에 맞는 셋업이 없습니다.'}
+              emptyText={view === 'board' ? '저장한 셋업이 없습니다.' : '조건에 맞는 셋업이 없습니다.'}
               emptyAction={view === 'board' ? { label: 'STYLE 아카이브 보기', onClick: () => setView('style') } : { label: '필터 초기화', onClick: reset }}
             />
           </>
         )}
       </main>
 
-      <footer className="mx-auto mt-10 max-w-[var(--content-max)] border-t border-line px-[var(--gutter)] py-8 text-[12px] leading-5 text-ink-meta">
-        <p>KREAM TECH STYLE ARCHIVE — kream.co.kr STYLE 탭 실측 구조 기반 블랙 에디션 포트폴리오. KREAM과 제휴되지 않은 개인 프로젝트입니다.</p>
-        <p>사진: Unsplash License(각 상세 화면에 작가 표기). 사진 속 기기와 같은 계열의 KREAM 품목을 연결하며, 예상가는 기기별 가격 기준에 따른 추정치입니다.</p>
+      <footer className="mx-auto mt-16 max-w-[var(--content-max)] border-t border-line px-[var(--gutter)] py-8 text-[12px] leading-5 text-ink-muted">
+        <p>KREAM과 제휴되지 않은 개인 포트폴리오 · 사진 Unsplash License · 가격은 추정치</p>
       </footer>
 
       {openSetup && (
         <SetupDetailModal
           setup={openSetup}
-          position={{ index: Math.max(0, openIndex), total: list.length || 1 }}
           saved={board.includes(openSetup.id)}
           onToggleSave={toggleSave}
           onClose={() => setOpenId(null)}
