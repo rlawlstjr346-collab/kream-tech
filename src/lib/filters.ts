@@ -1,29 +1,29 @@
 import type { Mood, Pin, Setup, Track } from './types';
+import { PERSONAS } from './types';
 
-export type MoodTab = 'all' | 'walnut-black' | 'minimal-silver' | 'vintage-analog' | 'all-black' | 'press' | 'video';
+export type MoodTab = 'all' | Mood;
 
 export const MOOD_TABS: { id: MoodTab; label: string }[] = [
   { id: 'all', label: '전체' },
-  { id: 'walnut-black', label: '월넛 & 블랙' },
-  { id: 'minimal-silver', label: '미니멀 실버' },
-  { id: 'vintage-analog', label: '빈티지 아날로그' },
-  { id: 'all-black', label: '올블랙 스튜디오' },
-  { id: 'press', label: '브랜드 프레스킷' },
-  { id: 'video', label: '유튜브 셋업 투어' },
+  { id: 'dev', label: '개발자 · 코딩' },
+  { id: 'music', label: '뮤지션 · 작업실' },
+  { id: 'gamer', label: '게이머 · 배틀스테이션' },
+  { id: 'otaku', label: '오타쿠 · 서브컬처' },
+  { id: 'minimal', label: '월넛 · 미니멀' },
+  { id: 'video', label: '셋업 투어 영상' },
 ];
 
 export const MOOD_LABEL: Record<Mood, string> = {
-  'walnut-black': '월넛 & 블랙',
-  'minimal-silver': '미니멀 실버',
-  'vintage-analog': '빈티지 아날로그',
-  'all-black': '올블랙 스튜디오',
-  press: '브랜드 프레스킷',
-  video: '유튜브 셋업 투어',
+  dev: '개발자 · 코딩',
+  music: '뮤지션 · 작업실',
+  gamer: '게이머 · 배틀스테이션',
+  otaku: '오타쿠 · 서브컬처',
+  minimal: '월넛 · 미니멀',
+  video: '셋업 투어 영상',
 };
 
 export const TRACK_BADGE: Record<Track, string> = {
-  curated: 'CURATED 4K',
-  press: 'PRESS KIT',
+  curated: 'CURATED',
   video: 'VIDEO TOUR',
   creator: 'MY DESK',
 };
@@ -33,18 +33,28 @@ export interface GearChip { id: string; label: string; test: (p: Pin) => boolean
 export const GEAR_CHIPS: GearChip[] = [
   { id: 'hhkb', label: '#HHKB', test: (p) => p.brand === 'HHKB' },
   { id: 'studio-display', label: '#Studio Display', test: (p) => /Studio Display/i.test(p.modelName) },
-  { id: 'macbook-pro', label: '#MacBook Pro', test: (p) => /MacBook Pro/i.test(p.modelName) },
+  { id: 'synth-speaker', label: '#신디·스피커', test: (p) => p.category === '악기·신디' || (p.category === '오디오' && /모니터 스피커|스튜디오 모니터/.test(p.modelName)) },
+  { id: 'rtx-oled', label: '#RTX·OLED', test: (p) => /RTX|OLED/i.test(p.modelName) && (p.category === '맥·PC' || p.category === '모니터' || p.category === '게이밍') },
+  { id: 'deck-figure', label: '#스팀덱·피규어', test: (p) => p.category === '피규어·토이' || /Steam Deck/i.test(p.modelName) },
   { id: 'walnut-shelf', label: '#Walnut Shelf', test: (p) => p.category === '데스크·선반' && /(Shelf|Cockpit|Monitor Stand|선반)/i.test(p.modelName) },
   { id: 'herman-miller', label: '#Herman Miller', test: (p) => p.brand === 'Herman Miller' },
-  { id: 'genelec', label: '#Genelec', test: (p) => p.brand === 'Genelec' },
-  { id: 'screenbar', label: '#ScreenBar', test: (p) => /ScreenBar/i.test(p.modelName) },
 ];
 
 const SYNONYMS: [RegExp, string][] = [
   [/월넛|호두/, 'walnut'],
-  [/실버|은색/, 'silver'],
-  [/빈티지|아날로그/, 'vintage'],
-  [/블랙|검정/, 'black'],
+  [/개발자|코딩|프로그래머/, 'dev'],
+  [/뮤지션|작업실|프로듀서/, 'music'],
+  [/게이머|게이밍|배틀스테이션/, 'gamer'],
+  [/오타쿠|서브컬처/, 'otaku'],
+  [/미니멀/, 'minimal'],
+  [/신디|신스/, 'synth'],
+  [/스팀\s*덱/, 'steam deck'],
+  [/스위치/, 'switch'],
+  [/피규어/, '피규어·토이'],
+  [/베어브릭/, 'bearbrick'],
+  [/건담|건프라/, 'gundam'],
+  [/레고/, 'lego'],
+  [/지포스|그래픽\s*카드/, 'rtx'],
   [/허먼\s*밀러|허먼밀러/, 'herman miller'],
   [/해피\s*해킹/, 'hhkb'],
   [/스튜디오\s*디스플레이/, 'studio display'],
@@ -73,11 +83,8 @@ export function filterSetups(setups: Setup[], { mood, gear, query }: FilterState
   const chip = gear ? GEAR_CHIPS.find((c) => c.id === gear) : undefined;
   const terms = normalizeQuery(query);
   const out = setups.filter((s) => {
-    if (mood !== 'all') {
-      if (mood === 'press' && s.track !== 'press') return false;
-      if (mood === 'video' && s.track !== 'video') return false;
-      if (mood !== 'press' && mood !== 'video' && s.mood !== mood) return false;
-    }
+    // 전체 벽면은 순수 공간 사진만 — 영상 투어는 전용 탭, 또는 기기 역검색(칩)으로 실사용 근거를 찾을 때만 노출
+    if (mood === 'all' ? s.track === 'video' && !chip : s.mood !== mood) return false;
     if (chip && !s.pins.some(chip.test)) return false;
     if (terms.length) {
       const h = haystack(s);
@@ -86,8 +93,18 @@ export function filterSetups(setups: Setup[], { mood, gear, query }: FilterState
     }
     return true;
   });
-  // pinned (MY DESK) always first
-  return out.sort((a, b) => Number(!!b.pinned) - Number(!!a.pinned));
+  // pinned (MY DESK) always first, then personas round-robin so 같은 톤 사진이 연달아 몰리지 않게
+  const pinned = out.filter((s) => s.pinned);
+  return [...pinned, ...interleaveByPersona(out.filter((s) => !s.pinned))];
+}
+
+/** 월넛 → 개발자 → 뮤지션 → 게이머 → 오타쿠 순 라운드 로빈 (그룹 내부 순서 유지, 그 외 무드는 뒤에) */
+export function interleaveByPersona(setups: Setup[]): Setup[] {
+  const groups = PERSONAS.map((m) => setups.filter((s) => s.mood === m));
+  const rest = setups.filter((s) => !(PERSONAS as string[]).includes(s.mood));
+  const out: Setup[] = [];
+  for (let i = 0; groups.some((g) => i < g.length); i++) for (const g of groups) if (i < g.length) out.push(g[i]);
+  return [...out, ...rest];
 }
 
 export function setupTotalKrw(s: Setup): number {

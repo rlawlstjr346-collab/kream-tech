@@ -78,7 +78,7 @@ export default function Header(p: Props) {
                 ref={inputRef}
                 value={p.query}
                 onChange={(e) => p.onQuery(e.target.value)}
-                placeholder="HHKB, Studio Display, 월넛, Herman Miller..."
+                placeholder="HHKB, RTX 5090, 신디, 스팀덱, 월넛..."
                 className="h-9 w-[clamp(240px,20vw,420px)] rounded-full border border-line bg-surface-2 pl-9 pr-8 text-[13px] text-ink placeholder:text-ink-meta transition-colors duration-150 hover:border-line-hover focus:border-line-hover focus:outline-none"
               />
               {p.query && (
@@ -116,7 +116,7 @@ export default function Header(p: Props) {
                 autoFocus
                 value={p.query}
                 onChange={(e) => p.onQuery(e.target.value)}
-                placeholder="HHKB, Studio Display, 월넛..."
+                placeholder="HHKB, RTX, 신디, 스팀덱..."
                 className="h-10 w-full rounded-full border border-line bg-surface-2 pl-9 pr-3 text-[14px] text-ink placeholder:text-ink-meta focus:border-line-hover focus:outline-none"
               />
             </label>
@@ -146,7 +146,7 @@ export default function Header(p: Props) {
       {p.view === 'style' && (
         <div className="border-b border-line bg-[#09090B]/95 backdrop-blur-md">
           <div className="mx-auto flex max-w-[var(--content-max)] flex-col gap-0 px-[var(--gutter)]">
-            <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 gap-6 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:px-0" role="tablist" aria-label="무드 · 포맷">
+            <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 gap-6 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:px-0" role="tablist" aria-label="페르소나 · 포맷">
               {MOOD_TABS.map((t) => {
                 const active = p.mood === t.id;
                 return (

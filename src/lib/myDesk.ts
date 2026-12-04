@@ -53,7 +53,7 @@ export function buildMyDeskSetup(args: { title: string; src: string; width: numb
   return {
     id: MY_DESK_ID,
     track: 'creator',
-    mood: 'walnut-black',
+    mood: 'minimal',
     pinned: true,
     local: true,
     title: args.title.trim() || 'MY DESK',

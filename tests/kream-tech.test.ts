@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
-import { GEAR_CATEGORIES } from '@/lib/types';
-import { filterSetups, GEAR_CHIPS } from '@/lib/filters';
+import { GEAR_CATEGORIES, PERSONAS } from '@/lib/types';
+import { filterSetups, GEAR_CHIPS, interleaveByPersona } from '@/lib/filters';
 import { computePlacement, isInsideViewport, CARD_W } from '@/lib/placement';
 import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
@@ -15,11 +15,20 @@ const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
 describe('① seed schema', () => {
-  it('has at least 48 setups and every track is populated', () => {
-    expect(setups.length).toBeGreaterThanOrEqual(48);
+  it('has at least 50 photo setups, 9–12 per persona, and every track is populated', () => {
+    const photos = setups.filter((s) => s.track !== 'video');
+    expect(photos.length).toBeGreaterThanOrEqual(50);
     expect(seed.count).toBe(setups.length);
-    for (const t of ['curated', 'press', 'video', 'creator'] as const) expect(setups.some((s) => s.track === t)).toBe(true);
+    for (const t of ['curated', 'video', 'creator'] as const) expect(setups.some((s) => s.track === t)).toBe(true);
+    for (const m of PERSONAS) {
+      const n = photos.filter((s) => s.mood === m).length;
+      expect(n, m).toBeGreaterThanOrEqual(9);
+      expect(n, m).toBeLessThanOrEqual(12);
+    }
     expect(setups.filter((s) => s.pinned).map((s) => s.id)).toEqual(['my-desk-001']);
+    expect(setups.find((s) => s.pinned)!.mood).toBe('minimal');
+    // video tours only live under the video mood
+    for (const s of setups) expect(s.track === 'video').toBe(s.mood === 'video');
   });
 
   it('has zero duplicate setup ids and zero duplicate pin ids', () => {
@@ -53,9 +62,9 @@ describe('① seed schema', () => {
     }
   });
 
-  it('image tracks have 3–6 pins (curated / creator) and press/video at least one', () => {
+  it('photo setups have 3–6 pins and video tours at least one', () => {
     for (const s of setups) {
-      if (s.track === 'curated' || s.track === 'creator') {
+      if (s.track !== 'video') {
         expect(s.pins.length, s.id).toBeGreaterThanOrEqual(3);
         expect(s.pins.length, s.id).toBeLessThanOrEqual(6);
       } else expect(s.pins.length, s.id).toBeGreaterThanOrEqual(1);
@@ -64,12 +73,16 @@ describe('① seed schema', () => {
 });
 
 describe('② URL integrity', () => {
-  it('media URLs are https image URLs from the verified hosts', () => {
+  it('media URLs are https image URLs from the verified hosts (Unsplash 1400w/q85 · YouTube stills)', () => {
     for (const s of setups) {
       const u = new URL(s.media.src);
       expect(u.protocol).toBe('https:');
-      expect(['thumb.wikimedia.org', 'upload.wikimedia.org', 'i.ytimg.com']).toContain(u.hostname);
-      expect(u.pathname).toMatch(/\.(jpe?g|png|webp)$/i);
+      expect(['images.unsplash.com', 'i.ytimg.com']).toContain(u.hostname);
+      if (u.hostname === 'images.unsplash.com') {
+        expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
+        expect(u.searchParams.get('w')).toBe('1400');
+        expect(u.searchParams.get('q')).toBe('85');
+      } else expect(u.pathname).toMatch(/\.(jpe?g|png|webp)$/i);
       expect(s.media.width).toBeGreaterThan(0);
       expect(s.media.height).toBeGreaterThan(0);
     }
@@ -146,11 +159,24 @@ describe('④ pin coordinates & reverse gear filter', () => {
     expect(res.length).toBe(expected);
   });
 
-  it('mood + search filters compose, pinned MY DESK stays first', () => {
+  it('전체 wall: pure photos only, pinned first, personas round-robin across the first 15 tiles', () => {
     const all = filterSetups(setups, { mood: 'all', gear: null, query: '' });
     expect(all[0].id).toBe('my-desk-001');
-    const walnut = filterSetups(setups, { mood: 'walnut-black', gear: null, query: '' });
-    expect(walnut.every((s) => s.mood === 'walnut-black')).toBe(true);
+    expect(all.some((s) => s.track === 'video')).toBe(false);
+    // query search keeps the photo-only wall too
+    expect(filterSetups(setups, { mood: 'all', gear: null, query: 'studio display' }).some((s) => s.track === 'video')).toBe(false);
+    const first15 = all.slice(1, 16).map((s) => s.mood);
+    for (const m of PERSONAS) expect(first15.filter((x) => x === m).length, m).toBe(3);
+    for (let i = 1; i < first15.length; i++) expect(first15[i]).not.toBe(first15[i - 1]);
+    expect(interleaveByPersona([])).toEqual([]);
+  });
+
+  it('mood + search filters compose', () => {
+    for (const m of PERSONAS) {
+      const r = filterSetups(setups, { mood: m, gear: null, query: '' });
+      expect(r.length, m).toBeGreaterThanOrEqual(9);
+      expect(r.every((s) => s.mood === m)).toBe(true);
+    }
     const video = filterSetups(setups, { mood: 'video', gear: null, query: '' });
     expect(video.every((s) => s.track === 'video')).toBe(true);
     const hm = filterSetups(setups, { mood: 'all', gear: null, query: '허먼밀러' });

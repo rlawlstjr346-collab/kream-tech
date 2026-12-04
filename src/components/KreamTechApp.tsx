@@ -161,7 +161,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
 
       <footer className="mx-auto mt-10 max-w-[var(--content-max)] border-t border-line px-[var(--gutter)] py-8 text-[12px] leading-5 text-ink-meta">
         <p>KREAM TECH STYLE ARCHIVE — kream.co.kr STYLE 탭 실측 구조 기반 블랙 에디션 포트폴리오. KREAM과 제휴되지 않은 개인 프로젝트입니다.</p>
-        <p>사진: Wikimedia Commons 오픈 라이선스(CC0 · CC BY · CC BY-SA, 각 상세 화면에 저작자 표기) · 영상: YouTube 공식 임베드. 예상가는 기기별 가격 기준에 따른 추정치입니다.</p>
+        <p>사진: Unsplash License(각 상세 화면에 작가 표기) · 영상: YouTube 공식 임베드. 사진 속 기기와 같은 계열의 KREAM 품목을 연결하며, 예상가는 기기별 가격 기준에 따른 추정치입니다.</p>
       </footer>
 
       {openSetup && (

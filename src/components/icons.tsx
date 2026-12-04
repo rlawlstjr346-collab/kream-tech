@@ -29,6 +29,12 @@ export function CategoryIcon({ category, className, size = 22 }: P & { category:
       return (<svg {...b} className={className}><rect x="4" y="5" width="16" height="10" rx="1.5" /><path d="M2.5 18.5h19" /></svg>);
     case '오디오':
       return (<svg {...b} className={className}><rect x="6" y="3" width="12" height="18" rx="2.5" /><circle cx="12" cy="14.5" r="3.2" /><circle cx="12" cy="7.3" r="1.3" /></svg>);
+    case '악기·신디':
+      return (<svg {...b} className={className}><rect x="2.5" y="6" width="19" height="12" rx="1.5" /><path d="M7 6v7M12 6v7M17 6v7M2.5 13h19" /></svg>);
+    case '게이밍':
+      return (<svg {...b} className={className}><path d="M7.5 8h9a4.5 4.5 0 0 1 4.3 5.8l-.9 3a2 2 0 0 1-3.3.8L14.5 15h-5l-2.1 2.6a2 2 0 0 1-3.3-.8l-.9-3A4.5 4.5 0 0 1 7.5 8z" /><path d="M8 10.5v3M6.5 12h3M16 11.5h.01M17.5 13h.01" /></svg>);
+    case '피규어·토이':
+      return (<svg {...b} className={className}><circle cx="12" cy="6.5" r="3" /><path d="M8 21v-5.5a4 4 0 0 1 8 0V21M6 21h12" /></svg>);
     case '조명':
       return (<svg {...b} className={className}><path d="M4 6h16l-1.5 3h-13zM12 9v11M8.5 20h7" /></svg>);
     case '데스크·선반':

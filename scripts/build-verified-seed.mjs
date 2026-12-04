@@ -112,7 +112,9 @@ async function main() {
   const report = { images: 0, thumbnails: 0, oembed: 0, officialLinks: 0 };
   const setups = [];
   try {
-    const links = [...new Set(Object.values(CATALOG).map((c) => c.officialUrl).filter(Boolean))];
+    // only brand links that a pin actually resolves to are published, so only those are verified
+    const used = new Set(source.flatMap((s) => s.pins.map((p) => p.item)));
+    const links = [...new Set([...used].map((k) => CATALOG[k]?.officialUrl).filter(Boolean))];
     for (const l of links) { const s = await verifyLink(l); report.officialLinks++; console.log(`  link ${s} ${l}`); await sleep(300); }
 
     for (const s of source) {

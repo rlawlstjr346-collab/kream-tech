@@ -1,8 +1,10 @@
-export type Track = 'curated' | 'press' | 'video' | 'creator';
-export type Mood = 'walnut-black' | 'minimal-silver' | 'vintage-analog' | 'all-black' | 'press' | 'video';
+export type Track = 'curated' | 'video' | 'creator';
+/** 5대 페르소나 + 영상 투어 */
+export type Mood = 'dev' | 'music' | 'gamer' | 'otaku' | 'minimal' | 'video';
+export const PERSONAS: Exclude<Mood, 'video'>[] = ['minimal', 'dev', 'music', 'gamer', 'otaku'];
 export type CatalogType = 'kream_tech' | 'brand_expansion';
-export type GearCategory = '키보드' | '모니터' | '맥·PC' | '오디오' | '조명' | '데스크·선반' | '체어' | '카메라·기어';
-export const GEAR_CATEGORIES: GearCategory[] = ['키보드', '모니터', '맥·PC', '오디오', '조명', '데스크·선반', '체어', '카메라·기어'];
+export type GearCategory = '키보드' | '모니터' | '맥·PC' | '오디오' | '악기·신디' | '게이밍' | '피규어·토이' | '조명' | '데스크·선반' | '체어' | '카메라·기어';
+export const GEAR_CATEGORIES: GearCategory[] = ['키보드', '모니터', '맥·PC', '오디오', '악기·신디', '게이밍', '피규어·토이', '조명', '데스크·선반', '체어', '카메라·기어'];
 
 export interface Pin {
   id: string;
