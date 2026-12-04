@@ -1,9 +1,19 @@
-// IndexedDB persistence for the user's own desk photo (original Blob, no size cap other than browser quota)
+// IndexedDB persistence for the user's own desk photo + up to 4 macro detail cuts (original Blobs, no size cap other than browser quota)
 import type { Pin } from './types';
 
 const DB = 'kream-tech';
 const STORE = 'my-desk';
 const KEY = 'current';
+
+export const MAX_DETAILS = 4;
+
+export interface MyDeskDetail {
+  blob: Blob;
+  fileName: string;
+  caption: string;
+  /** pin id this cut zooms into */
+  linkedGearId?: string;
+}
 
 export interface MyDeskRecord {
   blob: Blob;
@@ -12,6 +22,7 @@ export interface MyDeskRecord {
   height: number;
   title: string;
   pins: Pin[];
+  details?: MyDeskDetail[];
   updatedAt: string;
 }
 

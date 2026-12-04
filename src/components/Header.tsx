@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Wordmark from './Wordmark';
 import { IconClose, IconPlus, IconSearch } from './icons';
-import { GEAR_CHIPS, MOOD_TABS, type MoodTab } from '@/lib/filters';
+import { MOOD_TABS, type MoodTab } from '@/lib/filters';
 
 export type View = 'style' | 'map' | 'board';
 
@@ -15,8 +15,7 @@ interface Props {
   onQuery: (q: string) => void;
   mood: MoodTab;
   onMood: (m: MoodTab) => void;
-  gear: string | null;
-  onGear: (g: string | null) => void;
+  counts: Record<MoodTab, number>;
   onReset: () => void;
   onOpenStudio: () => void;
 }
@@ -78,7 +77,7 @@ export default function Header(p: Props) {
                 ref={inputRef}
                 value={p.query}
                 onChange={(e) => p.onQuery(e.target.value)}
-                placeholder="HHKB, RTX 5090, 신디, 스팀덱, 월넛..."
+                placeholder="Mac mini, Studio Display, 월넛, Keychron..."
                 className="h-9 w-[clamp(240px,20vw,420px)] rounded-full border border-line bg-surface-2 pl-9 pr-8 text-[13px] text-ink placeholder:text-ink-meta transition-colors duration-150 hover:border-line-hover focus:border-line-hover focus:outline-none"
               />
               {p.query && (
@@ -116,7 +115,7 @@ export default function Header(p: Props) {
                 autoFocus
                 value={p.query}
                 onChange={(e) => p.onQuery(e.target.value)}
-                placeholder="HHKB, RTX, 신디, 스팀덱..."
+                placeholder="Mac mini, Studio Display, 월넛..."
                 className="h-10 w-full rounded-full border border-line bg-surface-2 pl-9 pr-3 text-[14px] text-ink placeholder:text-ink-meta focus:border-line-hover focus:outline-none"
               />
             </label>
@@ -142,11 +141,11 @@ export default function Header(p: Props) {
         </nav>
       </div>
 
-      {/* 2단 슬림 필터 바 — STYLE sub-tab row (46px) + SHOP pill chips (30px / r30 / 13px / gap 8) */}
+      {/* 2단 슬림 무드 탭 — STYLE sub-tab row (46px) */}
       {p.view === 'style' && (
         <div className="border-b border-line bg-[#09090B]/95 backdrop-blur-md">
-          <div className="mx-auto flex max-w-[var(--content-max)] flex-col gap-0 px-[var(--gutter)]">
-            <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 gap-6 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:px-0" role="tablist" aria-label="페르소나 · 포맷">
+          <div className="mx-auto max-w-[var(--content-max)] px-[var(--gutter)]">
+            <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 gap-6 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:px-0" role="tablist" aria-label="무드">
               {MOOD_TABS.map((t) => {
                 const active = p.mood === t.id;
                 return (
@@ -158,24 +157,7 @@ export default function Header(p: Props) {
                     onClick={() => p.onMood(t.id)}
                     className={`h-[46px] shrink-0 border-b-2 pb-[6px] pt-[15px] text-[15px] leading-5 tracking-[-0.2px] transition-colors duration-150 lg:text-[16px] ${active ? 'border-white font-bold text-ink-strong' : 'border-transparent text-ink-meta hover:text-ink'}`}
                   >
-                    {t.label}
-                  </button>
-                );
-              })}
-            </div>
-            <div className="no-scrollbar -mx-[var(--gutter)] flex min-w-0 items-center gap-2 overflow-x-auto border-t border-line px-[var(--gutter)] py-2 lg:mx-0 lg:px-0" aria-label="인기 기기 역검색">
-              <span className="mr-1 shrink-0 text-[11px] font-semibold tracking-[0.08em] text-ink-meta">기기 역검색</span>
-              {GEAR_CHIPS.map((c) => {
-                const active = p.gear === c.id;
-                return (
-                  <button
-                    key={c.id}
-                    type="button"
-                    aria-pressed={active}
-                    onClick={() => p.onGear(active ? null : c.id)}
-                    className={`h-[30px] shrink-0 rounded-[30px] px-3 text-[13px] transition-[background-color,color,transform] duration-150 [transition-timing-function:var(--ease-tactile-out)] active:scale-[0.975] ${active ? 'bg-white font-semibold text-[#09090B]' : 'bg-surface-2 text-chip-ink hover:bg-[#232327] hover:text-ink'}`}
-                  >
-                    {c.label}
+                    {t.label} <span className="tnum text-[13px] font-normal text-ink-meta">({p.counts[t.id] ?? 0})</span>
                   </button>
                 );
               })}

@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import type { Setup } from '@/lib/types';
-import { filterSetups, GEAR_CHIPS, MOOD_TABS, type MoodTab } from '@/lib/filters';
-import { loadMyDesk } from '@/lib/myDeskStore';
+import { filterSetups, moodCounts, MOOD_TABS, type MoodTab } from '@/lib/filters';
+import { loadMyDesk, type MyDeskRecord } from '@/lib/myDeskStore';
 import { buildMyDeskSetup } from '@/lib/myDesk';
 import { extractPalette } from '@/lib/palette';
 import Header, { type View } from './Header';
@@ -14,6 +14,20 @@ import BrandMapView from './BrandMapView';
 import MyDeskStudioModal from './MyDeskStudioModal';
 
 const BOARD_KEY = 'kream-tech:board';
+
+/** IndexedDB record → Setup with object URLs (main photo + detail cuts). Caller revokes `urls`. */
+async function hydrateMyDesk(rec: MyDeskRecord): Promise<{ setup: Setup; urls: string[] }> {
+  const src = URL.createObjectURL(rec.blob);
+  const details = (rec.details ?? []).map((d) => ({ url: URL.createObjectURL(d.blob), caption: d.caption || undefined, linkedGearId: d.linkedGearId }));
+  const img = new Image();
+  img.src = src;
+  let palette: string[] = [];
+  try { await img.decode(); palette = extractPalette(img); } catch { /* keep empty */ }
+  return {
+    setup: buildMyDeskSetup({ title: rec.title, src, width: rec.width, height: rec.height, palette, pins: rec.pins, detailImages: details }),
+    urls: [src, ...details.map((d) => d.url)],
+  };
+}
 
 function readBoard(): string[] {
   try {
@@ -28,48 +42,44 @@ function readBoard(): string[] {
 export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }) {
   const params = useSearchParams();
   const initialMood = (MOOD_TABS.find((t) => t.id === params.get('mood'))?.id ?? 'all') as MoodTab;
-  const initialGear = GEAR_CHIPS.find((c) => c.id === params.get('gear'))?.id ?? null;
   const initialView = (['style', 'map', 'board'] as const).find((v) => v === params.get('view')) ?? 'style';
 
   const [mood, setMood] = useState<MoodTab>(initialMood);
-  const [gear, setGear] = useState<string | null>(initialGear);
   const [query, setQuery] = useState(params.get('q') ?? '');
   const [view, setView] = useState<View>(initialView);
   const [openId, setOpenId] = useState<string | null>(params.get('setup'));
   const [studioOpen, setStudioOpen] = useState(false);
   const [board, setBoard] = useState<string[]>([]);
-  const [myDesk, setMyDesk] = useState<Setup | null>(null);
+  const [myDesk, setMyDesk] = useState<{ setup: Setup; urls: string[] } | null>(null);
 
   // per-viewer conveniences
   useEffect(() => setBoard(readBoard()), []);
   useEffect(() => {
-    let url: string | null = null;
+    let alive = true;
     loadMyDesk().then(async (rec) => {
       if (!rec) return;
-      url = URL.createObjectURL(rec.blob);
-      const img = new Image();
-      img.src = url;
-      let palette: string[] = [];
-      try { await img.decode(); palette = extractPalette(img); } catch { /* keep empty */ }
-      setMyDesk(buildMyDeskSetup({ title: rec.title, src: url, width: rec.width, height: rec.height, palette, pins: rec.pins }));
+      const h = await hydrateMyDesk(rec);
+      if (alive) setMyDesk(h); else h.urls.forEach(URL.revokeObjectURL);
     });
-    return () => { if (url) URL.revokeObjectURL(url); };
+    return () => { alive = false; };
   }, []);
+  // revoke the previous object URLs whenever MY DESK is replaced or cleared
+  useEffect(() => () => myDesk?.urls.forEach(URL.revokeObjectURL), [myDesk]);
 
   // mirror state to the URL without a navigation round-trip (filters must feel 0ms)
   useEffect(() => {
     const sp = new URLSearchParams();
     if (mood !== 'all') sp.set('mood', mood);
-    if (gear) sp.set('gear', gear);
     if (query) sp.set('q', query);
     if (view !== 'style') sp.set('view', view);
     if (openId) sp.set('setup', openId);
     const qs = sp.toString();
     window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
-  }, [mood, gear, query, view, openId]);
+  }, [mood, query, view, openId]);
 
-  const allSetups = useMemo(() => (myDesk ? [myDesk, ...seedSetups.filter((s) => !s.pinned)] : seedSetups), [myDesk, seedSetups]);
-  const visible = useMemo(() => filterSetups(allSetups, { mood, gear, query }), [allSetups, mood, gear, query]);
+  const allSetups = useMemo(() => (myDesk ? [myDesk.setup, ...seedSetups.filter((s) => !s.pinned)] : seedSetups), [myDesk, seedSetups]);
+  const visible = useMemo(() => filterSetups(allSetups, { mood, query }), [allSetups, mood, query]);
+  const counts = useMemo(() => moodCounts(allSetups), [allSetups]);
   const boardSetups = useMemo(() => board.map((id) => allSetups.find((s) => s.id === id)).filter((s): s is Setup => !!s), [board, allSetups]);
   const list = view === 'board' ? boardSetups : visible;
 
@@ -78,7 +88,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
 
   const reset = useCallback(() => {
     setMood('all');
-    setGear(null);
     setQuery('');
     setView('style');
     setOpenId(null);
@@ -99,14 +108,10 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
     setOpenId(list[(i + dir + list.length) % list.length].id);
   }, [list, openIndex]);
 
-  const onRegistered = useCallback((setup: Setup, blob: Blob) => {
-    setMyDesk((old) => {
-      if (old?.media.src.startsWith('blob:')) URL.revokeObjectURL(old.media.src);
-      return { ...setup, media: { ...setup.media, src: URL.createObjectURL(blob) } };
-    });
+  const onRegistered = useCallback(async (rec: MyDeskRecord) => {
+    setMyDesk(await hydrateMyDesk(rec));
     setStudioOpen(false);
     setMood('all');
-    setGear(null);
     setQuery('');
     setView('style');
     window.scrollTo({ top: 0 });
@@ -124,8 +129,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
         onQuery={(q) => { setQuery(q); if (view !== 'style') setView('style'); }}
         mood={mood}
         onMood={setMood}
-        gear={gear}
-        onGear={setGear}
+        counts={counts}
         onReset={reset}
         onOpenStudio={() => setStudioOpen(true)}
       />
@@ -161,7 +165,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
 
       <footer className="mx-auto mt-10 max-w-[var(--content-max)] border-t border-line px-[var(--gutter)] py-8 text-[12px] leading-5 text-ink-meta">
         <p>KREAM TECH STYLE ARCHIVE — kream.co.kr STYLE 탭 실측 구조 기반 블랙 에디션 포트폴리오. KREAM과 제휴되지 않은 개인 프로젝트입니다.</p>
-        <p>사진: Unsplash License(각 상세 화면에 작가 표기) · 영상: YouTube 공식 임베드. 사진 속 기기와 같은 계열의 KREAM 품목을 연결하며, 예상가는 기기별 가격 기준에 따른 추정치입니다.</p>
+        <p>사진: Unsplash License(각 상세 화면에 작가 표기). 사진 속 기기와 같은 계열의 KREAM 품목을 연결하며, 예상가는 기기별 가격 기준에 따른 추정치입니다.</p>
       </footer>
 
       {openSetup && (
@@ -179,7 +183,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
         <MyDeskStudioModal
           onClose={() => setStudioOpen(false)}
           onRegistered={onRegistered}
-          onCleared={() => setMyDesk((old) => { if (old?.media.src.startsWith('blob:')) URL.revokeObjectURL(old.media.src); return null; })}
+          onCleared={() => setMyDesk(null)}
         />
       )}
     </div>

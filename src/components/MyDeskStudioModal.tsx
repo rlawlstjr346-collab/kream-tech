@@ -3,18 +3,19 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { GEAR_CATEGORIES, type GearCategory, type Setup } from '@/lib/types';
 import { buildMyDeskSetup, clampPct, draftToPin, isDraftComplete, toSeedJson, type DraftPin } from '@/lib/myDesk';
-import { clearMyDesk, loadMyDesk, saveMyDesk } from '@/lib/myDeskStore';
+import { clearMyDesk, loadMyDesk, MAX_DETAILS, saveMyDesk, type MyDeskRecord } from '@/lib/myDeskStore';
 import { extractPalette } from '@/lib/palette';
 import { pad2 } from '@/lib/format';
 import { IconClose, IconCopy, IconTrash, IconUpload } from './icons';
 
 interface Props {
   onClose: () => void;
-  onRegistered: (setup: Setup, blob: Blob) => void;
+  onRegistered: (rec: MyDeskRecord) => void;
   onCleared: () => void;
 }
 
 interface Photo { blob: Blob; url: string; width: number; height: number; fileName: string }
+interface Detail { blob: Blob; url: string; fileName: string; caption: string; linkedGearId?: string }
 
 const emptyDraft = (x: number, y: number, n: number): DraftPin => ({
   id: `my-pin-${Date.now().toString(36)}-${n}`,
@@ -27,6 +28,9 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
   const [photo, setPhoto] = useState<Photo | null>(null);
   const [title, setTitle] = useState('MY DESK · PINNED');
   const [pins, setPins] = useState<DraftPin[]>([]);
+  const [details, setDetails] = useState<Detail[]>([]);
+  const detailUrls = useRef<string[]>([]);
+  const detailRef = useRef<HTMLInputElement>(null);
   const [sel, setSel] = useState<string | null>(null);
   const [dragOver, setDragOver] = useState(false);
   const [status, setStatus] = useState<string>('');
@@ -43,9 +47,31 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
       setPhoto({ blob: rec.blob, url, width: rec.width, height: rec.height, fileName: rec.fileName });
       setTitle(rec.title);
       setPins(rec.pins.map((p) => ({ id: p.id, x: p.x ?? 50, y: p.y ?? 50, brand: p.brand, modelName: p.modelName, category: p.category, catalogType: p.catalogType, estimatedPriceKrw: p.estimatedPriceKrw, kreamKeyword: p.kreamKeyword })));
+      setDetails((rec.details ?? []).map((d) => {
+        const u = URL.createObjectURL(d.blob);
+        detailUrls.current.push(u);
+        return { blob: d.blob, url: u, fileName: d.fileName, caption: d.caption, linkedGearId: d.linkedGearId };
+      }));
     });
     return () => { if (url) URL.revokeObjectURL(url); };
   }, []);
+  // detail object URLs live as long as the studio is open
+  useEffect(() => () => detailUrls.current.forEach(URL.revokeObjectURL), []);
+
+  const addDetails = (files: FileList | null) => {
+    const imgs = [...(files ?? [])].filter((f) => f.type.startsWith('image/'));
+    const room = MAX_DETAILS - details.length;
+    if (!imgs.length) return;
+    if (imgs.length > room) setStatus(`상세 컷은 최대 ${MAX_DETAILS}장까지 등록할 수 있습니다.`);
+    const next = imgs.slice(0, Math.max(0, room)).map((f) => {
+      const u = URL.createObjectURL(f);
+      detailUrls.current.push(u);
+      return { blob: f as Blob, url: u, fileName: f.name, caption: '' };
+    });
+    setDetails((ds) => [...ds, ...next]);
+  };
+  const updateDetail = (i: number, patch: Partial<Detail>) => setDetails((ds) => ds.map((d, k) => (k === i ? { ...d, ...patch } : d)));
+  const removeDetail = (i: number) => setDetails((ds) => ds.filter((_, k) => k !== i));
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -111,15 +137,23 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
     img.src = photo.url;
     await img.decode();
     const palette = extractPalette(img);
-    return buildMyDeskSetup({ title, src: photo.url, width: photo.width, height: photo.height, palette, pins: complete.map(draftToPin) });
-  }, [photo, title, complete]);
+    return buildMyDeskSetup({
+      title, src: photo.url, width: photo.width, height: photo.height, palette, pins: complete.map(draftToPin),
+      detailImages: details.map((d) => ({ url: d.url, caption: d.caption || undefined, linkedGearId: d.linkedGearId })),
+    });
+  }, [photo, title, complete, details]);
 
   const register = async () => {
     if (!photo || !canRegister) return;
-    const setup = await makeSetup();
-    if (!setup) return;
-    await saveMyDesk({ blob: photo.blob, fileName: photo.fileName, width: photo.width, height: photo.height, title, pins: setup.pins, updatedAt: new Date().toISOString() });
-    onRegistered(setup, photo.blob);
+    const pinIds = new Set(complete.map((p) => p.id));
+    const rec: MyDeskRecord = {
+      blob: photo.blob, fileName: photo.fileName, width: photo.width, height: photo.height, title,
+      pins: complete.map(draftToPin),
+      details: details.map((d) => ({ blob: d.blob, fileName: d.fileName, caption: d.caption.trim(), ...(d.linkedGearId && pinIds.has(d.linkedGearId) ? { linkedGearId: d.linkedGearId } : {}) })),
+      updatedAt: new Date().toISOString(),
+    };
+    await saveMyDesk(rec);
+    onRegistered(rec);
   };
 
   const copySeed = async () => {
@@ -138,6 +172,7 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
     if (photo) URL.revokeObjectURL(photo.url);
     setPhoto(null);
     setPins([]);
+    setDetails([]);
     setSel(null);
     setStatus('저장된 내 데스크를 삭제했습니다. 대표 시드 #001이 다시 표시됩니다.');
     onCleared();
@@ -255,6 +290,37 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
                 </button>
               </fieldset>
             )}
+
+            <div data-testid="detail-uploader">
+              <div className="flex items-baseline justify-between">
+                <p className="text-[12px] font-semibold text-ink-meta">상세 디테일 컷 <span className="tnum">{details.length}/{MAX_DETAILS}</span></p>
+                <span className="text-[11px] text-ink-meta">기기 마크로 · 다른 앵글</span>
+              </div>
+              <div className="mt-1.5 flex flex-col gap-2">
+                {details.map((d, i) => (
+                  <div key={d.url} className="flex gap-2.5 rounded-[10px] border border-line p-2">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={d.url} alt={`상세 컷 ${i + 1}`} className="size-16 shrink-0 rounded-[6px] object-cover" />
+                    <div className="flex min-w-0 flex-1 flex-col gap-1.5">
+                      <input className={`${inputCls} h-8`} value={d.caption} maxLength={40} placeholder="예: HHKB Type-S 각인 마크로" onChange={(e) => updateDetail(i, { caption: e.target.value })} aria-label={`상세 컷 ${i + 1} 설명`} />
+                      <div className="flex gap-1.5">
+                        <select className={`${inputCls} h-8 flex-1`} value={d.linkedGearId ?? ''} onChange={(e) => updateDetail(i, { linkedGearId: e.target.value || undefined })} aria-label={`상세 컷 ${i + 1} 연결 기기`}>
+                          <option value="">연결 기기 없음</option>
+                          {complete.map((p) => <option key={p.id} value={p.id}>{pad2(pins.indexOf(p) + 1)} {p.brand} {p.modelName}</option>)}
+                        </select>
+                        <button type="button" onClick={() => removeDetail(i)} aria-label={`상세 컷 ${i + 1} 삭제`} className="grid size-8 shrink-0 place-items-center rounded-[8px] border border-line text-ink-meta hover:text-ink"><IconTrash size={14} /></button>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+                {details.length < MAX_DETAILS && (
+                  <button type="button" disabled={!photo} onClick={() => detailRef.current?.click()} className="inline-flex h-10 items-center justify-center gap-1.5 rounded-[10px] border border-dashed border-white/25 text-[12.5px] font-semibold text-ink transition-colors hover:border-white/50 disabled:opacity-40">
+                    <IconUpload size={14} /> 디테일 컷 추가 (최대 {MAX_DETAILS}장)
+                  </button>
+                )}
+                <input ref={detailRef} type="file" accept="image/*" multiple className="hidden" onChange={(e) => { addDetails(e.target.files); e.target.value = ''; }} />
+              </div>
+            </div>
 
             <div className="sticky bottom-0 -mx-5 mt-auto flex flex-col gap-2 border-t border-line bg-surface/95 px-5 pb-1 pt-3 backdrop-blur-md">
               {status && <p className="text-[12px] text-chip-ink" aria-live="polite">{status}</p>}

@@ -20,7 +20,7 @@ function SetupCardImpl({ setup, index, activePinId, onOpen, onPinEnter, onPinLea
   const { media } = setup;
   const pinned = setup.pins.filter((p) => typeof p.x === 'number');
   const hasActive = !!activePinId;
-  const eager = index < 8;
+  // 정예 피드 — 첫 화면 카드가 빈 박스 없이 즉시 뜨도록 전부 eager
 
   return (
     <article
@@ -43,7 +43,7 @@ function SetupCardImpl({ setup, index, activePinId, onOpen, onPinEnter, onPinLea
             alt={setup.title}
             width={media.width}
             height={media.height}
-            loading={eager ? 'eager' : 'lazy'}
+            loading="eager"
             fetchPriority={index < 4 ? 'high' : 'auto'}
             decoding="async"
             className="size-full object-cover transition-[transform,filter] duration-200 [transition-timing-function:var(--ease-kream-card)] group-hover:brightness-[0.82]"

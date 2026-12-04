@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds public/data/setups-seed.json from scripts/seed-source.json + scripts/catalog.mjs.
-// Every media URL is fetched for real (HTTP 200 + image/*), every YouTube ID is checked through
+// Every media URL (and every detail cut) is fetched for real (HTTP 200 + image/*), every YouTube ID is checked through
 // the official oEmbed endpoint, every brand official URL must answer 2xx/3xx, and the 5-colour
 // palette is extracted from the actual image pixels (k-means in headless Chromium).
 // Any failure aborts the build — no unverified entry is ever written.
@@ -109,7 +109,7 @@ function resolvePin(setupId, pin) {
 async function main() {
   const source = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/seed-source.json'), 'utf8'));
   const palette = await makePaletteExtractor();
-  const report = { images: 0, thumbnails: 0, oembed: 0, officialLinks: 0 };
+  const report = { images: 0, detailImages: 0, thumbnails: 0, oembed: 0, officialLinks: 0 };
   const setups = [];
   try {
     // only brand links that a pin actually resolves to are published, so only those are verified
@@ -125,6 +125,13 @@ async function main() {
         s.credit.author = o.author;
         report.oembed++; report.thumbnails++;
       } else report.images++;
+      for (const d of s.detailImages ?? []) {
+        const di = await verifyImage(d.url);
+        if (d.linkedGearId && !s.pins.some((p) => p.id === d.linkedGearId)) throw new Error(`${s.id}: detail links unknown pin ${d.linkedGearId}`);
+        report.detailImages++;
+        console.log(`    detail ${di.status} ${di.type} ${(di.bytes / 1024).toFixed(0)}KB`);
+        await sleep(300);
+      }
       const colors = await palette.extract(img.dataUrl);
       setups.push({ ...s, palette: colors, pins: s.pins.map((p) => resolvePin(s.id, p)), verified: { status: img.status, contentType: img.type, bytes: img.bytes } });
       console.log(`✓ ${s.id.padEnd(16)} ${img.status} ${img.type.padEnd(11)} ${(img.bytes / 1024).toFixed(0).padStart(5)}KB  ${colors.join(' ')}`);

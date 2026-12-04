@@ -1,4 +1,4 @@
-import type { CatalogType, GearCategory, Pin, Setup } from './types';
+import type { CatalogType, DetailImage, GearCategory, Pin, Setup } from './types';
 import { DELTA_URL, KREAM_SEARCH } from './format';
 
 export const MY_DESK_ID = 'my-desk-local';
@@ -49,11 +49,11 @@ export function isDraftComplete(d: DraftPin): boolean {
   return d.brand.trim().length > 0 && d.modelName.trim().length > 0;
 }
 
-export function buildMyDeskSetup(args: { title: string; src: string; width: number; height: number; palette: string[]; pins: Pin[] }): Setup {
+export function buildMyDeskSetup(args: { title: string; src: string; width: number; height: number; palette: string[]; pins: Pin[]; detailImages?: DetailImage[] }): Setup {
   return {
     id: MY_DESK_ID,
     track: 'creator',
-    mood: 'minimal',
+    mood: 'walnut',
     pinned: true,
     local: true,
     title: args.title.trim() || 'MY DESK',
@@ -62,6 +62,7 @@ export function buildMyDeskSetup(args: { title: string; src: string; width: numb
     credit: { author: '본인 촬영', license: '등록자 소유 사진', sourceUrl: '', note: '이 브라우저의 IndexedDB에 원본이 저장되어 있습니다' },
     palette: args.palette,
     pins: args.pins,
+    ...(args.detailImages?.length ? { detailImages: args.detailImages } : {}),
   };
 }
 
@@ -76,6 +77,15 @@ export function toSeedJson(setup: Setup, fileName: string): string {
     media: { ...setup.media, src: `/data/my-desk-001.${ext}` },
     credit: { ...setup.credit, note: `원본 사진을 public/data/my-desk-001.${ext} 로 저장하세요` },
     pins: setup.pins.map((p, i) => ({ ...p, id: `my-desk-001-p${i + 1}` })),
+    ...(setup.detailImages?.length
+      ? {
+          detailImages: setup.detailImages.map((d, i) => ({
+            ...d,
+            url: `/data/my-desk-001-detail-${i + 1}.jpg`,
+            ...(d.linkedGearId ? { linkedGearId: `my-desk-001-p${setup.pins.findIndex((p) => p.id === d.linkedGearId) + 1}` } : {}),
+          })),
+        }
+      : {}),
   };
   return JSON.stringify(seed, null, 2);
 }

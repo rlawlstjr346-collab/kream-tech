@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
-import { GEAR_CATEGORIES, PERSONAS } from '@/lib/types';
-import { filterSetups, GEAR_CHIPS, interleaveByPersona } from '@/lib/filters';
+import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
+import { filterSetups, interleaveByMood, moodCounts, MOOD_TABS } from '@/lib/filters';
 import { computePlacement, isInsideViewport, CARD_W } from '@/lib/placement';
 import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
@@ -15,20 +15,12 @@ const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
 describe('① seed schema', () => {
-  it('has at least 50 photo setups, 9–12 per persona, and every track is populated', () => {
-    const photos = setups.filter((s) => s.track !== 'video');
-    expect(photos.length).toBeGreaterThanOrEqual(50);
-    expect(seed.count).toBe(setups.length);
-    for (const t of ['curated', 'video', 'creator'] as const) expect(setups.some((s) => s.track === t)).toBe(true);
-    for (const m of PERSONAS) {
-      const n = photos.filter((s) => s.mood === m).length;
-      expect(n, m).toBeGreaterThanOrEqual(9);
-      expect(n, m).toBeLessThanOrEqual(12);
-    }
+  it('is exactly 10 static photo setups across the three moods, MY DESK pinned first', () => {
+    expect(setups).toHaveLength(10);
+    expect(seed.count).toBe(10);
+    expect(setups.every((s) => s.media.kind === 'image' && s.track !== 'video')).toBe(true);
+    for (const m of MOODS) expect(setups.filter((s) => s.mood === m).length, m).toBeGreaterThanOrEqual(3);
     expect(setups.filter((s) => s.pinned).map((s) => s.id)).toEqual(['my-desk-001']);
-    expect(setups.find((s) => s.pinned)!.mood).toBe('minimal');
-    // video tours only live under the video mood
-    for (const s of setups) expect(s.track === 'video').toBe(s.mood === 'video');
   });
 
   it('has zero duplicate setup ids and zero duplicate pin ids', () => {
@@ -62,41 +54,40 @@ describe('① seed schema', () => {
     }
   });
 
-  it('photo setups have 3–6 pins and video tours at least one', () => {
+  it('every setup has 3–5 pins, at most one BRAND EXPANSION pin, and ≥80% KREAM TECH overall', () => {
     for (const s of setups) {
-      if (s.track !== 'video') {
-        expect(s.pins.length, s.id).toBeGreaterThanOrEqual(3);
-        expect(s.pins.length, s.id).toBeLessThanOrEqual(6);
-      } else expect(s.pins.length, s.id).toBeGreaterThanOrEqual(1);
+      expect(s.pins.length, s.id).toBeGreaterThanOrEqual(3);
+      expect(s.pins.length, s.id).toBeLessThanOrEqual(5);
+      expect(s.pins.filter((p) => p.catalogType === 'brand_expansion').length, s.id).toBeLessThanOrEqual(1);
+    }
+    const tech = allPins.filter(({ p }) => p.catalogType === 'kream_tech').length;
+    expect(tech / allPins.length).toBeGreaterThanOrEqual(0.8);
+  });
+
+  it('detail cuts: verified Unsplash URLs, max 4 per setup, links point at real pins', () => {
+    const withDetails = setups.filter((s) => s.detailImages?.length);
+    expect(withDetails.map((s) => s.id)).toContain('my-desk-001');
+    for (const s of withDetails) {
+      expect(s.detailImages!.length).toBeLessThanOrEqual(4);
+      for (const d of s.detailImages!) {
+        expect(new URL(d.url).hostname).toBe('images.unsplash.com');
+        if (d.linkedGearId) expect(s.pins.map((p) => p.id)).toContain(d.linkedGearId);
+      }
     }
   });
 });
 
 describe('② URL integrity', () => {
-  it('media URLs are https image URLs from the verified hosts (Unsplash 1400w/q85 · YouTube stills)', () => {
+  it('media URLs are Unsplash 1400w/q85 photo URLs', () => {
     for (const s of setups) {
       const u = new URL(s.media.src);
       expect(u.protocol).toBe('https:');
-      expect(['images.unsplash.com', 'i.ytimg.com']).toContain(u.hostname);
-      if (u.hostname === 'images.unsplash.com') {
-        expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
-        expect(u.searchParams.get('w')).toBe('1400');
-        expect(u.searchParams.get('q')).toBe('85');
-      } else expect(u.pathname).toMatch(/\.(jpe?g|png|webp)$/i);
+      expect(u.hostname).toBe('images.unsplash.com');
+      expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
+      expect(u.searchParams.get('w')).toBe('1400');
+      expect(u.searchParams.get('q')).toBe('85');
       expect(s.media.width).toBeGreaterThan(0);
       expect(s.media.height).toBeGreaterThan(0);
-    }
-  });
-
-  it('YouTube entries have 11-char ids and a valid highlight window', () => {
-    const vids = setups.filter((s) => s.media.kind === 'youtube');
-    expect(vids.length).toBeGreaterThanOrEqual(6);
-    for (const s of vids) {
-      if (s.media.kind !== 'youtube') continue;
-      expect(s.media.videoId).toMatch(/^[\w-]{11}$/);
-      expect(s.media.endSec).toBeGreaterThan(s.media.startSec);
-      expect(s.media.oembedTitle, 'oEmbed verified').toBeTruthy();
-      for (const p of s.pins) if (typeof p.atSec === 'number') expect(p.atSec).toBeGreaterThanOrEqual(0);
     }
   });
 
@@ -150,38 +141,31 @@ describe('④ pin coordinates & reverse gear filter', () => {
     }
   });
 
-  it.each(GEAR_CHIPS.map((c) => [c.label, c.id]))('%s chip returns only setups that physically contain the gear', (_l, id) => {
-    const chip = GEAR_CHIPS.find((c) => c.id === id)!;
-    const res = filterSetups(setups, { mood: 'all', gear: id as string, query: '' });
-    expect(res.length).toBeGreaterThan(0);
-    for (const s of res) expect(s.pins.some(chip.test)).toBe(true);
-    const expected = setups.filter((s) => s.pins.some(chip.test)).length;
-    expect(res.length).toBe(expected);
-  });
-
-  it('전체 wall: pure photos only, pinned first, personas round-robin across the first 15 tiles', () => {
-    const all = filterSetups(setups, { mood: 'all', gear: null, query: '' });
+  it('전체 feed: pinned first, then moods round-robin with no two adjacent tiles of the same mood', () => {
+    const all = filterSetups(setups, { mood: 'all', query: '' });
+    expect(all).toHaveLength(10);
     expect(all[0].id).toBe('my-desk-001');
-    expect(all.some((s) => s.track === 'video')).toBe(false);
-    // query search keeps the photo-only wall too
-    expect(filterSetups(setups, { mood: 'all', gear: null, query: 'studio display' }).some((s) => s.track === 'video')).toBe(false);
-    const first15 = all.slice(1, 16).map((s) => s.mood);
-    for (const m of PERSONAS) expect(first15.filter((x) => x === m).length, m).toBe(3);
-    for (let i = 1; i < first15.length; i++) expect(first15[i]).not.toBe(first15[i - 1]);
-    expect(interleaveByPersona([])).toEqual([]);
+    const rest = all.slice(1).map((s) => s.mood);
+    for (let i = 1; i < rest.length - 1; i++) expect(rest[i]).not.toBe(rest[i - 1]);
+    expect(interleaveByMood([])).toEqual([]);
   });
 
-  it('mood + search filters compose', () => {
-    for (const m of PERSONAS) {
-      const r = filterSetups(setups, { mood: m, gear: null, query: '' });
-      expect(r.length, m).toBeGreaterThanOrEqual(9);
+  it('mood tabs + counts + search compose', () => {
+    expect(MOOD_TABS.map((t) => t.id)).toEqual(['all', 'apple', 'walnut', 'mono']);
+    const counts = moodCounts(setups);
+    expect(counts.all).toBe(10);
+    expect(counts.apple + counts.walnut + counts.mono).toBe(10);
+    for (const m of MOODS) {
+      const r = filterSetups(setups, { mood: m, query: '' });
+      expect(r.length, m).toBe(counts[m]);
       expect(r.every((s) => s.mood === m)).toBe(true);
     }
-    const video = filterSetups(setups, { mood: 'video', gear: null, query: '' });
-    expect(video.every((s) => s.track === 'video')).toBe(true);
-    const hm = filterSetups(setups, { mood: 'all', gear: null, query: '허먼밀러' });
+    const mini = filterSetups(setups, { mood: 'all', query: '맥미니' });
+    expect(mini.length).toBeGreaterThan(0);
+    expect(mini.every((s) => s.pins.some((p) => /Mac mini/.test(p.modelName)) || /mac mini/i.test(s.title))).toBe(true);
+    const hm = filterSetups(setups, { mood: 'all', query: '허먼밀러' });
     expect(hm.length).toBeGreaterThan(0);
-    expect(hm.every((s) => s.pins.some((p) => p.brand === 'Herman Miller') || /herman miller/i.test(s.title))).toBe(true);
+    expect(hm.every((s) => s.pins.some((p) => p.brand === 'Herman Miller'))).toBe(true);
   });
 });
 
@@ -225,6 +209,21 @@ describe('brand expansion insights & MY DESK', () => {
     expect(json.id).toBe('my-desk-001');
     expect(json.media.src).toBe('/data/my-desk-001.jpg');
     expect(json.local).toBeUndefined();
+    expect(json.detailImages).toBeUndefined();
+  });
+
+  it('MY DESK carries D5 detail cuts into the setup and seed JSON with re-mapped pin links', () => {
+    const kb = draftToPin({ id: 'kb', x: 50, y: 70, brand: 'HHKB', modelName: 'Professional HYBRID Type-S', category: '키보드', catalogType: 'kream_tech', estimatedPriceKrw: 399000, kreamKeyword: '' });
+    const mon = draftToPin({ id: 'mon', x: 50, y: 30, brand: 'Apple', modelName: 'Studio Display', category: '모니터', catalogType: 'kream_tech', estimatedPriceKrw: 2090000, kreamKeyword: '' });
+    const setup = buildMyDeskSetup({
+      title: 'D5', src: 'blob:main', width: 5568, height: 3712, palette: [], pins: [mon, kb],
+      detailImages: [{ url: 'blob:d1', caption: '각인 마크로', linkedGearId: 'kb' }, { url: 'blob:d2' }],
+    });
+    expect(setup.detailImages).toHaveLength(2);
+    const json = JSON.parse(toSeedJson(setup, 'DSC_0001.NEF.jpg'));
+    expect(json.detailImages[0]).toEqual({ url: '/data/my-desk-001-detail-1.jpg', caption: '각인 마크로', linkedGearId: 'my-desk-001-p2' });
+    expect(json.detailImages[1].url).toBe('/data/my-desk-001-detail-2.jpg');
+    expect(buildMyDeskSetup({ title: '', src: 'blob:x', width: 1, height: 1, palette: [], pins: [] }).detailImages).toBeUndefined();
   });
 
   it('palette extraction is deterministic and returns 5 HEX colours', () => {

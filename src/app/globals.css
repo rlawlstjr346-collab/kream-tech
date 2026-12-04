@@ -123,6 +123,9 @@ body {
 .kt-backdrop {
   animation: kt-fade 200ms var(--ease-ios-glide) both;
 }
+.kt-fade {
+  animation: kt-fade 220ms var(--ease-ios-glide) both;
+}
 
 :focus-visible {
   outline: 2px solid #ffffff;

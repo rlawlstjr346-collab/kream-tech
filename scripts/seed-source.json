@@ -2,66 +2,10 @@
  {
   "id": "my-desk-001",
   "track": "creator",
-  "mood": "minimal",
+  "mood": "apple",
   "pinned": true,
   "title": "MY DESK · PINNED #001",
-  "subtitle": "월넛 상판 · 펠트 매트 · 로우프로파일 키보드 — 스팟 조명 한 줄",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1736102790530-7c08d19911d4?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Jacob",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GullDyp-j10",
-   "note": "레퍼런스 컷 — [+ 내 데스크 등록]으로 실제 내 책상 사진으로 교체"
-  },
-  "pins": [
-   {
-    "id": "my-desk-001-p1",
-    "x": 22,
-    "y": 48,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "my-desk-001-p2",
-    "x": 40,
-    "y": 18,
-    "item": "apple-studio-display",
-    "match": "similar"
-   },
-   {
-    "id": "my-desk-001-p3",
-    "x": 57,
-    "y": 57,
-    "item": "nuphy-air75",
-    "match": "similar"
-   },
-   {
-    "id": "my-desk-001-p4",
-    "x": 70,
-    "y": 50,
-    "item": "grovemade-desk-pad",
-    "match": "similar"
-   },
-   {
-    "id": "my-desk-001-p5",
-    "x": 60,
-    "y": 73,
-    "item": "ergonofis-desk",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "minimal-02",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "월넛 탑다운 실버",
-  "subtitle": "짙은 월넛 위 매직 키보드와 레더 매트",
+  "subtitle": "월넛 상판 위 Studio Display · 매직 키보드 · 레더 매트 — 자연광 한 줄",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1625655164399-6e7b172727d3?w=1400&q=85&fm=jpg&fit=max",
@@ -71,334 +15,70 @@
   "credit": {
    "author": "Oliur",
    "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU"
+   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-booeWmGGQYU",
+   "note": "대표 레퍼런스 컷 — [+ 내 데스크 등록]으로 내 D5 풀샷 + 마크로 디테일 컷으로 교체"
   },
   "pins": [
    {
-    "id": "minimal-02-p1",
+    "id": "my-desk-001-p1",
     "x": 70,
     "y": 25,
     "item": "apple-studio-display",
     "match": "similar"
    },
    {
-    "id": "minimal-02-p2",
+    "id": "my-desk-001-p2",
     "x": 14,
     "y": 12,
     "item": "apple-macbook-pro",
     "match": "similar"
    },
    {
-    "id": "minimal-02-p3",
+    "id": "my-desk-001-p3",
     "x": 60,
     "y": 45,
     "item": "apple-magic-keyboard",
     "match": "exact"
    },
    {
-    "id": "minimal-02-p4",
+    "id": "my-desk-001-p4",
     "x": 63,
     "y": 53,
     "item": "apple-magic-mouse",
     "match": "exact"
    },
    {
-    "id": "minimal-02-p5",
-    "x": 42,
-    "y": 58,
-    "item": "grovemade-leather-mouse-pad",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-02-p6",
+    "id": "my-desk-001-p5",
     "x": 8,
     "y": 82,
     "item": "herman-miller-aeron",
     "match": "similar"
    }
-  ]
- },
- {
-  "id": "minimal-03",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "미드나이트 블랙 코너",
-  "subtitle": "암전 속 램프 한 점, 블랙 상판 위 맥북",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 959
-  },
-  "credit": {
-   "author": "Nikita Kachanovsky",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-monitor-and-keyboard-on-it-OVbeSXRk_9E"
-  },
-  "pins": [
+  ],
+  "detailImages": [
    {
-    "id": "minimal-03-p1",
-    "x": 78,
-    "y": 48,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
+    "url": "https://images.unsplash.com/photo-1625655164422-a954607ebca4?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "측면 앵글 — Studio Display와 월넛 상판 비율",
+    "linkedGearId": "my-desk-001-p1"
    },
    {
-    "id": "minimal-03-p2",
-    "x": 72,
-    "y": 72,
-    "item": "apple-macbook-pro",
-    "match": "similar"
+    "url": "https://images.unsplash.com/photo-1625655164397-08d7b11ab280?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "Magic Keyboard · 레더 데스크 매트 디테일",
+    "linkedGearId": "my-desk-001-p3"
    },
    {
-    "id": "minimal-03-p3",
-    "x": 64,
-    "y": 80,
-    "item": "apple-magic-keyboard",
-    "match": "exact"
-   },
-   {
-    "id": "minimal-03-p4",
-    "x": 53,
-    "y": 49,
-    "item": "anglepoise-type75-mini",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-03-p5",
-    "x": 89,
-    "y": 82,
-    "item": "apple-magic-mouse",
-    "match": "exact"
+    "url": "https://images.unsplash.com/photo-1625655164412-0c08755ba052?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "Magic Mouse 마크로",
+    "linkedGearId": "my-desk-001-p4"
    }
   ]
  },
  {
-  "id": "minimal-04",
+  "id": "apple-02",
   "track": "curated",
-  "mood": "minimal",
-  "title": "킨포크 무드 데스크",
-  "subtitle": "월넛 스탠드 위 맥북 · 레트로 키캡 · 헤드폰",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1758640920659-0bb864175983?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "LOGAN WEAVER",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-modern-desk-setup-with-laptop-and-books-xjyHDnA93Pk"
-  },
-  "pins": [
-   {
-    "id": "minimal-04-p1",
-    "x": 30,
-    "y": 47,
-    "item": "keychron-q3",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-04-p2",
-    "x": 42,
-    "y": 28,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-04-p3",
-    "x": 52,
-    "y": 40,
-    "item": "grovemade-monitor-stand",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-04-p4",
-    "x": 72,
-    "y": 47,
-    "item": "apple-airpods-max",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-04-p5",
-    "x": 40,
-    "y": 62,
-    "item": "grovemade-desk-pad",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "minimal-05",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "네이비 글로우 월넛 룸",
-  "subtitle": "월넛 데스크 · 커브드 모니터 · 북쉘프 스피커",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1589875703627-f2eea568229a?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
-  },
-  "credit": {
-   "author": "Roberto Nickson",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-tv-turned-on-near-black-and-white-chair-fl2myUOVYzA"
-  },
-  "pins": [
-   {
-    "id": "minimal-05-p1",
-    "x": 55,
-    "y": 48,
-    "item": "samsung-odyssey-g9",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-05-p2",
-    "x": 88,
-    "y": 47,
-    "item": "kef-lsx2",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-05-p3",
-    "x": 22,
-    "y": 76,
-    "item": "herman-miller-aeron",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-05-p4",
-    "x": 30,
-    "y": 55,
-    "item": "apple-ipad-air",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-05-p5",
-    "x": 22,
-    "y": 45,
-    "item": "rode-psa1",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "minimal-06",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "블랙 월 시메트리",
-  "subtitle": "검은 벽, 우드 스피커 한 쌍과 쉘 체어",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Dillon Shook",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-on-top-of-it-TJjTEJt0iHA"
-  },
-  "pins": [
-   {
-    "id": "minimal-06-p1",
-    "x": 50,
-    "y": 55,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-06-p2",
-    "x": 26,
-    "y": 58,
-    "item": "audioengine-a2",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-06-p3",
-    "x": 73,
-    "y": 59,
-    "item": "audioengine-a2",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-06-p4",
-    "x": 22,
-    "y": 36,
-    "item": "anglepoise-type75-mini",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-06-p5",
-    "x": 48,
-    "y": 88,
-    "item": "herman-miller-eames-shell",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "minimal-07",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "정글 월넛 라이저",
-  "subtitle": "식물 사이 원목 라이저와 모니터링 헤드폰",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1628702111864-3a335c9c016d?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 700
-  },
-  "credit": {
-   "author": "Amari James",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-NVDNGQw2Wwg"
-  },
-  "pins": [
-   {
-    "id": "minimal-07-p1",
-    "x": 51,
-    "y": 40,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-07-p2",
-    "x": 52,
-    "y": 72,
-    "item": "sennheiser-hd25",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-07-p3",
-    "x": 50,
-    "y": 85,
-    "item": "keychron-q3",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-07-p4",
-    "x": 38,
-    "y": 64,
-    "item": "grovemade-monitor-stand",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-07-p5",
-    "x": 66,
-    "y": 87,
-    "item": "apple-magic-mouse",
-    "match": "exact"
-   }
-  ]
- },
- {
-  "id": "minimal-08",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "오크 쉘프 라이트바 데스크",
-  "subtitle": "오크 선반 · 스크린바 · 화이트 스피커",
+  "mood": "apple",
+  "title": "오크 쉘프 맥 미니 데스크",
+  "subtitle": "오크 선반 아래 Mac mini, 스크린바가 비추는 Studio Display",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?w=1400&q=85&fm=jpg&fit=max",
@@ -412,357 +92,48 @@
   },
   "pins": [
    {
-    "id": "minimal-08-p1",
+    "id": "apple-02-p1",
     "x": 65,
     "y": 49,
     "item": "apple-studio-display",
     "match": "similar"
    },
    {
-    "id": "minimal-08-p2",
-    "x": 68,
-    "y": 38,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-08-p3",
-    "x": 88,
-    "y": 55,
-    "item": "audioengine-a2",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-08-p4",
-    "x": 20,
-    "y": 62,
-    "item": "herman-miller-aeron",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-08-p5",
-    "x": 60,
+    "id": "apple-02-p2",
+    "x": 53,
     "y": 61,
-    "item": "grovemade-desk-shelf",
+    "item": "apple-mac-mini-m4",
     "match": "similar"
    },
    {
-    "id": "minimal-08-p6",
-    "x": 48,
+    "id": "apple-02-p3",
+    "x": 50,
     "y": 64,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "minimal-09",
-  "track": "curated",
-  "mood": "minimal",
-  "title": "어쿠스틱 패널 탑뷰",
-  "subtitle": "흡음재 벽 · 월넛 라이저 · 펠트 매트",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1633227107351-68efdbd70432?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
-  },
-  "credit": {
-   "author": "isaac.",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-laptop-and-a-lamp-on-it-RZ9IvvvhC88"
-  },
-  "pins": [
-   {
-    "id": "minimal-09-p1",
-    "x": 48,
-    "y": 47,
-    "item": "lg-ultrafine-27",
+    "item": "keychron-q1-pro",
     "match": "similar"
    },
    {
-    "id": "minimal-09-p2",
-    "x": 55,
-    "y": 36,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-09-p3",
-    "x": 33,
-    "y": 65,
-    "item": "apple-magic-keyboard",
-    "match": "exact"
-   },
-   {
-    "id": "minimal-09-p4",
-    "x": 40,
-    "y": 72,
-    "item": "apple-magic-mouse",
-    "match": "exact"
-   },
-   {
-    "id": "minimal-09-p5",
-    "x": 40,
-    "y": 56,
-    "item": "grovemade-desk-shelf",
-    "match": "similar"
-   },
-   {
-    "id": "minimal-09-p6",
-    "x": 30,
-    "y": 74,
-    "item": "grovemade-desk-pad",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-01",
-  "track": "curated",
-  "mood": "dev",
-  "title": "듀얼 스크린 앰버 나이트",
-  "subtitle": "왼쪽은 에디터, 오른쪽은 레퍼런스 — 앰버 백라이트",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Fotis Fotopoulos",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/two-black-flat-screen-computer-monitors-LJ9KY8pIH3E"
-  },
-  "pins": [
-   {
-    "id": "dev-01-p1",
-    "x": 24,
-    "y": 45,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "dev-01-p2",
-    "x": 75,
-    "y": 45,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-01-p3",
-    "x": 55,
-    "y": 88,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-02",
-  "track": "curated",
-  "mood": "dev",
-  "title": "LG + 노트북 클램쉘 페어",
-  "subtitle": "코드 두 화면, MX 마우스와 무선 키보드",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1120
-  },
-  "credit": {
-   "author": "Pakata Goh",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/laptop-computer-beside-monitor-with-keyboard-and-mouse-EJMTKCZ00I0"
-  },
-  "pins": [
-   {
-    "id": "dev-02-p1",
-    "x": 60,
-    "y": 25,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "dev-02-p2",
-    "x": 88,
-    "y": 55,
-    "item": "lenovo-thinkpad-x1",
-    "match": "similar"
-   },
-   {
-    "id": "dev-02-p3",
-    "x": 55,
-    "y": 88,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   },
-   {
-    "id": "dev-02-p4",
-    "x": 70,
-    "y": 90,
+    "id": "apple-02-p4",
+    "x": 58,
+    "y": 64,
     "item": "logitech-mx-master-3s",
     "match": "similar"
    },
    {
-    "id": "dev-02-p5",
-    "x": 12,
-    "y": 72,
-    "item": "sony-wh1000xm5",
+    "id": "apple-02-p5",
+    "x": 68,
+    "y": 38,
+    "item": "benq-screenbar-halo",
     "match": "similar"
    }
   ]
  },
  {
-  "id": "dev-03",
+  "id": "apple-03",
   "track": "curated",
-  "mood": "dev",
-  "title": "레드 글로우 듀얼 IDE",
-  "subtitle": "스포티파이 옆 에디터 — 데스크 하단 레드 LED",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1605379399843-5870eea9b74e?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 905
-  },
-  "credit": {
-   "author": "Fotis Fotopoulos",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-SyvsTmuuZyM"
-  },
-  "pins": [
-   {
-    "id": "dev-03-p1",
-    "x": 22,
-    "y": 35,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "dev-03-p2",
-    "x": 70,
-    "y": 35,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-03-p3",
-    "x": 45,
-    "y": 88,
-    "item": "keychron-q3",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-04",
-  "track": "curated",
-  "mood": "dev",
-  "title": "시안 램프 머신러닝 데스크",
-  "subtitle": "파이썬 코드, 노트, 시안 무드램프",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1759661990336-51bd4b951fea?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 788
-  },
-  "credit": {
-   "author": "Jakub Żerdzicki",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/computer-screens-displaying-code-with-neon-lighting-WD7S-Lz12Es"
-  },
-  "pins": [
-   {
-    "id": "dev-04-p1",
-    "x": 45,
-    "y": 15,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-04-p2",
-    "x": 15,
-    "y": 72,
-    "item": "lenovo-thinkpad-x1",
-    "match": "similar"
-   },
-   {
-    "id": "dev-04-p3",
-    "x": 75,
-    "y": 65,
-    "item": "apple-magic-keyboard",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-05",
-  "track": "curated",
-  "mood": "dev",
-  "title": "세로 모니터 트리플",
-  "subtitle": "세로 + 가로 + 맥북 — 웜 텅스텐 코딩 스테이션",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1542315192-1f61a1792f33?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Jannis Brandt",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/turned-on-flat-screen-monitors-and-macbook-pro-4mHaSX8zvJI"
-  },
-  "pins": [
-   {
-    "id": "dev-05-p1",
-    "x": 25,
-    "y": 30,
-    "item": "lg-dualup",
-    "match": "similar"
-   },
-   {
-    "id": "dev-05-p2",
-    "x": 46,
-    "y": 25,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-05-p3",
-    "x": 72,
-    "y": 32,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "dev-05-p4",
-    "x": 49,
-    "y": 61,
-    "item": "apple-magic-keyboard",
-    "match": "exact"
-   },
-   {
-    "id": "dev-05-p5",
-    "x": 62,
-    "y": 57,
-    "item": "apple-magic-mouse",
-    "match": "exact"
-   },
-   {
-    "id": "dev-05-p6",
-    "x": 50,
-    "y": 82,
-    "item": "herman-miller-eames-shell",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-06",
-  "track": "curated",
-  "mood": "dev",
-  "title": "와이드 에디터 & 맥북",
-  "subtitle": "넓은 화면 한가득 코드, 맥북 프로 서브",
+  "mood": "apple",
+  "title": "와이드 모니터 & 맥북 프로",
+  "subtitle": "넓은 화면 아래 맥북 프로 서브, 노이즈캔슬링 헤드폰",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1545665277-5937489579f2?w=1400&q=85&fm=jpg&fit=max",
@@ -776,21 +147,21 @@
   },
   "pins": [
    {
-    "id": "dev-06-p1",
+    "id": "apple-03-p1",
     "x": 50,
     "y": 25,
-    "item": "dell-u2723qe",
+    "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
-    "id": "dev-06-p2",
+    "id": "apple-03-p2",
     "x": 45,
     "y": 70,
     "item": "apple-macbook-pro",
-    "match": "similar"
+    "match": "exact"
    },
    {
-    "id": "dev-06-p3",
+    "id": "apple-03-p3",
     "x": 5,
     "y": 77,
     "item": "sony-wh1000xm5",
@@ -799,73 +170,228 @@
   ]
  },
  {
-  "id": "dev-07",
+  "id": "walnut-01",
   "track": "curated",
-  "mood": "dev",
-  "title": "라이트바 다크 월넛",
-  "subtitle": "스크린바 아래 키보드 · 붐암 마이크 · 월넛 상판",
+  "mood": "walnut",
+  "title": "정글 월넛 라이저",
+  "subtitle": "식물 사이 원목 라이저 · 헤드폰 · 우드 손목 받침",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1659958661414-59d7bd483853?w=1400&q=85&fm=jpg&fit=max",
+   "src": "https://images.unsplash.com/photo-1628702111864-3a335c9c016d?w=1400&q=85&fm=jpg&fit=max",
    "width": 1400,
-   "height": 2100
+   "height": 700
   },
   "credit": {
-   "author": "Rafal Jedrzejek",
+   "author": "Amari James",
    "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-on-a-desk-wCgkkP0xVK4"
+   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-NVDNGQw2Wwg"
   },
   "pins": [
    {
-    "id": "dev-07-p1",
-    "x": 25,
-    "y": 24,
-    "item": "benq-screenbar-halo",
+    "id": "walnut-01-p1",
+    "x": 51,
+    "y": 40,
+    "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
-    "id": "dev-07-p2",
-    "x": 40,
-    "y": 38,
-    "item": "dell-u2723qe",
+    "id": "walnut-01-p2",
+    "x": 52,
+    "y": 72,
+    "item": "sony-wh1000xm5",
     "match": "similar"
    },
    {
-    "id": "dev-07-p3",
-    "x": 75,
-    "y": 38,
-    "item": "rode-psa1",
-    "match": "similar"
-   },
-   {
-    "id": "dev-07-p4",
-    "x": 35,
-    "y": 62,
-    "item": "nuphy-air75",
-    "match": "similar"
-   },
-   {
-    "id": "dev-07-p5",
-    "x": 45,
-    "y": 64,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   },
-   {
-    "id": "dev-07-p6",
+    "id": "walnut-01-p3",
     "x": 50,
-    "y": 52,
-    "item": "grovemade-desk-shelf",
+    "y": 85,
+    "item": "logitech-mx-keys-mini",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-01-p4",
+    "x": 66,
+    "y": 87,
+    "item": "apple-magic-mouse",
+    "match": "exact"
+   },
+   {
+    "id": "walnut-01-p5",
+    "x": 38,
+    "y": 64,
+    "item": "grovemade-monitor-stand",
+    "match": "similar"
+   }
+  ],
+  "detailImages": [
+   {
+    "url": "https://images.unsplash.com/photo-1628702112874-2e8c6808a3b1?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "같은 책상 측면 — 키보드 · 우드 손목 받침 · 헤드폰",
+    "linkedGearId": "walnut-01-p3"
+   }
+  ]
+ },
+ {
+  "id": "walnut-02",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "킨포크 무드 데스크",
+  "subtitle": "월넛 스탠드 위 맥북 · 레트로 키캡 · 에어팟 맥스",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1758640920659-0bb864175983?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "LOGAN WEAVER",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-modern-desk-setup-with-laptop-and-books-xjyHDnA93Pk"
+  },
+  "pins": [
+   {
+    "id": "walnut-02-p1",
+    "x": 30,
+    "y": 47,
+    "item": "keychron-q1-pro",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-02-p2",
+    "x": 42,
+    "y": 28,
+    "item": "apple-macbook-pro",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-02-p3",
+    "x": 72,
+    "y": 47,
+    "item": "apple-airpods-max",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-02-p4",
+    "x": 40,
+    "y": 62,
+    "item": "grovemade-desk-pad",
     "match": "similar"
    }
   ]
  },
  {
-  "id": "dev-08",
+  "id": "walnut-03",
   "track": "curated",
-  "mood": "dev",
-  "title": "몬스테라 듀얼 & 키라이트",
-  "subtitle": "세로 모니터 · 키라이트 · 링 쿨러 PC",
+  "mood": "walnut",
+  "title": "스팟 라이트 월넛 데스크",
+  "subtitle": "펠트 매트 위 로우프로파일 키보드 · 맥북 · MX 마우스",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1736102790530-7c08d19911d4?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Jacob",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GullDyp-j10"
+  },
+  "pins": [
+   {
+    "id": "walnut-03-p1",
+    "x": 22,
+    "y": 48,
+    "item": "apple-macbook-pro",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-03-p2",
+    "x": 40,
+    "y": 18,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-03-p3",
+    "x": 57,
+    "y": 57,
+    "item": "keychron-k3-pro",
+    "match": "similar"
+   },
+   {
+    "id": "walnut-03-p4",
+    "x": 69,
+    "y": 49,
+    "item": "logitech-mx-master-3s",
+    "match": "similar"
+   }
+  ],
+  "detailImages": [
+   {
+    "url": "https://images.unsplash.com/photo-1736102790508-7ea2b19d6183?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "로우프로파일 키보드 · 애플워치 디테일",
+    "linkedGearId": "walnut-03-p3"
+   },
+   {
+    "url": "https://images.unsplash.com/photo-1736102790521-dac1502db9ba?w=1400&q=85&fm=jpg&fit=max",
+    "caption": "아이폰 · 에어팟 프로 · 펠트 매트"
+   }
+  ]
+ },
+ {
+  "id": "mono-01",
+  "track": "curated",
+  "mood": "mono",
+  "title": "블랙 월 시메트리",
+  "subtitle": "검은 벽 앞 울트라와이드와 우드 스피커 한 쌍",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Dillon Shook",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-on-top-of-it-TJjTEJt0iHA"
+  },
+  "pins": [
+   {
+    "id": "mono-01-p1",
+    "x": 50,
+    "y": 55,
+    "item": "lg-ultrafine-27",
+    "match": "similar"
+   },
+   {
+    "id": "mono-01-p2",
+    "x": 26,
+    "y": 58,
+    "item": "audioengine-a2",
+    "match": "similar"
+   },
+   {
+    "id": "mono-01-p3",
+    "x": 50,
+    "y": 71,
+    "item": "apple-magic-keyboard",
+    "match": "similar"
+   },
+   {
+    "id": "mono-01-p4",
+    "x": 48,
+    "y": 88,
+    "item": "herman-miller-eames-shell",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "mono-02",
+  "track": "curated",
+  "mood": "mono",
+  "title": "몬스테라 듀얼 스튜디오",
+  "subtitle": "세로 모니터 · 키라이트 · 키크론 키보드",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1616440347437-b1c73416efc2?w=1400&q=85&fm=jpg&fit=max",
@@ -879,742 +405,48 @@
   },
   "pins": [
    {
-    "id": "dev-08-p1",
+    "id": "mono-02-p1",
     "x": 35,
     "y": 50,
     "item": "lg-dualup",
     "match": "similar"
    },
    {
-    "id": "dev-08-p2",
+    "id": "mono-02-p2",
     "x": 62,
     "y": 45,
-    "item": "dell-u2723qe",
+    "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
-    "id": "dev-08-p3",
-    "x": 20,
-    "y": 35,
-    "item": "audioengine-a2",
+    "id": "mono-02-p3",
+    "x": 50,
+    "y": 72,
+    "item": "keychron-q1-pro",
     "match": "similar"
    },
    {
-    "id": "dev-08-p4",
+    "id": "mono-02-p4",
+    "x": 65,
+    "y": 75,
+    "item": "logitech-mx-master-3s",
+    "match": "similar"
+   },
+   {
+    "id": "mono-02-p5",
     "x": 5,
     "y": 72,
     "item": "herman-miller-aeron",
     "match": "similar"
-   },
-   {
-    "id": "dev-08-p5",
-    "x": 50,
-    "y": 72,
-    "item": "keychron-q3",
-    "match": "similar"
-   },
-   {
-    "id": "dev-08-p6",
-    "x": 65,
-    "y": 75,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
    }
   ]
  },
  {
-  "id": "dev-09",
+  "id": "mono-03",
   "track": "curated",
-  "mood": "dev",
-  "title": "선셋 LED 맥북 데스크",
-  "subtitle": "모니터 암 · 스크린바 · 우드 키캡",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1693773852578-65cf594b62dd?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "João Inácio",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-laptop-and-a-monitor-on-it-Wk_6p1TuhRE"
-  },
-  "pins": [
-   {
-    "id": "dev-09-p1",
-    "x": 40,
-    "y": 45,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "dev-09-p2",
-    "x": 68,
-    "y": 35,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-09-p3",
-    "x": 66,
-    "y": 17,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "dev-09-p4",
-    "x": 50,
-    "y": 70,
-    "item": "keychron-q3",
-    "match": "similar"
-   },
-   {
-    "id": "dev-09-p5",
-    "x": 62,
-    "y": 79,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-10",
-  "track": "curated",
-  "mood": "dev",
-  "title": "틸 라이트 델 스테이션",
-  "subtitle": "델 모니터 · RGB 텐키리스 · 오픈 케이스",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1619597455322-4fbbd820250a?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Daniel Eliashevskyi",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-beside-black-computer-keyboard-aTg26S0_OC0"
-  },
-  "pins": [
-   {
-    "id": "dev-10-p1",
-    "x": 40,
-    "y": 40,
-    "item": "dell-ultrasharp-24",
-    "match": "similar"
-   },
-   {
-    "id": "dev-10-p2",
-    "x": 45,
-    "y": 82,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "dev-10-p3",
-    "x": 68,
-    "y": 66,
-    "item": "logitech-g-pro-x-superlight-2",
-    "match": "similar"
-   },
-   {
-    "id": "dev-10-p4",
-    "x": 80,
-    "y": 30,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-11",
-  "track": "curated",
-  "mood": "dev",
-  "title": "헥사 라이트 듀얼 다크",
-  "subtitle": "나노리프 헥사곤 · 듀얼 모니터 · 북쉘프 스피커",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1610366398516-46da9dec5931?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 844
-  },
-  "credit": {
-   "author": "Amr Taha™",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-SMMqej67qjI"
-  },
-  "pins": [
-   {
-    "id": "dev-11-p1",
-    "x": 45,
-    "y": 42,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-11-p2",
-    "x": 22,
-    "y": 45,
-    "item": "audioengine-a2",
-    "match": "similar"
-   },
-   {
-    "id": "dev-11-p3",
-    "x": 17,
-    "y": 32,
-    "item": "nanoleaf-lines",
-    "match": "similar"
-   },
-   {
-    "id": "dev-11-p4",
-    "x": 55,
-    "y": 60,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "dev-11-p5",
-    "x": 85,
-    "y": 40,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "dev-12",
-  "track": "curated",
-  "mood": "dev",
-  "title": "커브드 코너 나이트",
-  "subtitle": "커브드 모니터 · 스크린바 · 메시 체어",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1679666600450-827f3486b4b3?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2097
-  },
-  "credit": {
-   "author": "Aqqib Maula",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-two-monitors-and-a-keyboard-nb6aNZB3O-U"
-  },
-  "pins": [
-   {
-    "id": "dev-12-p1",
-    "x": 28,
-    "y": 42,
-    "item": "dell-u2723qe",
-    "match": "similar"
-   },
-   {
-    "id": "dev-12-p2",
-    "x": 28,
-    "y": 33,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "dev-12-p3",
-    "x": 80,
-    "y": 55,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "dev-12-p4",
-    "x": 52,
-    "y": 66,
-    "item": "herman-miller-aeron",
-    "match": "similar"
-   },
-   {
-    "id": "dev-12-p5",
-    "x": 66,
-    "y": 49,
-    "item": "anglepoise-type75-mini",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-01",
-  "track": "curated",
-  "mood": "music",
-  "title": "블루 카펫 믹싱 코너",
-  "subtitle": "야마하 모니터 한 쌍 · 런치패드 · 마스터 건반",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1636226570637-3fbda7ca09dc?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "Lewis Guapo",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-two-monitors-and-a-keyboard-XJK8gdWpxWk"
-  },
-  "pins": [
-   {
-    "id": "music-01-p1",
-    "x": 22,
-    "y": 40,
-    "item": "yamaha-hs8",
-    "match": "similar"
-   },
-   {
-    "id": "music-01-p2",
-    "x": 74,
-    "y": 40,
-    "item": "yamaha-hs8",
-    "match": "similar"
-   },
-   {
-    "id": "music-01-p3",
-    "x": 15,
-    "y": 52,
-    "item": "ableton-push-3",
-    "match": "similar"
-   },
-   {
-    "id": "music-01-p4",
-    "x": 50,
-    "y": 48,
-    "item": "arturia-keylab-49",
-    "match": "similar"
-   },
-   {
-    "id": "music-01-p5",
-    "x": 85,
-    "y": 48,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-02",
-  "track": "curated",
-  "mood": "music",
-  "title": "KRK 웜 램프 프로듀서룸",
-  "subtitle": "옐로 콘 KRK · 88건반 · 오디오 인터페이스",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1681683967405-7efef2cd810c?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 999
-  },
-  "credit": {
-   "author": "Techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg"
-  },
-  "pins": [
-   {
-    "id": "music-02-p1",
-    "x": 13,
-    "y": 32,
-    "item": "krk-rokit-5",
-    "match": "exact"
-   },
-   {
-    "id": "music-02-p2",
-    "x": 88,
-    "y": 37,
-    "item": "krk-rokit-5",
-    "match": "exact"
-   },
-   {
-    "id": "music-02-p3",
-    "x": 55,
-    "y": 68,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "music-02-p4",
-    "x": 64,
-    "y": 56,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   },
-   {
-    "id": "music-02-p5",
-    "x": 55,
-    "y": 12,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-03",
-  "track": "curated",
-  "mood": "music",
-  "title": "기타 월 아날로그 콘솔",
-  "subtitle": "레스폴 월 아래 대형 콘솔과 아웃보드 랙",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Caught In Joy",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/recording-studio-with-guitars-and-console-ptVBlniJi50"
-  },
-  "pins": [
-   {
-    "id": "music-03-p1",
-    "x": 18,
-    "y": 44,
-    "item": "yamaha-hs5",
-    "match": "similar"
-   },
-   {
-    "id": "music-03-p2",
-    "x": 57,
-    "y": 42,
-    "item": "yamaha-hs5",
-    "match": "similar"
-   },
-   {
-    "id": "music-03-p3",
-    "x": 85,
-    "y": 72,
-    "item": "arturia-keylab-49",
-    "match": "similar"
-   },
-   {
-    "id": "music-03-p4",
-    "x": 80,
-    "y": 30,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   },
-   {
-    "id": "music-03-p5",
-    "x": 63,
-    "y": 50,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-04",
-  "track": "curated",
-  "mood": "music",
-  "title": "틸 나이트 비트메이킹",
-  "subtitle": "패드 컨트롤러와 노트북, 스튜디오 모니터",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1633933769681-dc8d28bdeb6d?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Erwi",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-rt8nASaIQZA"
-  },
-  "pins": [
-   {
-    "id": "music-04-p1",
-    "x": 60,
-    "y": 75,
-    "item": "akai-mpc-live-2",
-    "match": "similar"
-   },
-   {
-    "id": "music-04-p2",
-    "x": 50,
-    "y": 32,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "music-04-p3",
-    "x": 45,
-    "y": 22,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-04-p4",
-    "x": 12,
-    "y": 65,
-    "item": "sony-mdr-mv1",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-05",
-  "track": "curated",
-  "mood": "music",
-  "title": "브릭 월 보컬 부스 데스크",
-  "subtitle": "콘덴서 마이크 · 이펙터 · 49건반",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1703117387553-5d406704d157?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-3KO5_x6FfJM"
-  },
-  "pins": [
-   {
-    "id": "music-05-p1",
-    "x": 45,
-    "y": 15,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-05-p2",
-    "x": 15,
-    "y": 35,
-    "item": "akg-c214",
-    "match": "similar"
-   },
-   {
-    "id": "music-05-p3",
-    "x": 60,
-    "y": 75,
-    "item": "arturia-keylab-49",
-    "match": "similar"
-   },
-   {
-    "id": "music-05-p4",
-    "x": 65,
-    "y": 30,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-06",
-  "track": "curated",
-  "mood": "music",
-  "title": "아폴로 트윈 우드 스테이션",
-  "subtitle": "UA 인터페이스 · 메카니컬 키보드 · 88건반",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1723778094550-a964e7b84a41?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-vE5UU3Ou76I"
-  },
-  "pins": [
-   {
-    "id": "music-06-p1",
-    "x": 17,
-    "y": 57,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   },
-   {
-    "id": "music-06-p2",
-    "x": 36,
-    "y": 63,
-    "item": "keychron-q3",
-    "match": "similar"
-   },
-   {
-    "id": "music-06-p3",
-    "x": 50,
-    "y": 85,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "music-06-p4",
-    "x": 55,
-    "y": 35,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "music-06-p5",
-    "x": 35,
-    "y": 10,
-    "item": "adam-t7v",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-07",
-  "track": "curated",
-  "mood": "music",
-  "title": "퍼플 커튼 믹스다운",
-  "subtitle": "암실 보라 조명 · 마스터 건반 · 헤드폰",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1741746239350-9021ddfa3d59?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Dima Zimakov",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/computer-music-software-is-being-used-HnOW2ATIDTs"
-  },
-  "pins": [
-   {
-    "id": "music-07-p1",
-    "x": 40,
-    "y": 45,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "music-07-p2",
-    "x": 11,
-    "y": 36,
-    "item": "genelec-8030c",
-    "match": "similar"
-   },
-   {
-    "id": "music-07-p3",
-    "x": 90,
-    "y": 36,
-    "item": "genelec-8030c",
-    "match": "similar"
-   },
-   {
-    "id": "music-07-p4",
-    "x": 30,
-    "y": 73,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "music-07-p5",
-    "x": 40,
-    "y": 66,
-    "item": "sony-mdr-mv1",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-08",
-  "track": "curated",
-  "mood": "music",
-  "title": "텅스텐 와이드 DAW",
-  "subtitle": "대형 모니터 한가득 트랙, 앰버 텅스텐",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1754435619365-ee0c7f638622?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-music-production-studio-is-shown-with-a-computer-F4BAHt_foIQ"
-  },
-  "pins": [
-   {
-    "id": "music-08-p1",
-    "x": 20,
-    "y": 30,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-08-p2",
-    "x": 55,
-    "y": 55,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "music-08-p3",
-    "x": 35,
-    "y": 82,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   },
-   {
-    "id": "music-08-p4",
-    "x": 58,
-    "y": 83,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-09",
-  "track": "curated",
-  "mood": "music",
-  "title": "앰버 커튼 프로덕션 룸",
-  "subtitle": "스튜디오 모니터 · 맥북 · 랙 장비",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1658247298686-36f43d1dd08e?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 884
-  },
-  "credit": {
-   "author": "Techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-laptop-sits-on-a-desk-JVsQMUcELLc"
-  },
-  "pins": [
-   {
-    "id": "music-09-p1",
-    "x": 13,
-    "y": 45,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-09-p2",
-    "x": 65,
-    "y": 45,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-09-p3",
-    "x": 50,
-    "y": 40,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "music-09-p4",
-    "x": 52,
-    "y": 55,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "music-09-p5",
-    "x": 60,
-    "y": 62,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "music-10",
-  "track": "curated",
-  "mood": "music",
-  "title": "플랜트 홈스튜디오",
-  "subtitle": "식물 사이 스탠드 스피커 · 미니 건반 · 맥북",
+  "mood": "mono",
+  "title": "플랜트 홈 스튜디오",
+  "subtitle": "자연광 속 스탠드 스피커 · 미니 건반 · 맥북",
   "media": {
    "kind": "image",
    "src": "https://images.unsplash.com/photo-1794645808003-4bcdf6fa9590?w=1400&q=85&fm=jpg&fit=max",
@@ -1628,1575 +460,80 @@
   },
   "pins": [
    {
-    "id": "music-10-p1",
+    "id": "mono-03-p1",
     "x": 13,
     "y": 20,
     "item": "adam-t7v",
     "match": "similar"
    },
    {
-    "id": "music-10-p2",
-    "x": 85,
-    "y": 15,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "music-10-p3",
+    "id": "mono-03-p2",
     "x": 45,
     "y": 35,
     "item": "apple-macbook-pro",
     "match": "similar"
    },
    {
-    "id": "music-10-p4",
-    "x": 88,
-    "y": 55,
-    "item": "arturia-keylab-49",
-    "match": "similar"
-   },
-   {
-    "id": "music-10-p5",
-    "x": 65,
-    "y": 82,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "music-10-p6",
+    "id": "mono-03-p3",
     "x": 20,
     "y": 55,
     "item": "sony-mdr-mv1",
     "match": "similar"
+   },
+   {
+    "id": "mono-03-p4",
+    "x": 88,
+    "y": 55,
+    "item": "arturia-keylab-49",
+    "match": "similar"
    }
   ]
  },
  {
-  "id": "music-11",
+  "id": "mono-04",
   "track": "curated",
-  "mood": "music",
-  "title": "88건반 웜 라이트 데스크",
-  "subtitle": "상하단 듀얼 화면 · VU 인터페이스 · 스테이지 건반",
+  "mood": "mono",
+  "title": "어쿠스틱 패널 탑뷰",
+  "subtitle": "흡음재 벽 · 펠트 매트 · 매직 키보드",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1681684338414-f7da72888c93?w=1400&q=85&fm=jpg&fit=max",
+   "src": "https://images.unsplash.com/photo-1633227107351-68efdbd70432?w=1400&q=85&fm=jpg&fit=max",
    "width": 1400,
-   "height": 1749
+   "height": 2100
   },
   "credit": {
-   "author": "Techivation",
+   "author": "isaac.",
    "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-a8QFpNkJojI"
+   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-laptop-and-a-lamp-on-it-RZ9IvvvhC88"
   },
   "pins": [
    {
-    "id": "music-11-p1",
-    "x": 55,
-    "y": 30,
+    "id": "mono-04-p1",
+    "x": 48,
+    "y": 47,
     "item": "lg-ultrafine-27",
     "match": "similar"
    },
    {
-    "id": "music-11-p2",
-    "x": 60,
-    "y": 80,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "music-11-p3",
-    "x": 88,
-    "y": 57,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   },
-   {
-    "id": "music-11-p4",
-    "x": 50,
-    "y": 52,
-    "item": "lenovo-thinkpad-x1",
-    "match": "similar"
-   },
-   {
-    "id": "music-11-p5",
-    "x": 40,
+    "id": "mono-04-p2",
+    "x": 33,
     "y": 65,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-01",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "ROG 퍼플 배틀스테이션",
-  "subtitle": "라이트바 · 어항 케이스 · RGB 데스크매트",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1696710257827-75e2e5954059?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "sdl sanjaya",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/gaming-computer-setup-in-purple-light-2rQoMZLVXHc"
-  },
-  "pins": [
-   {
-    "id": "gamer-01-p1",
-    "x": 35,
-    "y": 35,
-    "item": "asus-pg32ucdm",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-01-p2",
-    "x": 70,
-    "y": 35,
-    "item": "nvidia-rtx-5090",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-01-p3",
-    "x": 45,
-    "y": 65,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-01-p4",
-    "x": 75,
-    "y": 60,
-    "item": "logitech-g-pro-x-superlight-2",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-01-p5",
-    "x": 30,
-    "y": 18,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-02",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "헥사 월 울트라와이드",
-  "subtitle": "3D 패널 벽 · 49형 커브드 · 75% 키보드",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1614179924047-e1ab49a0a0cf?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "Joshua Kettle",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-monitor-sitting-on-top-of-a-desk-mHm1ASYNC0I"
-  },
-  "pins": [
-   {
-    "id": "gamer-02-p1",
-    "x": 50,
-    "y": 33,
-    "item": "samsung-odyssey-g9",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-02-p2",
-    "x": 38,
-    "y": 80,
-    "item": "wooting-60he-plus",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-02-p3",
-    "x": 70,
-    "y": 82,
-    "item": "razer-viper-v3-pro",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-02-p4",
-    "x": 13,
-    "y": 60,
-    "item": "creative-pebble",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-03",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "레인보우 오버드라이브",
-  "subtitle": "레이저 월페이퍼 · 수랭 케이스 · RGB 풀배열",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1626218174358-7769486c4b79?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "Resul Kaya",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-turned-on-beside-black-computer-keyboard-xxL1FavYOh0"
-  },
-  "pins": [
-   {
-    "id": "gamer-03-p1",
-    "x": 30,
-    "y": 30,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-03-p2",
-    "x": 63,
-    "y": 40,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-03-p3",
-    "x": 50,
-    "y": 75,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-03-p4",
-    "x": 54,
-    "y": 60,
-    "item": "creative-pebble",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-04",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "e스포츠 포스터 듀얼",
-  "subtitle": "트로피 포스터 아래 듀얼 모니터와 촬영 리그",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 934
-  },
-  "credit": {
-   "author": "ELLA DON",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/gaming-desk-with-monitors-and-computer-0oqMvhc1ntw"
-  },
-  "pins": [
-   {
-    "id": "gamer-04-p1",
-    "x": 30,
-    "y": 45,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-04-p2",
-    "x": 78,
-    "y": 50,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-04-p3",
-    "x": 50,
-    "y": 67,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-04-p4",
-    "x": 12,
-    "y": 20,
-    "item": "sony-a6700",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-04-p5",
-    "x": 57,
-    "y": 36,
-    "item": "logitech-c920",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-05",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "화이트 어항 커스텀",
-  "subtitle": "몬스테라 · 화이트 빌드 · 펜 디스플레이",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1779452525134-bb7c08326179?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Đào Hiếu",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/modern-desk-setup-with-multiple-screens-custom-pc-and-plant-T_Z_o3k5QjA"
-  },
-  "pins": [
-   {
-    "id": "gamer-05-p1",
-    "x": 40,
-    "y": 35,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-05-p2",
-    "x": 40,
-    "y": 16,
-    "item": "benq-screenbar-halo-2",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-05-p3",
-    "x": 25,
-    "y": 52,
-    "item": "kef-lsx2",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-05-p4",
-    "x": 80,
-    "y": 50,
-    "item": "lianli-o11",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-05-p5",
-    "x": 58,
-    "y": 75,
-    "item": "wooting-60he-plus",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-05-p6",
-    "x": 45,
-    "y": 62,
-    "item": "wacom-cintiq-16",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-06",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "블루 아워 FPS 데스크",
-  "subtitle": "라이트바 모니터 · 75% 키보드 · 헤드셋",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1708481480603-b47ea65c80b6?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 788
-  },
-  "credit": {
-   "author": "Rakitha Perera",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-a-monitor-and-keyboard-mVUKUQfKhR4"
-  },
-  "pins": [
-   {
-    "id": "gamer-06-p1",
-    "x": 30,
-    "y": 35,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-06-p2",
-    "x": 30,
-    "y": 22,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-06-p3",
-    "x": 60,
-    "y": 20,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-06-p4",
-    "x": 35,
-    "y": 63,
-    "item": "wooting-60he-plus",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-06-p5",
-    "x": 60,
-    "y": 55,
-    "item": "steelseries-arctis-nova-pro",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-06-p6",
-    "x": 50,
-    "y": 58,
-    "item": "razer-viper-v3-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-07",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "에일리언 화이트 데스크",
-  "subtitle": "화이트 타워 · QD-OLED · RGB 풀배열",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 965
-  },
-  "credit": {
-   "author": "Alienware",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-beside-white-computer-keyboard-Hpaq-kBcYHk"
-  },
-  "pins": [
-   {
-    "id": "gamer-07-p1",
-    "x": 70,
-    "y": 45,
-    "item": "asus-pg32ucdm",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-07-p2",
-    "x": 25,
-    "y": 40,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-07-p3",
-    "x": 50,
-    "y": 85,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-07-p4",
-    "x": 85,
-    "y": 90,
-    "item": "razer-viper-v3-pro",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-07-p5",
-    "x": 10,
-    "y": 75,
-    "item": "steelseries-arctis-nova-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-08",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "핑크 블라인드 RTX 룸",
-  "subtitle": "지포스 RTX 오픈 케이스와 네온 블라인드",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1636489953081-c4ebbd50fa3a?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 932
-  },
-  "credit": {
-   "author": "ELLA DON",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-a-monitor-keyboard-and-mouse-JomkRNkzKhE"
-  },
-  "pins": [
-   {
-    "id": "gamer-08-p1",
-    "x": 25,
-    "y": 35,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-08-p2",
-    "x": 55,
-    "y": 35,
-    "item": "nvidia-rtx-5090",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-08-p3",
-    "x": 45,
-    "y": 70,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-08-p4",
-    "x": 35,
-    "y": 79,
-    "item": "steelseries-arctis-nova-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-09",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "벚꽃 토리이 듀얼",
-  "subtitle": "듀얼 모니터 · 트리플 팬 케이스 · RGB 매트",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1696710240292-05aad88b94b8?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 788
-  },
-  "credit": {
-   "author": "sdl sanjaya",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/ww2xmB5-ReA"
-  },
-  "pins": [
-   {
-    "id": "gamer-09-p1",
-    "x": 30,
-    "y": 60,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-09-p2",
-    "x": 65,
-    "y": 50,
-    "item": "asus-pg32ucdm",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-09-p3",
-    "x": 88,
-    "y": 60,
-    "item": "lianli-o11",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-09-p4",
-    "x": 65,
-    "y": 85,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-10",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "우드 스피커 커브드 리그",
-  "subtitle": "원목 스피커 · 울트라와이드 · 수랭 쇼케이스",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1597049176495-60ca7846c7ba?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 788
-  },
-  "credit": {
-   "author": "6 9",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/Xk5rdMxpfLg"
-  },
-  "pins": [
-   {
-    "id": "gamer-10-p1",
-    "x": 40,
-    "y": 48,
-    "item": "samsung-odyssey-g9",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-10-p2",
-    "x": 80,
-    "y": 40,
-    "item": "nvidia-rtx-5090",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-10-p3",
-    "x": 10,
-    "y": 55,
-    "item": "kef-lsx2",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-10-p4",
-    "x": 32,
-    "y": 90,
-    "item": "wooting-60he-plus",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-10-p5",
-    "x": 70,
-    "y": 72,
-    "item": "xbox-elite-2",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-11",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "퍼플 프레임 아트 데스크",
-  "subtitle": "라이트 액자 · 미니 타워 · 패드",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1723792306904-c417c0da40e3?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Raviraj Singh Tomar",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/rKFyEalchMc"
-  },
-  "pins": [
-   {
-    "id": "gamer-11-p1",
-    "x": 40,
-    "y": 55,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-11-p2",
-    "x": 72,
-    "y": 55,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-11-p3",
-    "x": 35,
-    "y": 77,
-    "item": "xbox-elite-2",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-11-p4",
-    "x": 58,
-    "y": 77,
-    "item": "razer-viper-v3-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "gamer-12",
-  "track": "curated",
-  "mood": "gamer",
-  "title": "크림슨 다크 리그",
-  "subtitle": "레드 앰비언트 · 링 팬 · 붐암 마이크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Jack B",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-turned-on-near-black-computer-keyboard-B10AxHKLvnQ"
-  },
-  "pins": [
-   {
-    "id": "gamer-12-p1",
-    "x": 45,
-    "y": 30,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-12-p2",
-    "x": 76,
-    "y": 60,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-12-p3",
-    "x": 48,
-    "y": 75,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "gamer-12-p4",
-    "x": 82,
-    "y": 30,
-    "item": "rode-psa1",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-01",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "컬트 오브 더 램 레드룸",
-  "subtitle": "플러시 피규어 · 듀얼센스 · 페그보드",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1775410633801-5d7997f795c6?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 934
-  },
-  "credit": {
-   "author": "Branden Skeli",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/gamers-setup-with-multiple-monitors-and-rgb-lighting-cxSBgaJOEuU"
-  },
-  "pins": [
-   {
-    "id": "otaku-01-p1",
-    "x": 52,
-    "y": 45,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-01-p2",
-    "x": 44,
-    "y": 85,
-    "item": "sony-ps5",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-01-p3",
-    "x": 42,
-    "y": 77,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-01-p4",
-    "x": 80,
-    "y": 28,
-    "item": "funko-pop",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-01-p5",
-    "x": 85,
-    "y": 48,
-    "item": "nvidia-rtx-5080",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-02",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "리프그린 포켓몬 데스크",
-  "subtitle": "레트로 포켓몬 화면 · 피규어 · 조이콘",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1775410633007-a78d0329bbc5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 934
-  },
-  "credit": {
-   "author": "Branden Skeli",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/gaming-setup-with-multiple-screens-and-colorful-lights-EabX8xgR684"
-  },
-  "pins": [
-   {
-    "id": "otaku-02-p1",
-    "x": 55,
-    "y": 25,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-02-p2",
-    "x": 72,
-    "y": 62,
-    "item": "funko-pop",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-02-p3",
-    "x": 52,
-    "y": 92,
-    "item": "nintendo-switch-oled",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-02-p4",
-    "x": 47,
-    "y": 80,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-02-p5",
-    "x": 82,
-    "y": 45,
-    "item": "lianli-o11",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-03",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "애니 월페이퍼 화이트 어항",
-  "subtitle": "일러스트 듀얼 화면 · 화이트 어항 · 커스텀 키캡",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1729520126776-2235a6baa1f5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Đào Hiếu",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/EICO64LU4WI"
-  },
-  "pins": [
-   {
-    "id": "otaku-03-p1",
-    "x": 75,
-    "y": 40,
-    "item": "lianli-o11",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-03-p2",
-    "x": 30,
-    "y": 30,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-03-p3",
-    "x": 55,
-    "y": 85,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-03-p4",
-    "x": 70,
-    "y": 75,
-    "item": "logitech-g-pro-x-superlight-2",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-03-p5",
-    "x": 57,
-    "y": 57,
-    "item": "goodsmile-nendoroid",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-04",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "드래곤볼 & 원피스 진열대",
-  "subtitle": "모니터 옆 손오공 · 루피 스케일 피규어",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1714537080831-2e101f2814f5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Chau Nguyen",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/1z1sJiXBrPU"
-  },
-  "pins": [
-   {
-    "id": "otaku-04-p1",
-    "x": 28,
-    "y": 40,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-04-p2",
-    "x": 70,
-    "y": 35,
-    "item": "goodsmile-scale-figure",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-04-p3",
-    "x": 66,
-    "y": 58,
-    "item": "goodsmile-scale-figure",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-04-p4",
-    "x": 40,
-    "y": 82,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-04-p5",
-    "x": 65,
-    "y": 77,
-    "item": "razer-viper-v3-pro",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-05",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "화이트 애니 스트리머 데스크",
-  "subtitle": "스트림덱 · 60% 키보드 · 허니콤 마우스",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1660634478406-f915f5dda4c5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Daniel Lincoln",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/Qx0dq7dvEXA"
-  },
-  "pins": [
-   {
-    "id": "otaku-05-p1",
-    "x": 25,
-    "y": 15,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-05-p2",
-    "x": 70,
-    "y": 38,
-    "item": "elgato-stream-deck",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-05-p3",
-    "x": 40,
-    "y": 62,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-05-p4",
-    "x": 70,
-    "y": 65,
-    "item": "logitech-g-pro-x-superlight-2",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-06",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "포켓몬 핸드헬드 테이블",
-  "subtitle": "스위치 · 프로 컨트롤러 · 포켓몬 피규어",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1665041982909-8a86864a1e49?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Branden Skeli",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/game-console-and-controller-with-figurines-ssVt_BoJV2U"
-  },
-  "pins": [
-   {
-    "id": "otaku-06-p1",
-    "x": 25,
-    "y": 42,
-    "item": "nintendo-switch-oled",
+    "item": "apple-magic-keyboard",
     "match": "exact"
    },
    {
-    "id": "otaku-06-p2",
-    "x": 50,
-    "y": 55,
-    "item": "xbox-elite-2",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-06-p3",
-    "x": 15,
-    "y": 72,
-    "item": "funko-pop",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-06-p4",
-    "x": 78,
-    "y": 85,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-07",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "커비 네온 리빙룸",
-  "subtitle": "커비 네온 · 피규어 선반 · 커브드 화면",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1701281941392-fd6c2d8d652b?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1021
-  },
-  "credit": {
-   "author": "Branden Skeli",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-living-room-with-a-television-and-a-game-system-oLaBrUwQuD4"
-  },
-  "pins": [
-   {
-    "id": "otaku-07-p1",
-    "x": 37,
-    "y": 35,
-    "item": "samsung-odyssey-g9",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-07-p2",
-    "x": 42,
-    "y": 15,
-    "item": "goodsmile-nendoroid",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-07-p3",
-    "x": 82,
-    "y": 42,
-    "item": "funko-pop",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-07-p4",
+    "id": "mono-04-p3",
     "x": 40,
-    "y": 78,
-    "item": "logitech-g-pro-x-tkl",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-08",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "토리야마 옐로 데스크",
-  "subtitle": "손오공 피규어 · 마리오 · 토토로 플러시",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1787112824522-7e186b42d117?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Huy Phan",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/anime-figures-and-knitted-swatches-collection-dOknAd25v6Y"
-  },
-  "pins": [
-   {
-    "id": "otaku-08-p1",
-    "x": 20,
-    "y": 82,
-    "item": "goodsmile-scale-figure",
-    "match": "similar"
+    "y": 72,
+    "item": "apple-magic-mouse",
+    "match": "exact"
    },
    {
-    "id": "otaku-08-p2",
-    "x": 44,
-    "y": 62,
-    "item": "funko-pop",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-08-p3",
-    "x": 42,
-    "y": 88,
-    "item": "goodsmile-nendoroid",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "otaku-09",
-  "track": "curated",
-  "mood": "otaku",
-  "title": "실크송 레드 데스크",
-  "subtitle": "할로우 나이트 화면 · 패드 · 커스텀 키캡",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1762219214808-154d74e0d761?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 934
-  },
-  "credit": {
-   "author": "Branden Skeli",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/gaming-setup-with-multiple-monitors-displaying-game-art-qI1eL5b6lac"
-  },
-  "pins": [
-   {
-    "id": "otaku-09-p1",
-    "x": 48,
-    "y": 35,
-    "item": "lg-32gs95ue",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-09-p2",
-    "x": 25,
-    "y": 85,
-    "item": "xbox-elite-2",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-09-p3",
-    "x": 50,
-    "y": 75,
-    "item": "gmk-custom-keycaps",
-    "match": "similar"
-   },
-   {
-    "id": "otaku-09-p4",
-    "x": 72,
-    "y": 70,
-    "item": "logitech-g-pro-x-superlight-2",
-    "match": "similar"
-   }
-  ]
- },
- {
-  "id": "video-001",
-  "track": "video",
-  "mood": "video",
-  "title": "2026 드림 데스크 셋업 투어",
-  "subtitle": "3대 컴퓨터를 한 상판에 — 하드우드 스탠딩 데스크",
-  "media": {
-   "kind": "youtube",
-   "videoId": "S2viopaADmA",
-   "startSec": 36,
-   "endSec": 665,
-   "src": "https://i.ytimg.com/vi/S2viopaADmA/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Josh Eslami",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=S2viopaADmA"
-  },
-  "pins": [
-   {
-    "id": "video-001-p1",
-    "item": "asus-pg32ucdm",
-    "match": "exact",
-    "atSec": 81
-   },
-   {
-    "id": "video-001-p2",
-    "item": "apple-mac-mini-m4pro",
-    "match": "exact",
-    "atSec": 167
-   },
-   {
-    "id": "video-001-p3",
-    "item": "logitech-mx-master-3s",
-    "match": "exact",
-    "atSec": 440
-   },
-   {
-    "id": "video-001-p4",
-    "item": "shure-sm7b",
-    "match": "exact",
-    "atSec": 557
-   },
-   {
-    "id": "video-001-p5",
-    "item": "benq-screenbar-halo-2",
-    "match": "exact",
-    "atSec": 557
-   },
-   {
-    "id": "video-001-p6",
-    "item": "sony-a6700",
-    "match": "exact",
-    "atSec": 665
-   }
-  ]
- },
- {
-  "id": "video-002",
-  "track": "video",
-  "mood": "video",
-  "title": "프로덕티비티 데스크 셋업 투어 2025",
-  "subtitle": "스튜디오 디스플레이 + 무각 HHKB의 집중형 데스크",
-  "media": {
-   "kind": "youtube",
-   "videoId": "vIhgK26nDY8",
-   "startSec": 0,
-   "endSec": 180,
-   "src": "https://i.ytimg.com/vi/vIhgK26nDY8/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Reysu",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=vIhgK26nDY8"
-  },
-  "pins": [
-   {
-    "id": "video-002-p1",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-002-p2",
-    "item": "apple-macbook-pro",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-002-p3",
-    "item": "hhkb-pro-classic",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-002-p4",
-    "item": "logitech-mx-master-3s",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-002-p5",
-    "item": "apple-magic-trackpad",
-    "match": "exact",
-    "atSec": null
-   }
-  ]
- },
- {
-  "id": "video-003",
-  "track": "video",
-  "mood": "video",
-  "title": "건축가의 클린 Mac/PC 하이브리드 데스크",
-  "subtitle": "Studio Display 한 대로 맥과 PC를 오가는 구성",
-  "media": {
-   "kind": "youtube",
-   "videoId": "TMumaHBl8P8",
-   "startSec": 74,
-   "endSec": 321,
-   "src": "https://i.ytimg.com/vi/TMumaHBl8P8/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Daniel Titchener",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=TMumaHBl8P8"
-  },
-  "pins": [
-   {
-    "id": "video-003-p1",
-    "item": "apple-macbook-pro",
-    "match": "exact",
-    "atSec": 133
-   },
-   {
-    "id": "video-003-p2",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": 166
-   },
-   {
-    "id": "video-003-p3",
-    "item": "logitech-mx-keys-mini",
-    "match": "exact",
-    "atSec": 259
-   },
-   {
-    "id": "video-003-p4",
-    "item": "logitech-mx-anywhere-3s",
-    "match": "exact",
-    "atSec": 259
-   }
-  ]
- },
- {
-  "id": "video-004",
-  "track": "video",
-  "mood": "video",
-  "title": "뉴욕 소프트웨어 엔지니어의 타이니 데스크",
-  "subtitle": "에어론, 스튜디오 디스플레이, 비초에 606",
-  "media": {
-   "kind": "youtube",
-   "videoId": "OXA3tmmQJkc",
-   "startSec": 100,
-   "endSec": 390,
-   "src": "https://i.ytimg.com/vi/OXA3tmmQJkc/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Brian Ruiz",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=OXA3tmmQJkc"
-  },
-  "pins": [
-   {
-    "id": "video-004-p1",
-    "item": "ergonofis-desk",
-    "match": "exact",
-    "atSec": 100
-   },
-   {
-    "id": "video-004-p2",
-    "item": "herman-miller-aeron",
-    "match": "exact",
-    "atSec": 150
-   },
-   {
-    "id": "video-004-p3",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": 199
-   },
-   {
-    "id": "video-004-p4",
+    "id": "mono-04-p4",
+    "x": 55,
+    "y": 36,
     "item": "benq-screenbar-halo",
-    "match": "exact",
-    "atSec": 199
-   },
-   {
-    "id": "video-004-p5",
-    "item": "mode-envoy",
-    "match": "exact",
-    "atSec": 263
-   },
-   {
-    "id": "video-004-p6",
-    "item": "vitsoe-606",
-    "match": "exact",
-    "atSec": 546
-   }
-  ]
- },
- {
-  "id": "video-006",
-  "track": "video",
-  "mood": "video",
-  "title": "미니멀 & 코지 Mac Studio 셋업 투어",
-  "subtitle": "RGB 없이 정돈된 맥 스튜디오 데스크",
-  "media": {
-   "kind": "youtube",
-   "videoId": "3sgHKw-_ndk",
-   "startSec": 153,
-   "endSec": 393,
-   "src": "https://i.ytimg.com/vi/3sgHKw-_ndk/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "patrick",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=3sgHKw-_ndk"
-  },
-  "pins": [
-   {
-    "id": "video-006-p1",
-    "item": "apple-mac-studio",
-    "match": "exact",
-    "atSec": 153
-   },
-   {
-    "id": "video-006-p2",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": 153
-   },
-   {
-    "id": "video-006-p3",
-    "item": "grovemade-desk-shelf",
-    "match": "exact",
-    "atSec": 261
-   },
-   {
-    "id": "video-006-p4",
-    "item": "logitech-mx-keys-mini",
-    "match": "exact",
-    "atSec": 297
-   },
-   {
-    "id": "video-006-p5",
-    "item": "benq-screenbar-halo",
-    "match": "exact",
-    "atSec": 153
-   }
-  ]
- },
- {
-  "id": "video-007",
-  "track": "video",
-  "mood": "video",
-  "title": "5년에 걸쳐 완성한 드림 데스크",
-  "subtitle": "Grovemade 풀세트와 Mac Studio M4 Max",
-  "media": {
-   "kind": "youtube",
-   "videoId": "40YX7Jes0gI",
-   "startSec": 120,
-   "endSec": 600,
-   "src": "https://i.ytimg.com/vi/40YX7Jes0gI/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Austin Brady",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=40YX7Jes0gI"
-  },
-  "pins": [
-   {
-    "id": "video-007-p1",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": 120
-   },
-   {
-    "id": "video-007-p2",
-    "item": "apple-mac-studio",
-    "match": "exact",
-    "atSec": 177
-   },
-   {
-    "id": "video-007-p3",
-    "item": "grovemade-monitor-stand",
-    "match": "exact",
-    "atSec": 337
-   },
-   {
-    "id": "video-007-p4",
-    "item": "grovemade-desk-tray",
-    "match": "exact",
-    "atSec": 372
-   },
-   {
-    "id": "video-007-p5",
-    "item": "apple-magic-keyboard",
-    "match": "exact",
-    "atSec": 393
-   },
-   {
-    "id": "video-007-p6",
-    "item": "logitech-mx-master-3s",
-    "match": "exact",
-    "atSec": 422
-   },
-   {
-    "id": "video-007-p7",
-    "item": "grovemade-desk-pad",
-    "match": "exact",
-    "atSec": 453
-   },
-   {
-    "id": "video-007-p8",
-    "item": "apple-airpods-max",
-    "match": "exact",
-    "atSec": 477
-   }
-  ]
- },
- {
-  "id": "video-008",
-  "track": "video",
-  "mood": "video",
-  "title": "Mac Studio & Studio Display 데스크 투어",
-  "subtitle": "콘텐츠 크리에이터의 맥 스튜디오 워크스테이션",
-  "media": {
-   "kind": "youtube",
-   "videoId": "sIrDSJmETN8",
-   "startSec": 0,
-   "endSec": 180,
-   "src": "https://i.ytimg.com/vi/sIrDSJmETN8/maxresdefault.jpg",
-   "width": 1280,
-   "height": 720
-  },
-  "credit": {
-   "author": "Matthew O'Brien",
-   "license": "YouTube 표준 라이선스 · 공식 임베드",
-   "sourceUrl": "https://www.youtube.com/watch?v=sIrDSJmETN8"
-  },
-  "pins": [
-   {
-    "id": "video-008-p1",
-    "item": "apple-mac-studio",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-008-p2",
-    "item": "apple-studio-display",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-008-p3",
-    "item": "apple-magic-keyboard",
-    "match": "exact",
-    "atSec": null
-   },
-   {
-    "id": "video-008-p4",
-    "item": "apple-magic-trackpad",
-    "match": "exact",
-    "atSec": null
+    "match": "similar"
    }
   ]
  }

@@ -26,12 +26,19 @@ export default function SetupDetailModal({ setup, position, saved, onToggleSave,
   const [hoverPin, setHoverPin] = useState<string | null>(null);
   const [videoTime, setVideoTime] = useState<number | null>(null);
   const [pngState, setPngState] = useState<'idle' | 'busy' | 'done' | 'error'>('idle');
+  // 0 = 핀이 꽂힌 전체 풀샷, 1..n = 기기 마크로 · 디테일 컷
+  const [slide, setSlide] = useState(0);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const listRef = useRef<HTMLOListElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const { media } = setup;
   const ratio = media.width / media.height;
   const firstKeyboard = setup.pins.find((p) => p.category === '키보드');
+  const details = setup.detailImages ?? [];
+  const detail = slide > 0 ? details[slide - 1] : undefined;
+  const linkedPin = detail?.linkedGearId ? setup.pins.find((p) => p.id === detail.linkedGearId) : undefined;
+  const slideCount = details.length + 1;
+  const goSlide = (i: number) => setSlide((i + slideCount) % slideCount);
 
   // ESC / ← → + scroll lock + focus
   useEffect(() => {
@@ -54,7 +61,15 @@ export default function SetupDetailModal({ setup, position, saved, onToggleSave,
     setHoverPin(null);
     setVideoTime(null);
     setPngState('idle');
+    setSlide(0);
   }, [setup.id]);
+
+  // a detail cut tied to a pin scrolls that gear row into view — desktop only, where the gear list
+  // is its own scroller; on mobile the sheet is one column and scrolling would hide the photo
+  useEffect(() => {
+    if (!linkedPin || !window.matchMedia('(min-width: 1024px)').matches) return;
+    listRef.current?.querySelector(`[data-pin="${linkedPin.id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [linkedPin]);
 
   // YouTube IFrame API over postMessage: listen for currentTime to sync the gear list
   useEffect(() => {
@@ -86,7 +101,7 @@ export default function SetupDetailModal({ setup, position, saved, onToggleSave,
     return new Set(timed.filter((p) => p.atSec === maxSec).map((p) => p.id));
   }, [media.kind, videoTime, setup.pins]);
 
-  const highlight = (p: Pin) => hoverPin === p.id || !!activeByTime?.has(p.id);
+  const highlight = (p: Pin) => hoverPin === p.id || !!activeByTime?.has(p.id) || linkedPin?.id === p.id;
 
   const focusRow = (id: string) => {
     listRef.current?.querySelector(`[data-pin="${id}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -139,6 +154,17 @@ export default function SetupDetailModal({ setup, position, saved, onToggleSave,
                 allowFullScreen
               />
             </div>
+          ) : detail ? (
+            <figure className="relative flex size-full items-center justify-center" data-testid="detail-slide">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img key={detail.url} src={detail.url} alt={detail.caption ?? `${setup.title} 상세 컷 ${slide}`} className="kt-fade max-h-full max-w-full object-contain" />
+              {(detail.caption || linkedPin) && (
+                <figcaption className="absolute left-3 top-3 max-w-[70%] rounded-[8px] bg-black/70 px-2.5 py-1.5 text-[12px] leading-4 text-white backdrop-blur-sm">
+                  {detail.caption}
+                  {linkedPin && <span className="mt-0.5 block text-[11px] text-chip-ink">{pad2(setup.pins.indexOf(linkedPin) + 1)} · {linkedPin.brand} {linkedPin.modelName}</span>}
+                </figcaption>
+              )}
+            </figure>
           ) : (
             <div className="relative" style={{ width: `min(100cqw, calc(100cqh * ${ratio}))`, aspectRatio: `${media.width} / ${media.height}` }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -166,6 +192,25 @@ export default function SetupDetailModal({ setup, position, saved, onToggleSave,
           <span className="tnum absolute bottom-3 left-3 rounded-full bg-black/70 px-2.5 py-1 text-[11px] font-semibold text-white">
             {pad2(position.index + 1)} / {pad2(position.total)}
           </span>
+          {details.length > 0 && (
+            <div className="absolute bottom-14 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-[10px] bg-black/60 p-1.5 backdrop-blur-sm lg:bottom-3" role="tablist" aria-label="상세 컷" data-testid="detail-thumbs">
+              {[media.src, ...details.map((d) => d.url)].map((src, i) => (
+                <button
+                  key={src}
+                  type="button"
+                  role="tab"
+                  aria-selected={slide === i}
+                  aria-label={i === 0 ? '전체 풀샷 (핀)' : `상세 컷 ${i}${details[i - 1].caption ? ` · ${details[i - 1].caption}` : ''}`}
+                  onClick={() => goSlide(i)}
+                  className={`relative size-11 overflow-hidden rounded-[6px] transition-[box-shadow,opacity] duration-150 lg:size-12 ${slide === i ? 'opacity-100 shadow-[0_0_0_2px_#fff]' : 'opacity-60 hover:opacity-100'}`}
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt="" className="size-full object-cover" />
+                  {i === 0 && <span className="absolute inset-x-0 bottom-0 bg-black/70 text-[9px] font-bold leading-[14px] text-white">PIN</span>}
+                </button>
+              ))}
+            </div>
+          )}
           {/* mobile prev/next */}
           <div className="absolute bottom-3 right-3 flex gap-1.5 lg:hidden">
             <button type="button" onClick={onPrev} aria-label="이전 셋업" className="grid size-9 place-items-center rounded-full bg-black/70 text-white"><IconChevronLeft size={16} /></button>

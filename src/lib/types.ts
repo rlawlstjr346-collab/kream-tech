@@ -1,7 +1,7 @@
 export type Track = 'curated' | 'video' | 'creator';
-/** 5대 페르소나 + 영상 투어 */
-export type Mood = 'dev' | 'music' | 'gamer' | 'otaku' | 'minimal' | 'video';
-export const PERSONAS: Exclude<Mood, 'video'>[] = ['minimal', 'dev', 'music', 'gamer', 'otaku'];
+/** 정적 데스크테리어 3무드 */
+export type Mood = 'apple' | 'walnut' | 'mono';
+export const MOODS: Mood[] = ['apple', 'walnut', 'mono'];
 export type CatalogType = 'kream_tech' | 'brand_expansion';
 export type GearCategory = '키보드' | '모니터' | '맥·PC' | '오디오' | '악기·신디' | '게이밍' | '피규어·토이' | '조명' | '데스크·선반' | '체어' | '카메라·기어';
 export const GEAR_CATEGORIES: GearCategory[] = ['키보드', '모니터', '맥·PC', '오디오', '악기·신디', '게이밍', '피규어·토이', '조명', '데스크·선반', '체어', '카메라·기어'];
@@ -33,6 +33,14 @@ export interface Pin {
 export interface ImageMedia { kind: 'image'; src: string; width: number; height: number }
 export interface YoutubeMedia { kind: 'youtube'; videoId: string; startSec: number; endSec: number; src: string; width: number; height: number; oembedTitle?: string }
 
+/** 상세 모달 2~5장째: 같은 책상의 기기 마크로 · 디테일 컷 */
+export interface DetailImage {
+  url: string;
+  caption?: string;
+  /** 이 컷이 보여주는 핀 id (상세 모달에서 해당 기기 행을 하이라이트) */
+  linkedGearId?: string;
+}
+
 export interface Setup {
   id: string;
   track: Track;
@@ -44,6 +52,7 @@ export interface Setup {
   credit: { author: string; license: string; sourceUrl: string; note?: string };
   palette: string[];
   pins: Pin[];
+  detailImages?: DetailImage[];
   /** true when the entry comes from the browser's IndexedDB (내 데스크 등록) */
   local?: boolean;
 }
