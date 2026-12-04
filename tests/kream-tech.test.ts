@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
 import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
-import { filterSetups, interleaveByMood, moodCounts, MOOD_TABS } from '@/lib/filters';
+import { filterSetups, interleaveByMood, interleaveByTone, moodCounts, MOOD_TABS } from '@/lib/filters';
 import { GAP, placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
 import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
@@ -15,9 +15,9 @@ const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
 describe('① seed schema', () => {
-  it('is exactly 12 real desk photos across the three moods, MY DESK pinned first, every tile credited by @handle', () => {
-    expect(setups).toHaveLength(12);
-    expect(seed.count).toBe(12);
+  it('is exactly 16 real desk photos across the three moods, MY DESK pinned first, every tile credited by @handle', () => {
+    expect(setups).toHaveLength(16);
+    expect(seed.count).toBe(16);
     expect(setups.every((s) => s.media.kind === 'image')).toBe(true);
     for (const s of setups) expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._]+$/i);
     for (const m of MOODS) expect(setups.filter((s) => s.mood === m).length, m).toBeGreaterThanOrEqual(3);
@@ -155,7 +155,7 @@ describe('④ pin coordinates & reverse gear filter', () => {
 
   it('전체 feed: pinned first, then moods round-robin with no two adjacent tiles of the same mood', () => {
     const all = filterSetups(setups, { mood: 'all', query: '' });
-    expect(all).toHaveLength(12);
+    expect(all).toHaveLength(16);
     expect(all[0].id).toBe('my-desk-001');
     const rest = all.slice(1).map((s) => s.mood);
     for (let i = 1; i < rest.length - 1; i++) expect(rest[i]).not.toBe(rest[i - 1]);
@@ -166,8 +166,8 @@ describe('④ pin coordinates & reverse gear filter', () => {
     expect(MOOD_TABS.map((t) => t.id)).toEqual(['all', 'apple', 'walnut', 'mono']);
     expect(MOOD_TABS.map((t) => t.label)).toEqual(['전체', '애플 데스크', '월넛 · 우드', '모노톤']);
     const counts = moodCounts(setups);
-    expect(counts.all).toBe(12);
-    expect(counts.apple + counts.walnut + counts.mono).toBe(12);
+    expect(counts.all).toBe(16);
+    expect(counts.apple + counts.walnut + counts.mono).toBe(16);
     for (const m of MOODS) {
       const r = filterSetups(setups, { mood: m, query: '' });
       expect(r.length, m).toBe(counts[m]);
@@ -299,6 +299,47 @@ describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 
     expect(modal).toContain('bg-[rgba(0,0,0,0.88)]');
     expect(modal).toContain('aria-label="닫기"');
     expect(modal).toContain('@{setup.credit.handle}');
+  });
+});
+
+describe('화이트·실버 모노톤 4선 · 명암 교차 · 정적 배포', () => {
+  const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+  const added = ['mono-05', 'mono-06', 'apple-05', 'apple-06'].map((id) => setups.find((s) => s.id === id)!);
+
+  it('adds 4 bright Unsplash photos, measured light, with every pin hover-only (KREAM 매물 미확인)', () => {
+    for (const s of added) {
+      expect(s, 'missing setup').toBeTruthy();
+      expect(s.tone, s.id).toBe('light');
+      expect(s.luma!, s.id).toBeGreaterThanOrEqual(120);
+      expect(s.credit.license).toBe('Unsplash License');
+      for (const p of s.pins) expect(p.kreamUrl, p.id).toBeUndefined();
+    }
+    for (const s of setups.filter((s) => !added.includes(s))) expect(s.tone, s.id).toBe('dark');
+  });
+
+  it('spreads light tiles evenly through 전체 and keeps light/dark mixed inside 모노톤', () => {
+    const all = filterSetups(setups, { mood: 'all', query: '' });
+    const lightIdx = all.map((s, i) => (s.tone === 'light' ? i : -1)).filter((i) => i >= 0);
+    expect(lightIdx).toHaveLength(4);
+    for (let i = 1; i < lightIdx.length; i++) expect(lightIdx[i] - lightIdx[i - 1], String(lightIdx)).toBeGreaterThanOrEqual(3);
+    expect(lightIdx[0]).toBeLessThanOrEqual(4); // first bright tile shows up in the first row
+    for (let i = 1; i < all.length; i++) expect(all[i].tone === 'light' && all[i - 1].tone === 'light').toBe(false);
+    const mono = filterSetups(setups, { mood: 'mono', query: '' }).map((s) => s.tone);
+    expect(mono.filter((t) => t === 'light')).toHaveLength(2);
+    expect(mono[0]).not.toBe(mono[1]);
+    expect(interleaveByTone([])).toEqual([]);
+  });
+
+  it('hotspot ring and core carry a dark rim so they read on white desks', () => {
+    const css = read('src/app/globals.css');
+    expect(css).toContain('0 0 0 2px rgba(0, 0, 0, 0.28)');
+    expect(css).toContain('0 0 0 1px rgba(0, 0, 0, 0.22)');
+  });
+
+  it('builds a static export for Cloudflare Pages', () => {
+    const cfg = read('next.config.mjs');
+    expect(cfg).toContain("output: 'export'");
+    expect(cfg).toContain('unoptimized: true');
   });
 });
 

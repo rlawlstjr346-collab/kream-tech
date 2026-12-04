@@ -55,7 +55,7 @@ export function filterSetups(setups: Setup[], { mood, query }: FilterState): Set
   });
   // pinned (MY DESK) always first, then moods round-robin so 같은 톤 사진이 연달아 몰리지 않게
   const pinned = out.filter((s) => s.pinned);
-  return [...pinned, ...interleaveByMood(out.filter((s) => !s.pinned))];
+  return [...pinned, ...interleaveByTone(interleaveByMood(out.filter((s) => !s.pinned)), pinned.at(-1))];
 }
 
 /** 애플 → 월넛 → 모노 순 라운드 로빈 (무드 내부 순서 유지) */
@@ -63,6 +63,30 @@ export function interleaveByMood(setups: Setup[]): Setup[] {
   const groups = MOODS.map((m) => setups.filter((s) => s.mood === m));
   const out: Setup[] = [];
   for (let i = 0; groups.some((g) => i < g.length); i++) for (const g of groups) if (i < g.length) out.push(g[i]);
+  return out;
+}
+
+/**
+ * 밝은(화이트·실버) 타일을 어두운 타일 사이에 고르게 분산 (Bresenham 배치),
+ * 같은 톤 안에서는 직전 타일과 무드가 다른 것을 우선 — 다크 컷만 연달아 몰리지 않게.
+ */
+export function interleaveByTone(setups: Setup[], prev?: Setup): Setup[] {
+  const light = setups.filter((s) => s.tone === 'light');
+  const dark = setups.filter((s) => s.tone !== 'light');
+  const n = setups.length;
+  const total = light.length;
+  const out: Setup[] = [];
+  let placed = 0;
+  for (let i = 0; i < n; i++) {
+    const last = out.at(-1) ?? prev;
+    const fresh = (pool: Setup[]) => pool.findIndex((s) => s.mood !== last?.mood);
+    let wantLight = light.length > 0 && (dark.length === 0 || Math.floor(((i + 1) * total) / n + 0.5) > placed);
+    // never stack two tiles of one mood when the other tone can avoid it — the light quota catches up next step
+    if (fresh(wantLight ? light : dark) < 0 && fresh(wantLight ? dark : light) >= 0) wantLight = !wantLight;
+    const pool = wantLight ? light : dark;
+    out.push(pool.splice(Math.max(0, fresh(pool)), 1)[0]);
+    if (wantLight) placed++;
+  }
   return out;
 }
 

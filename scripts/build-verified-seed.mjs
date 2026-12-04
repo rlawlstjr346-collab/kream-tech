@@ -12,6 +12,7 @@ import { CATALOG, KREAM_SEARCH, DELTA_URL } from './catalog.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'kream-tech-seed-builder/1.0 (portfolio build script; verifies open-license media)';
+const LIGHT_LUMA = 120;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function fetchWithRetry(url, init = {}, tries = 5) {
@@ -76,7 +77,8 @@ async function makePaletteExtractor() {
     }
     const count = cent.map((_, k) => assign.filter((a) => a === k).length);
     const hex = (c1) => '#' + c1.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('').toUpperCase();
-    return cent.map((c1, k) => ({ hex: hex(c1), n: count[k] })).sort((a, b) => b.n - a.n).map((x) => x.hex);
+    const luma = px.reduce((a, q) => a + lum(q), 0) / px.length;
+    return { colors: cent.map((c1, k) => ({ hex: hex(c1), n: count[k] })).sort((a, b) => b.n - a.n).map((x) => x.hex), luma: Math.round(luma) };
   }, dataUrl);
   return { extract, close: () => browser.close() };
 }
@@ -94,7 +96,8 @@ function resolvePin(setupId, pin) {
     catalogType: item.catalogType,
   };
   // KREAM 미판매 품목은 kreamKeyword가 없음 → kreamUrl·가격 없이 호버 전용
-  if (item.kreamKeyword) {
+  // pin.hoverOnly: KREAM 매물이 확인되지 않은 핀 → 카탈로그에 키워드가 있어도 링크·가격 미표기
+  if (item.kreamKeyword && !pin.hoverOnly) {
     Object.assign(out, { estimatedPriceKrw: item.estimatedPriceKrw, priceBasis: item.priceBasis, kreamKeyword: item.kreamKeyword, kreamUrl: KREAM_SEARCH(item.kreamKeyword) });
   }
   if (item.deltaQuery && item.catalogType === 'kream_tech') { out.deltaQuery = item.deltaQuery; out.deltaUrl = DELTA_URL(item.deltaQuery); }
@@ -124,9 +127,10 @@ async function main() {
         console.log(`    detail ${di.status} ${di.type} ${(di.bytes / 1024).toFixed(0)}KB`);
         await sleep(300);
       }
-      const colors = await palette.extract(img.dataUrl);
-      setups.push({ ...s, palette: colors, pins: s.pins.map((p) => resolvePin(s.id, p)), verified: { status: img.status, contentType: img.type, bytes: img.bytes } });
-      console.log(`✓ ${s.id.padEnd(16)} ${img.status} ${img.type.padEnd(11)} ${(img.bytes / 1024).toFixed(0).padStart(5)}KB  ${colors.join(' ')}`);
+      const { colors, luma } = await palette.extract(img.dataUrl);
+      // light = bright white/silver frame (mean sRGB luminance ≥ LIGHT_LUMA), used to spread bright tiles through the feed
+      setups.push({ ...s, palette: colors, tone: luma >= LIGHT_LUMA ? 'light' : 'dark', luma, pins: s.pins.map((p) => resolvePin(s.id, p)), verified: { status: img.status, contentType: img.type, bytes: img.bytes } });
+      console.log(`✓ ${s.id.padEnd(16)} L${String(luma).padStart(3)} ${img.status} ${img.type.padEnd(11)} ${(img.bytes / 1024).toFixed(0).padStart(5)}KB  ${colors.join(' ')}`);
       await sleep(700);
     }
   } finally { await palette.close(); }

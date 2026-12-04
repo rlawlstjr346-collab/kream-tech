@@ -51,6 +51,9 @@ export interface Setup {
   /** handle = photographer's Unsplash username (shown as @handle under the tile) */
   credit: { author: string; handle: string; license: string; sourceUrl: string };
   palette: string[];
+  /** measured photo brightness (seed builder) — light tiles are spread evenly through the feed */
+  tone?: 'light' | 'dark';
+  luma?: number;
   pins: Pin[];
   detailImages?: DetailImage[];
   /** true when the entry comes from the browser's IndexedDB (내 데스크 등록) */

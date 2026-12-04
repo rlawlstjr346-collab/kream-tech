@@ -148,6 +148,12 @@ export const CATALOG = {
   'sony-a6700': { brand: 'Sony', modelName: 'α6700 바디', category: '카메라·기어', catalogType: 'kream_tech', estimatedPriceKrw: 1890000, priceBasis: '국내 출고가', kreamKeyword: '소니 a6700', deltaQuery: 'Sony a6700' },
   'logitech-c920': { brand: 'Logitech', modelName: 'C920 Pro HD 웹캠', category: '카메라·기어', catalogType: 'kream_tech', estimatedPriceKrw: 99000, priceBasis: '국내 정식 유통가', kreamKeyword: '로지텍 웹캠' },
 
+  // ── 화이트·실버 셋업 추가 (2026-12-04) — 포토그래퍼 설명에 명시된 실물, KREAM 매물 미확인 → 호버 전용
+  'huawei-mateview-28': { brand: 'HUAWEI', modelName: 'MateView 28.2', category: '모니터', catalogType: 'kream_tech' },
+  'master-dynamic-mh40-wireless': { brand: 'Master & Dynamic', modelName: 'MH40 Wireless', category: '오디오', catalogType: 'kream_tech' },
+  'apple-ipad-mini': { brand: 'Apple', modelName: 'iPad mini', category: '맥·PC', catalogType: 'kream_tech' },
+  'artemide-tolomeo': { brand: 'Artemide', modelName: 'Tolomeo 데스크 램프', category: '조명', catalogType: 'brand_expansion', officialUrl: 'https://www.artemide.com' },
+
   // ── 내 방 (my-desk-001) — KREAM 검색으로 판매 여부 확인 (2026-12-04)
   'my-pfu-hhkb-hybrid-type-s': { brand: 'PFU', modelName: 'HHKB Professional HYBRID Type-S', category: '키보드', catalogType: 'kream_tech', switchType: 'topre' },
   'my-logitech-mx-master-4': { brand: 'Logitech', modelName: 'MX Master 4', category: '맥·PC', catalogType: 'kream_tech', estimatedPriceKrw: 169000, priceBasis: 'KREAM 판매가 (쿠폰 적용 전, 2026-12-04 확인)', kreamKeyword: 'MX Master 4' },

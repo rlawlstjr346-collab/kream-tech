@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-04T11:19:19.234Z",
+ "generatedAt": "2026-12-04T11:41:23.666Z",
  "verification": {
-  "images": 12,
+  "images": 16,
   "detailImages": 3,
-  "officialLinks": 3
+  "officialLinks": 4
  },
- "count": 12,
+ "count": 16,
  "setups": [
   {
    "id": "my-desk-001",
@@ -84,6 +84,8 @@
     "#817C7E",
     "#4A403B"
    ],
+   "tone": "dark",
+   "luma": 55,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -188,6 +190,8 @@
     "#0E100D",
     "#A6A19B"
    ],
+   "tone": "dark",
+   "luma": 86,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -268,6 +272,8 @@
     "#6B6A6B",
     "#AFA9A8"
    ],
+   "tone": "dark",
+   "luma": 55,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -376,6 +382,8 @@
     "#447481",
     "#A3AFB6"
    ],
+   "tone": "dark",
+   "luma": 50,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -490,6 +498,8 @@
     "#D6D0CC",
     "#A89683"
    ],
+   "tone": "dark",
+   "luma": 110,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -584,6 +594,8 @@
     "#9C735D",
     "#D5BCB2"
    ],
+   "tone": "dark",
+   "luma": 48,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -688,6 +700,8 @@
     "#AFB2C6",
     "#7D605E"
    ],
+   "tone": "dark",
+   "luma": 23,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -776,6 +790,8 @@
     "#6C361C",
     "#9D6B48"
    ],
+   "tone": "dark",
+   "luma": 38,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -884,6 +900,8 @@
     "#7D766E",
     "#D8D6D5"
    ],
+   "tone": "dark",
+   "luma": 106,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -976,6 +994,8 @@
     "#8D7E7E",
     "#6C5D58"
    ],
+   "tone": "dark",
+   "luma": 61,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -1066,6 +1086,8 @@
     "#796B66",
     "#C6AD91"
    ],
+   "tone": "dark",
+   "luma": 66,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
@@ -1174,10 +1196,328 @@
     "#485762",
     "#8B898B"
    ],
+   "tone": "dark",
+   "luma": 76,
    "verified": {
     "status": 200,
     "contentType": "image/jpeg",
     "bytes": 242149
+   }
+  },
+  {
+   "id": "mono-05",
+   "track": "curated",
+   "mood": "mono",
+   "title": "창가 화이트 책상 위 Thunderbolt Display와 세로 거치 맥북",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1569960509009-41e22aeb5b6c?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 930
+   },
+   "credit": {
+    "author": "Viktor Ritsvall",
+    "handle": "ritsvall",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/flat-screen-computer-monitor-inside-room-gD1KwZtDjiw"
+   },
+   "pins": [
+    {
+     "id": "mono-05-p1",
+     "x": 52.1,
+     "y": 46.2,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "Cinema / Thunderbolt Display (단종)",
+     "category": "모니터",
+     "catalogType": "kream_tech",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "mono-05-p2",
+     "x": 80.7,
+     "y": 55.9,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "catalogType": "kream_tech",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    },
+    {
+     "id": "mono-05-p3",
+     "x": 39.3,
+     "y": 68.8,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "Apple Keyboard 숫자 키패드 (유선, 단종)",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "mono-05-p4",
+     "x": 51.6,
+     "y": 71.5,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "mono-05-p5",
+     "x": 71.8,
+     "y": 75.3,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "WH-1000XM5",
+     "category": "오디오",
+     "catalogType": "kream_tech",
+     "deltaQuery": "Sony WH-1000XM5",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
+    }
+   ],
+   "palette": [
+    "#978F8A",
+    "#BAB5B1",
+    "#E3E2E4",
+    "#6A625E",
+    "#131212"
+   ],
+   "tone": "light",
+   "luma": 153,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 165780
+   }
+  },
+  {
+   "id": "mono-06",
+   "track": "curated",
+   "mood": "mono",
+   "title": "화이트 스피커와 실버 암 램프가 놓인 모노톤 데스크",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1711374704947-2b9cf5958311?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Li Zhang",
+    "handle": "sunx",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-a-monitor-and-speakers-on-it-ECizJXjY3sI"
+   },
+   "pins": [
+    {
+     "id": "mono-06-p1",
+     "x": 79.3,
+     "y": 62.2,
+     "match": "similar",
+     "brand": "Audioengine",
+     "modelName": "A2+ Wireless",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "mono-06-p2",
+     "x": 20.4,
+     "y": 78.8,
+     "match": "similar",
+     "brand": "Keychron",
+     "modelName": "Q1 Pro 무선 기계식 키보드",
+     "category": "키보드",
+     "catalogType": "kream_tech",
+     "switchType": "linear"
+    },
+    {
+     "id": "mono-06-p3",
+     "x": 59.3,
+     "y": 60.6,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "mono-06-p4",
+     "x": 60,
+     "y": 18.2,
+     "match": "exact",
+     "brand": "Artemide",
+     "modelName": "Tolomeo 데스크 램프",
+     "category": "조명",
+     "catalogType": "brand_expansion",
+     "officialUrl": "https://www.artemide.com"
+    }
+   ],
+   "palette": [
+    "#B2BFC1",
+    "#111211",
+    "#849090",
+    "#4E5451",
+    "#DEE5E6"
+   ],
+   "tone": "light",
+   "luma": 136,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 150442
+   }
+  },
+  {
+   "id": "apple-05",
+   "track": "curated",
+   "mood": "apple",
+   "title": "화이트 책상과 블랙 데스크 매트 위 실버 iMac",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1636485042948-615bfefb16b5?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 1400
+   },
+   "credit": {
+    "author": "Hillary Black",
+    "handle": "internethillary",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-desktop-computer-sitting-on-top-of-a-white-desk-8bkeX6yijQs"
+   },
+   "pins": [
+    {
+     "id": "apple-05-p1",
+     "x": 37.1,
+     "y": 40,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iMac 실버 알루미늄 (Intel 세대)",
+     "category": "맥·PC",
+     "catalogType": "kream_tech",
+     "deltaQuery": "iMac",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=iMac"
+    },
+    {
+     "id": "apple-05-p2",
+     "x": 47.1,
+     "y": 72.1,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "apple-05-p3",
+     "x": 76.8,
+     "y": 70.9,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#CDCAC8",
+    "#F2F2F2",
+    "#141313",
+    "#828484",
+    "#8CE1E4"
+   ],
+   "tone": "light",
+   "luma": 183,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 239942
+   }
+  },
+  {
+   "id": "apple-06",
+   "track": "curated",
+   "mood": "apple",
+   "title": "올 화이트 코너 데스크와 MateView, PS5, 실버 헤드폰",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1656259145847-81bcdac8f0f3?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2487
+   },
+   "credit": {
+    "author": "Sora Sagano",
+    "handle": "sorasagano",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-chair--a1HpH8uLjU"
+   },
+   "pins": [
+    {
+     "id": "apple-06-p1",
+     "x": 47.9,
+     "y": 31.4,
+     "match": "exact",
+     "brand": "HUAWEI",
+     "modelName": "MateView 28.2",
+     "category": "모니터",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "apple-06-p2",
+     "x": 30,
+     "y": 26.5,
+     "match": "similar",
+     "brand": "Sony",
+     "modelName": "PlayStation 5 슬림",
+     "category": "게이밍",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "apple-06-p3",
+     "x": 29.4,
+     "y": 44.2,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "apple-06-p4",
+     "x": 28.6,
+     "y": 37.6,
+     "match": "exact",
+     "brand": "Master & Dynamic",
+     "modelName": "MH40 Wireless",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "apple-06-p5",
+     "x": 60,
+     "y": 56.1,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iPad mini",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#CDC9CB",
+    "#A4A1A5",
+    "#E8E7EA",
+    "#717075",
+    "#191E22"
+   ],
+   "tone": "light",
+   "luma": 178,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 302855
    }
   }
  ]

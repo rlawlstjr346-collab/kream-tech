@@ -621,5 +621,221 @@
     "match": "similar"
    }
   ]
+ },
+ {
+  "id": "mono-05",
+  "track": "curated",
+  "mood": "mono",
+  "title": "창가 화이트 책상 위 Thunderbolt Display와 세로 거치 맥북",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1569960509009-41e22aeb5b6c?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 930
+  },
+  "credit": {
+   "author": "Viktor Ritsvall",
+   "handle": "ritsvall",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/flat-screen-computer-monitor-inside-room-gD1KwZtDjiw"
+  },
+  "pins": [
+   {
+    "id": "mono-05-p1",
+    "x": 52.1,
+    "y": 46.2,
+    "item": "apple-thunderbolt-display",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-05-p2",
+    "x": 80.7,
+    "y": 55.9,
+    "item": "apple-macbook-pro",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-05-p3",
+    "x": 39.3,
+    "y": 68.8,
+    "item": "apple-magic-keyboard-numeric",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-05-p4",
+    "x": 51.6,
+    "y": 71.5,
+    "item": "apple-magic-mouse",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-05-p5",
+    "x": 71.8,
+    "y": 75.3,
+    "item": "sony-wh1000xm5",
+    "match": "similar",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "mono-06",
+  "track": "curated",
+  "mood": "mono",
+  "title": "화이트 스피커와 실버 암 램프가 놓인 모노톤 데스크",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1711374704947-2b9cf5958311?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Li Zhang",
+   "handle": "sunx",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-a-monitor-and-speakers-on-it-ECizJXjY3sI"
+  },
+  "pins": [
+   {
+    "id": "mono-06-p1",
+    "x": 79.3,
+    "y": 62.2,
+    "item": "audioengine-a2",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-06-p2",
+    "x": 20.4,
+    "y": 78.8,
+    "item": "keychron-q1-pro",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-06-p3",
+    "x": 59.3,
+    "y": 60.6,
+    "item": "logitech-mx-master-3s",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "mono-06-p4",
+    "x": 60.0,
+    "y": 18.2,
+    "item": "artemide-tolomeo",
+    "match": "exact",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "apple-05",
+  "track": "curated",
+  "mood": "apple",
+  "title": "화이트 책상과 블랙 데스크 매트 위 실버 iMac",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1636485042948-615bfefb16b5?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 1400
+  },
+  "credit": {
+   "author": "Hillary Black",
+   "handle": "internethillary",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-desktop-computer-sitting-on-top-of-a-white-desk-8bkeX6yijQs"
+  },
+  "pins": [
+   {
+    "id": "apple-05-p1",
+    "x": 37.1,
+    "y": 40.0,
+    "item": "apple-imac",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-05-p2",
+    "x": 47.1,
+    "y": 72.1,
+    "item": "apple-magic-keyboard",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-05-p3",
+    "x": 76.8,
+    "y": 70.9,
+    "item": "apple-magic-mouse",
+    "match": "exact",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "apple-06",
+  "track": "curated",
+  "mood": "apple",
+  "title": "올 화이트 코너 데스크와 MateView, PS5, 실버 헤드폰",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1656259145847-81bcdac8f0f3?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2487
+  },
+  "credit": {
+   "author": "Sora Sagano",
+   "handle": "sorasagano",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-chair--a1HpH8uLjU"
+  },
+  "pins": [
+   {
+    "id": "apple-06-p1",
+    "x": 47.9,
+    "y": 31.4,
+    "item": "huawei-mateview-28",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-06-p2",
+    "x": 30.0,
+    "y": 26.5,
+    "item": "sony-ps5",
+    "match": "similar",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-06-p3",
+    "x": 29.4,
+    "y": 44.2,
+    "item": "apple-magic-keyboard",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-06-p4",
+    "x": 28.6,
+    "y": 37.6,
+    "item": "master-dynamic-mh40-wireless",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "apple-06-p5",
+    "x": 60.0,
+    "y": 56.1,
+    "item": "apple-ipad-mini",
+    "match": "exact",
+    "hoverOnly": true
+   }
+  ]
  }
 ]
