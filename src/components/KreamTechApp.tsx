@@ -10,7 +10,7 @@ import { extractPalette } from '@/lib/palette';
 import Header, { type View } from './Header';
 import SetupWall from './SetupWall';
 import SetupDetailModal from './SetupDetailModal';
-import BrandMapView from './BrandMapView';
+import ConceptNote from './ConceptNote';
 import MyDeskStudioModal from './MyDeskStudioModal';
 
 
@@ -31,7 +31,7 @@ async function hydrateMyDesk(rec: MyDeskRecord): Promise<{ setup: Setup; urls: s
 export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }) {
   const params = useSearchParams();
   const initialMood = (MOOD_TABS.find((t) => t.id === params.get('mood'))?.id ?? 'all') as MoodTab;
-  const initialView = (['style', 'map'] as const).find((v) => v === params.get('view')) ?? 'style';
+  const initialView = (['style', 'note'] as const).find((v) => v === params.get('view')) ?? 'style';
 
   const [mood, setMood] = useState<MoodTab>(initialMood);
   const [query, setQuery] = useState(params.get('q') ?? '');
@@ -109,8 +109,8 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
       />
 
       <main className="mx-auto max-w-[var(--content-max)] px-[var(--gutter)]">
-        {view === 'map' ? (
-          <BrandMapView setups={allSetups} />
+        {view === 'note' ? (
+          <ConceptNote />
         ) : (
           <>
             <h1 className="sr-only">{`KREAM TECH 데스크 셋업 ${visible.length}`}</h1>

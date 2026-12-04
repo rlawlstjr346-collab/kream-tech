@@ -5,7 +5,6 @@ import type { SeedFile, Setup } from '@/lib/types';
 import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
 import { filterSetups, interleaveByMood, interleaveByTone, moodCounts, MOOD_TABS } from '@/lib/filters';
 import { GAP, placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
-import { computeBrandInsights } from '@/lib/insights';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
 import { kmeansPalette } from '@/lib/palette';
 
@@ -232,7 +231,7 @@ describe('⑤ design contamination contract — no invented chrome survives', ()
   it('single-row slim header has no 2-tier tab bar, underline indicator, or parenthetical counts', () => {
     const hdr = read('src/components/Header.tsx');
     expect(hdr).toContain('h-14');
-    expect(hdr).toContain('브랜드 맵');
+    expect(hdr).toContain('기획 노트');
     expect(hdr).toContain('기기 · 브랜드 검색');
     expect(hdr).toContain('등록');
     // 저장 진입점이 사라졌으므로 보드 토글·뷰도 없음
@@ -343,15 +342,43 @@ describe('화이트·실버 모노톤 4선 · 명암 교차 · 정적 배포', (
   });
 });
 
-describe('brand expansion insights & MY DESK', () => {
-  it('insights add up', () => {
-    const ins = computeBrandInsights(setups);
-    expect(ins.totalSetups).toBe(setups.length);
-    expect(ins.setupsWithBoth).toBeLessThanOrEqual(ins.setupsWithExpansion);
-    expect(ins.expansion.every((b) => b.setups > 0)).toBe(true);
-    expect(ins.upliftPct).toBeGreaterThan(0);
+describe('기획 노트 (CONCEPT NOTE)', () => {
+  const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+  const note = read('src/components/ConceptNote.tsx');
+
+  it('renders the confirmed copy verbatim', () => {
+    for (const line of [
+      'CONCEPT NOTE',
+      '스타일 탭이 패션을 지탱하듯, 테크의 문화는 책상 위에서 완성됩니다.',
+      'KREAM이 단순한 마켓이 아닌 이유는 거래 이면에 그 문화를 소비하는 사람들의 아카이브가 살아 있기 때문입니다. 스니커즈와 의류 판매를 STYLE 탭의 착샷 문화가 자연스럽게 뒷받침하듯, 빠르게 커지고 있는 KREAM 테크 카테고리 또한 스펙표 너머의 문화적 지지 기반이 필요하다고 생각했습니다.',
+      '01 · 착샷(OOTD)의 테크 버전, 데스크테리어',
+      "스펙과 가격 비교가 해결해 주지 못하는 '취향의 영역'을 데스크 셋업 아카이브가 채워줍니다.",
+      '02 · 단품 거래에서 공간의 공생으로',
+      '단품 구매를 주변 기기 탐색으로 이어주는 가장 자연스러운 공생 구조가 됩니다.',
+      '03 · 이 프로토타입에서 구현한 경험',
+      '(첫 번째 셋업은 직접 사용 중인 실제 방의 데스크 환경을 촬영해 구성했습니다.)',
+    ]) expect(note, line).toContain(line);
+    expect(note.replace(/^\s+/gm, '')).not.toMatch(/  [가-힣A-Z]/); // no double spaces inside the copy
+    expect(note).toContain('max-w-[720px]');
+    expect(note).toContain('[word-break:keep-all]');
+    expect(note).not.toMatch(/<(button|a|svg|img)\b|Icon/);
   });
 
+  it('header swaps 브랜드 맵 for 기획 노트 and the stats view is gone', () => {
+    const hdr = read('src/components/Header.tsx');
+    expect(hdr).toContain("{ id: 'note', label: '기획 노트' }");
+    expect(hdr).not.toContain('브랜드 맵');
+    for (const f of ['src/components/BrandMapView.tsx', 'src/lib/insights.ts']) expect(fs.existsSync(path.join(ROOT, f)), f).toBe(false);
+  });
+
+  it('no consulting figures or expansion badges survive in the rendered UI', () => {
+    const ui = ['ConceptNote.tsx', 'Header.tsx', 'KreamTechApp.tsx', 'GearTag.tsx', 'SetupCard.tsx', 'SetupWall.tsx', 'SetupDetailModal.tsx', 'Hotspot.tsx']
+      .map((f) => read(`src/components/${f}`)).join('\n');
+    for (const re of [/226만원/, /입점 제안/, /동반 등장/, /시너지/, /44%/, /\+20%/, /E5A93B/, /brand_expansion/, /formatManwon/]) expect(ui, String(re)).not.toMatch(re);
+  });
+});
+
+describe('MY DESK', () => {
   it('draft pins resolve to valid KREAM / DELTA links and seed JSON', () => {
     const pin = draftToPin({ id: 'a', x: 120, y: -4, brand: 'HHKB', modelName: 'Professional HYBRID Type-S', category: '키보드', catalogType: 'kream_tech', estimatedPriceKrw: 399000, kreamKeyword: '' });
     expect(pin.x).toBe(100);

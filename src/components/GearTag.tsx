@@ -52,9 +52,6 @@ export default function GearTag({ pin, anchor, onEnter, onLeave }: Props) {
   const brandLine = (
     <span className="flex items-center gap-1.5 text-[11px] font-medium leading-[14px] tracking-[0.02em] text-white/60">
       <span className="truncate">{pin.brand}</span>
-      {pin.catalogType === 'brand_expansion' && (
-        <span aria-label="입점 제안 브랜드" className="size-[5px] shrink-0 rounded-full bg-[#E5A93B]" />
-      )}
       {!pin.kreamUrl && (
         <>
           <span aria-hidden className="text-white/25">·</span>

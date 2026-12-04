@@ -5,7 +5,7 @@ import Wordmark from './Wordmark';
 import { IconClose, IconPlus, IconSearch } from './icons';
 import { MOOD_TABS, type MoodTab } from '@/lib/filters';
 
-export type View = 'style' | 'map';
+export type View = 'style' | 'note';
 
 interface Props {
   view: View;
@@ -19,7 +19,7 @@ interface Props {
 }
 
 const SUB_VIEWS: { id: Exclude<View, 'style'>; label: string }[] = [
-  { id: 'map', label: '브랜드 맵' },
+  { id: 'note', label: '기획 노트' },
 ];
 
 export default function Header(p: Props) {
