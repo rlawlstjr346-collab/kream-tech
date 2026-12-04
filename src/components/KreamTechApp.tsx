@@ -13,7 +13,6 @@ import SetupDetailModal from './SetupDetailModal';
 import BrandMapView from './BrandMapView';
 import MyDeskStudioModal from './MyDeskStudioModal';
 
-const BOARD_KEY = 'kream-tech:board';
 
 /** IndexedDB record → Setup with object URLs (main photo + detail cuts). Caller revokes `urls`. */
 async function hydrateMyDesk(rec: MyDeskRecord): Promise<{ setup: Setup; urls: string[] }> {
@@ -29,31 +28,19 @@ async function hydrateMyDesk(rec: MyDeskRecord): Promise<{ setup: Setup; urls: s
   };
 }
 
-function readBoard(): string[] {
-  try {
-    const raw = window.localStorage.getItem(BOARD_KEY);
-    const arr = raw ? JSON.parse(raw) : [];
-    return Array.isArray(arr) ? arr.filter((x) => typeof x === 'string') : [];
-  } catch {
-    return [];
-  }
-}
-
 export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }) {
   const params = useSearchParams();
   const initialMood = (MOOD_TABS.find((t) => t.id === params.get('mood'))?.id ?? 'all') as MoodTab;
-  const initialView = (['style', 'map', 'board'] as const).find((v) => v === params.get('view')) ?? 'style';
+  const initialView = (['style', 'map'] as const).find((v) => v === params.get('view')) ?? 'style';
 
   const [mood, setMood] = useState<MoodTab>(initialMood);
   const [query, setQuery] = useState(params.get('q') ?? '');
   const [view, setView] = useState<View>(initialView);
   const [openId, setOpenId] = useState<string | null>(params.get('setup'));
   const [studioOpen, setStudioOpen] = useState(false);
-  const [board, setBoard] = useState<string[]>([]);
   const [myDesk, setMyDesk] = useState<{ setup: Setup; urls: string[] } | null>(null);
 
   // per-viewer conveniences
-  useEffect(() => setBoard(readBoard()), []);
   useEffect(() => {
     let alive = true;
     loadMyDesk().then(async (rec) => {
@@ -79,8 +66,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
 
   const allSetups = useMemo(() => (myDesk ? [myDesk.setup, ...seedSetups.filter((s) => !s.pinned)] : seedSetups), [myDesk, seedSetups]);
   const visible = useMemo(() => filterSetups(allSetups, { mood, query }), [allSetups, mood, query]);
-  const boardSetups = useMemo(() => board.map((id) => allSetups.find((s) => s.id === id)).filter((s): s is Setup => !!s), [board, allSetups]);
-  const list = view === 'board' ? boardSetups : visible;
+  const list = visible;
 
   const openIndex = openId ? list.findIndex((s) => s.id === openId) : -1;
   const openSetup = openIndex >= 0 ? list[openIndex] : openId ? allSetups.find((s) => s.id === openId) ?? null : null;
@@ -114,7 +100,6 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
       <Header
         view={view}
         onView={(v) => { setView(v); window.scrollTo({ top: 0 }); }}
-        boardCount={board.length}
         query={query}
         onQuery={(q) => { setQuery(q); if (view !== 'style') setView('style'); }}
         mood={mood}
@@ -128,13 +113,13 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
           <BrandMapView setups={allSetups} />
         ) : (
           <>
-            <h1 className="sr-only">{view === 'board' ? `보드 ${boardSetups.length}` : `KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
+            <h1 className="sr-only">{`KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
             <div className="h-6" aria-hidden />
             <SetupWall
               setups={list}
               onOpen={setOpenId}
-              emptyText={view === 'board' ? '저장한 셋업이 없습니다.' : '조건에 맞는 셋업이 없습니다.'}
-              emptyAction={view === 'board' ? { label: '아카이브 보기', onClick: () => setView('style') } : { label: '필터 초기화', onClick: reset }}
+              emptyText="조건에 맞는 셋업이 없습니다."
+              emptyAction={{ label: '필터 초기화', onClick: reset }}
             />
           </>
         )}

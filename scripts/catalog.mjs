@@ -121,8 +121,9 @@ export const CATALOG = {
   'nuphy-air75': { brand: 'NuPhy', modelName: 'Air75 V2 로우프로파일 키보드', category: '키보드', catalogType: 'kream_tech', estimatedPriceKrw: 189000, priceBasis: '국내 정식 유통가 추정', kreamKeyword: '누피 에어75', switchType: 'linear' },
 
   // ── Lighting
-  'benq-screenbar-halo': { brand: 'BenQ', modelName: 'ScreenBar Halo 모니터 라이트', category: '조명', catalogType: 'brand_expansion', estimatedPriceKrw: 239000, priceBasis: '국내 정식 유통가 추정', kreamKeyword: '벤큐 스크린바', officialUrl: 'https://www.benq.com' },
-  'benq-screenbar-halo-2': { brand: 'BenQ', modelName: 'ScreenBar Halo 2', category: '조명', catalogType: 'kream_tech', estimatedPriceKrw: 289000, priceBasis: '국내 정식 유통가 추정', kreamKeyword: '벤큐 스크린바' },
+  // KREAM 미판매 (검색 결과 없음, 2026-12-04) → 호버 전용
+  'benq-screenbar-halo': { brand: 'BenQ', modelName: 'ScreenBar Halo 모니터 라이트', category: '조명', catalogType: 'brand_expansion', officialUrl: 'https://www.benq.com' },
+  'benq-screenbar-halo-2': { brand: 'BenQ', modelName: 'ScreenBar Halo 2', category: '조명', catalogType: 'brand_expansion', officialUrl: 'https://www.benq.com' },
   'anglepoise-type75-mini': { brand: 'Anglepoise', modelName: 'Type 75 Mini 데스크 램프', category: '조명', catalogType: 'brand_expansion', estimatedPriceKrw: 390000, priceBasis: '공식몰 £215 환산', kreamKeyword: '데스크 램프', officialUrl: 'https://www.anglepoise.com' },
 
   // ── Desk & shelf (BRAND EXPANSION)

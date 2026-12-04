@@ -218,21 +218,26 @@ describe('⑤ design contamination contract — no invented chrome survives', ()
     for (const re of banned) expect(text, `${f} ${re}`).not.toMatch(re);
   });
   // removed wall / tag / modal chrome — banned in the components that render the archive
-  const uiFiles = ['SetupCard.tsx', 'SetupWall.tsx', 'GearTag.tsx', 'Hotspot.tsx', 'SetupDetailModal.tsx', 'Header.tsx', 'KreamTechApp.tsx', 'PaletteBar.tsx'].map((f) => `src/components/${f}`);
+  const uiFiles = ['SetupCard.tsx', 'SetupWall.tsx', 'GearTag.tsx', 'Hotspot.tsx', 'SetupDetailModal.tsx', 'Header.tsx', 'KreamTechApp.tsx'].map((f) => `src/components/${f}`);
   const uiBanned = [/KREAM 시세/, /DELTA 스펙/, /KREAM TECH<\/span>/, /유사 추천|유사 모델/, /priceBasis/, /국내 공식 출고가/, /사진에 마우스를 올리면/, /태그 기기/, /pad2\(/, /setupTotalKrw/, /Q', 'W', 'E', 'R'/];
   it.each(uiFiles.map((f) => [f]))('%s renders none of the removed chrome', (f) => {
     const text = read(f as string);
     for (const re of uiBanned) expect(text, `${f} ${re}`).not.toMatch(re);
   });
   it('removed components stay removed', () => {
-    for (const f of ['GearHoverCard.tsx', 'KeyboardSoundBar.tsx']) expect(fs.existsSync(path.join(ROOT, 'src/components', f))).toBe(false);
+    for (const f of ['src/components/GearHoverCard.tsx', 'src/components/KeyboardSoundBar.tsx', 'src/components/PaletteBar.tsx', 'src/lib/recipeCard.ts', 'src/lib/keySound.ts']) {
+      expect(fs.existsSync(path.join(ROOT, f)), f).toBe(false);
+    }
   });
   it('single-row slim header has no 2-tier tab bar, underline indicator, or parenthetical counts', () => {
     const hdr = read('src/components/Header.tsx');
     expect(hdr).toContain('h-14');
     expect(hdr).toContain('브랜드 맵');
-    expect(hdr).toContain('보드');
     expect(hdr).toContain('기기 · 브랜드 검색');
+    expect(hdr).toContain('등록');
+    // 저장 진입점이 사라졌으므로 보드 토글·뷰도 없음
+    expect(hdr).not.toMatch(/'board'|보드|boardCount/);
+    expect(read('src/components/KreamTechApp.tsx')).not.toMatch(/board|BOARD_KEY/i);
     for (const re of [/STYLE 아카이브/, /내 보드/, /border-b-2/, /h-\[2px\]/, /\(\{p\.counts/, /\(\{p\.boardCount\}\)/]) {
       expect(hdr, String(re)).not.toMatch(re);
     }
@@ -266,6 +271,16 @@ describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 
     const linked = mine.pins.filter((p) => p.kreamUrl).map((p) => p.modelName);
     expect(linked).toEqual(['MX Master 4', 'New Aeron Chair']);
     for (const p of mine.pins.filter((p) => !p.kreamUrl)) expect(p.kreamUrl).toBeUndefined();
+  });
+
+  it('BenQ ScreenBar Halo pins (v1 and 2) are hover-only brand expansion everywhere', () => {
+    const halo = allPins.filter(({ p }) => /ScreenBar Halo/.test(p.modelName));
+    expect(halo.length).toBeGreaterThanOrEqual(3);
+    for (const { s, p } of halo) {
+      expect(p.kreamUrl, `${s.id} ${p.id}`).toBeUndefined();
+      expect(p.catalogType).toBe('brand_expansion');
+      expect(p.officialUrl).toMatch(/^https:\/\//);
+    }
   });
 
   it('GearTag renders a KREAM link capsule with the ↗ button, else a non-clickable info capsule', () => {

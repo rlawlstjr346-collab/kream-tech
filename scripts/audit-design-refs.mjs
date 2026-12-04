@@ -19,10 +19,9 @@ const HELPERS = `
     for (const k of keys) o[k] = s.getPropertyValue(k); return o; };
   window.__bgOf = (el) => { while (el) { const b = getComputedStyle(el).backgroundColor; if (b && b !== 'rgba(0, 0, 0, 0)' && b !== 'transparent') return b; el = el.parentElement; } return null; };
 `;
-const BOX = ['background-color', 'border-radius', 'border', 'padding', 'gap', 'column-gap', 'row-gap', 'font-size', 'font-weight', 'line-height', 'letter-spacing', 'color', 'font-family', 'backdrop-filter', 'box-shadow', 'opacity', 'transition', 'display', 'grid-template-columns', 'column-count'];
 
 async function grid(page) {
-  return page.evaluate((BOX) => {
+  return page.evaluate(() => {
     const imgs = [...document.images].filter((i) => { const r = i.getBoundingClientRect(); return r.width > 120 && r.height > 80 && r.top < 2400; });
     const firstImgs = imgs.slice(0, 8).map((i) => {
       // nearest clipping ancestor carries the visible radius
@@ -43,7 +42,7 @@ async function grid(page) {
       tileXs: xs, tileWidths: ws.slice(0, 8), firstImgs, containers,
       textUnderFirstTile: imgs[0] ? (() => { let el = imgs[0]; for (let k = 0; k < 5 && el; k++) el = el.parentElement; return el ? el.innerText.trim().slice(0, 140) : null; })() : null,
     };
-  }, BOX);
+  });
 }
 
 async function visit(browser, name, url, fn) {

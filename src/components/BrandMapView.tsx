@@ -40,7 +40,7 @@ function BrandList({ title, caption, stats, accent, total }: { title: string; ca
             </div>
             <div className="text-right">
               <p className="tnum text-[13px] font-bold text-ink-strong">{s.setups}<span className="text-[11px] font-normal text-ink-meta">/{total}</span></p>
-              <p className="tnum text-[11px] text-ink-meta">평균 {formatManwon(s.avgPriceKrw)}원</p>
+              {s.avgPriceKrw > 0 && <p className="tnum text-[11px] text-ink-meta">평균 {formatManwon(s.avgPriceKrw)}원</p>}
             </div>
           </li>
         ))}

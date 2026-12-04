@@ -5,12 +5,11 @@ import Wordmark from './Wordmark';
 import { IconClose, IconPlus, IconSearch } from './icons';
 import { MOOD_TABS, type MoodTab } from '@/lib/filters';
 
-export type View = 'style' | 'map' | 'board';
+export type View = 'style' | 'map';
 
 interface Props {
   view: View;
   onView: (v: View) => void;
-  boardCount: number;
   query: string;
   onQuery: (q: string) => void;
   mood: MoodTab;
@@ -21,7 +20,6 @@ interface Props {
 
 const SUB_VIEWS: { id: Exclude<View, 'style'>; label: string }[] = [
   { id: 'map', label: '브랜드 맵' },
-  { id: 'board', label: '보드' },
 ];
 
 export default function Header(p: Props) {
@@ -126,9 +124,6 @@ export default function Header(p: Props) {
                   }`}
                 >
                   <span>{n.label}</span>
-                  {n.id === 'board' && p.boardCount > 0 && (
-                    <span className="tnum ml-1 text-[11.5px] font-medium text-[#A1A1AA]">{p.boardCount}</span>
-                  )}
                 </button>
               );
             })}
