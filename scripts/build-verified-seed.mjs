@@ -78,7 +78,7 @@ async function makePaletteExtractor() {
     const count = cent.map((_, k) => assign.filter((a) => a === k).length);
     const hex = (c1) => '#' + c1.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('').toUpperCase();
     const luma = px.reduce((a, q) => a + lum(q), 0) / px.length;
-    return { colors: cent.map((c1, k) => ({ hex: hex(c1), n: count[k] })).sort((a, b) => b.n - a.n).map((x) => x.hex), luma: Math.round(luma) };
+    return { colors: cent.map((c1, k) => ({ hex: hex(c1), n: count[k] })).sort((a, b) => b.n - a.n).map((x) => x.hex), luma: Math.round(luma), width: img.naturalWidth, height: img.naturalHeight };
   }, dataUrl);
   return { extract, close: () => browser.close() };
 }
@@ -139,9 +139,10 @@ async function main() {
         console.log(`    detail ${di.status} ${di.type} ${(di.bytes / 1024).toFixed(0)}KB`);
         await sleep(300);
       }
-      const { colors, luma } = await palette.extract(img.dataUrl);
+      const { colors, luma, width, height } = await palette.extract(img.dataUrl);
+      const media = s.media.src.startsWith('/') ? s.media : { ...s.media, width, height };
       // light = bright white/silver frame (mean sRGB luminance ≥ LIGHT_LUMA), used to spread bright tiles through the feed
-      setups.push({ ...s, palette: colors, tone: luma >= LIGHT_LUMA ? 'light' : 'dark', luma, pins: s.pins.map((p) => resolvePin(s.id, p)), verified: { status: img.status, contentType: img.type, bytes: img.bytes } });
+      setups.push({ ...s, media, palette: colors, tone: luma >= LIGHT_LUMA ? 'light' : 'dark', luma, pins: s.pins.map((p) => resolvePin(s.id, p)), verified: { status: img.status, contentType: img.type, bytes: img.bytes } });
       console.log(`✓ ${s.id.padEnd(16)} L${String(luma).padStart(3)} ${img.status} ${img.type.padEnd(11)} ${(img.bytes / 1024).toFixed(0).padStart(5)}KB  ${colors.join(' ')}`);
       await sleep(700);
     }

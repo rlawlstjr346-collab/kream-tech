@@ -102,14 +102,26 @@ describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () =>
     }
   });
 
-  it('every setup has 1–5 pins, at most one BRAND EXPANSION pin, and ≥80% KREAM TECH overall', () => {
+  it('every setup has 2–5 pins (no 1-item studio closeups), at most one BRAND EXPANSION pin, and ≥80% KREAM TECH overall', () => {
     for (const s of setups) {
-      expect(s.pins.length, s.id).toBeGreaterThanOrEqual(1);
+      expect(s.pins.length, s.id).toBeGreaterThanOrEqual(2);
       expect(s.pins.length, s.id).toBeLessThanOrEqual(5);
       expect(s.pins.filter((p) => p.catalogType === 'brand_expansion').length, s.id).toBeLessThanOrEqual(1);
     }
     const tech = allPins.filter(({ p }) => p.catalogType === 'kream_tech').length;
     expect(tech / allPins.length).toBeGreaterThanOrEqual(0.8);
+  });
+
+  it('none of the evicted studio/review handles survive in the seed', () => {
+    const evicted = [
+      'internethillary', 'sorasagano', 'imkirk', 'lovelle',
+      'syinq', 'quangvy', 'michsole',
+      'ohmycamera', 'yanli247', 'insungpandora', 'onemorephoto', 'original_glb',
+      'empedokle', 'amanz', '8bitspell', 'supply', 'weista', 'henryascroft',
+    ];
+    for (const h of evicted) {
+      expect(setups.some((s) => s.credit.handle === h), `evicted handle ${h}`).toBe(false);
+    }
   });
 
   it('detail cuts: verified Unsplash URLs, max 4 per setup, links point at real pins', () => {
@@ -126,7 +138,8 @@ describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () =>
 });
 
 describe('② URL integrity', () => {
-  it('media URLs are Unsplash 1400w/q85 photo URLs, or an own photo shipped in public/images', () => {
+  it('media URLs are verified open-license photo URLs (Unsplash / Flickr CC / Wikimedia Commons), or an own photo shipped in public/images', () => {
+    const allowedHosts = new Set(['images.unsplash.com', 'live.staticflickr.com', 'upload.wikimedia.org', 'thumb.wikimedia.org']);
     for (const s of setups) {
       if (s.media.src.startsWith('/images/')) {
         expect(fs.existsSync(path.join(ROOT, 'public', s.media.src)), s.media.src).toBe(true);
@@ -134,10 +147,13 @@ describe('② URL integrity', () => {
       }
       const u = new URL(s.media.src);
       expect(u.protocol).toBe('https:');
-      expect(u.hostname).toBe('images.unsplash.com');
-      expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
-      expect(u.searchParams.get('w')).toBe('1400');
-      expect(u.searchParams.get('q')).toBe('85');
+      expect(allowedHosts.has(u.hostname) || /\.staticflickr\.com$/.test(u.hostname), `${s.id} ${u.hostname}`).toBe(true);
+      if (u.hostname === 'images.unsplash.com') {
+        expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
+        expect(u.searchParams.get('w')).toBe('1400');
+        expect(u.searchParams.get('q')).toBe('85');
+      }
+      expect(s.credit.license, s.id).toMatch(/^(Unsplash License|CC BY|CC0|Public Domain)/);
       expect(s.media.width).toBeGreaterThan(0);
       expect(s.media.height).toBeGreaterThan(0);
     }
@@ -247,7 +263,7 @@ describe('④ pin coordinates, 2-tier filter & tone+category interleave', () => 
     expect(filterSetups(setups, { category: 'all', query: '맥미니' }).length).toBeGreaterThan(0);
     expect(filterSetups(setups, { category: 'all', query: '허먼밀러' }).every((s) => s.pins.some((p) => p.brand === 'Herman Miller'))).toBe(true);
     expect(filterSetups(setups, { category: 'all', query: '스팀덱' }).some((s) => s.id === 'edc-01')).toBe(true);
-    expect(filterSetups(setups, { category: 'all', query: '리코' }).some((s) => s.id === 'camera-02')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '후지필름' }).some((s) => s.id === 'camera-02')).toBe(true);
     expect(filterSetups(setups, { category: 'all', query: '턴테이블' }).length).toBeGreaterThanOrEqual(3);
   });
 });
