@@ -1,7 +1,15 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { GEAR_CATEGORIES, type GearCategory, type Setup } from '@/lib/types';
+import {
+  GEAR_CATEGORIES,
+  STYLE_CATEGORIES,
+  type GearCategory,
+  type Setup,
+  type StyleCategory,
+  type SubTag,
+} from '@/lib/types';
+import { CATEGORY_LABEL, SUB_CHIPS } from '@/lib/filters';
 import { buildMyDeskSetup, clampPct, draftToPin, isDraftComplete, toSeedJson, type DraftPin } from '@/lib/myDesk';
 import { clearMyDesk, loadMyDesk, MAX_DETAILS, saveMyDesk, type MyDeskRecord } from '@/lib/myDeskStore';
 import { extractPalette } from '@/lib/palette';
@@ -26,7 +34,9 @@ const inputCls = 'h-9 w-full rounded-[8px] border border-line bg-surface-2 px-2.
 
 export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: Props) {
   const [photo, setPhoto] = useState<Photo | null>(null);
-  const [title, setTitle] = useState('MY DESK · PINNED');
+  const [title, setTitle] = useState('MY SETUP');
+  const [categories, setCategories] = useState<StyleCategory[]>(['desk']);
+  const [subTags, setSubTags] = useState<SubTag[]>([]);
   const [pins, setPins] = useState<DraftPin[]>([]);
   const [details, setDetails] = useState<Detail[]>([]);
   const detailUrls = useRef<string[]>([]);
@@ -46,7 +56,19 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
       url = URL.createObjectURL(rec.blob);
       setPhoto({ blob: rec.blob, url, width: rec.width, height: rec.height, fileName: rec.fileName });
       setTitle(rec.title);
-      setPins(rec.pins.map((p) => ({ id: p.id, x: p.x ?? 50, y: p.y ?? 50, brand: p.brand, modelName: p.modelName, category: p.category, catalogType: p.catalogType, estimatedPriceKrw: p.estimatedPriceKrw ?? 0, kreamKeyword: p.kreamKeyword ?? '' })));
+      if (rec.categories?.length) setCategories(rec.categories);
+      if (rec.subTags?.length) setSubTags(rec.subTags);
+      setPins(rec.pins.map((p) => ({
+        id: p.id,
+        x: p.x ?? 50,
+        y: p.y ?? 50,
+        brand: p.brand,
+        modelName: p.modelName,
+        category: p.category,
+        catalogType: p.catalogType,
+        estimatedPriceKrw: p.estimatedPriceKrw ?? 0,
+        kreamKeyword: p.kreamKeyword ?? '',
+      })));
       setDetails((rec.details ?? []).map((d) => {
         const u = URL.createObjectURL(d.blob);
         detailUrls.current.push(u);
@@ -57,6 +79,23 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
   }, []);
   // detail object URLs live as long as the studio is open
   useEffect(() => () => detailUrls.current.forEach(URL.revokeObjectURL), []);
+
+  const toggleCategory = (cat: StyleCategory) => {
+    setCategories((prev) => {
+      if (prev.includes(cat)) {
+        if (prev.length === 1) return prev; // keep at least one category
+        const next = prev.filter((c) => c !== cat);
+        const allowed = new Set(next.flatMap((c) => SUB_CHIPS[c].map((s) => s.id)));
+        setSubTags((tags) => tags.filter((t) => allowed.has(t)));
+        return next;
+      }
+      return [...prev, cat];
+    });
+  };
+
+  const toggleSubTag = (tag: SubTag) => {
+    setSubTags((prev) => (prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag]));
+  };
 
   const addDetails = (files: FileList | null) => {
     const imgs = [...(files ?? [])].filter((f) => f.type.startsWith('image/'));
@@ -138,18 +177,36 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
     await img.decode();
     const palette = extractPalette(img);
     return buildMyDeskSetup({
-      title, src: photo.url, width: photo.width, height: photo.height, palette, pins: complete.map(draftToPin),
+      title,
+      src: photo.url,
+      width: photo.width,
+      height: photo.height,
+      palette,
+      categories,
+      subTags,
+      pins: complete.map(draftToPin),
       detailImages: details.map((d) => ({ url: d.url, caption: d.caption || undefined, linkedGearId: d.linkedGearId })),
     });
-  }, [photo, title, complete, details]);
+  }, [photo, title, categories, subTags, complete, details]);
 
   const register = async () => {
     if (!photo || !canRegister) return;
     const pinIds = new Set(complete.map((p) => p.id));
     const rec: MyDeskRecord = {
-      blob: photo.blob, fileName: photo.fileName, width: photo.width, height: photo.height, title,
+      blob: photo.blob,
+      fileName: photo.fileName,
+      width: photo.width,
+      height: photo.height,
+      title,
+      categories,
+      subTags,
       pins: complete.map(draftToPin),
-      details: details.map((d) => ({ blob: d.blob, fileName: d.fileName, caption: d.caption.trim(), ...(d.linkedGearId && pinIds.has(d.linkedGearId) ? { linkedGearId: d.linkedGearId } : {}) })),
+      details: details.map((d) => ({
+        blob: d.blob,
+        fileName: d.fileName,
+        caption: d.caption.trim(),
+        ...(d.linkedGearId && pinIds.has(d.linkedGearId) ? { linkedGearId: d.linkedGearId } : {}),
+      })),
       updatedAt: new Date().toISOString(),
     };
     await saveMyDesk(rec);
@@ -173,16 +230,19 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
     setPhoto(null);
     setPins([]);
     setDetails([]);
+    setCategories(['desk']);
+    setSubTags([]);
     setSel(null);
-    setStatus('저장된 내 데스크를 삭제했습니다. 대표 시드 #001이 다시 표시됩니다.');
+    setStatus('저장된 내 셋업을 삭제했습니다. 대표 시드 #001이 다시 표시됩니다.');
     onCleared();
   };
 
   const selected = pins.find((p) => p.id === sel) ?? null;
   const ratio = photo ? photo.width / photo.height : 16 / 10;
+  const availableSubChips = categories.flatMap((c) => SUB_CHIPS[c]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center" role="dialog" aria-modal="true" aria-label="내 데스크 등록">
+    <div className="fixed inset-0 z-50 flex items-center justify-center" role="dialog" aria-modal="true" aria-label="내 셋업 등록">
       <div className="kt-backdrop absolute inset-0 bg-black/80 backdrop-blur-sm" onClick={onClose} />
       <div data-testid="studio-modal" className="kt-sheet relative flex h-dvh w-full flex-col overflow-y-auto bg-surface lg:h-[min(90vh,900px)] lg:w-[min(94vw,1440px)] lg:flex-row lg:overflow-hidden lg:rounded-[14px] lg:border lg:border-line">
         {/* stage */}
@@ -196,7 +256,7 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
           {photo ? (
             <div ref={stageRef} onClick={onStageClick} className="relative cursor-crosshair select-none" style={{ width: `min(100cqw, calc(100cqh * ${ratio}))`, aspectRatio: `${photo.width} / ${photo.height}` }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={photo.url} alt="내 데스크 사진" className="pointer-events-none size-full object-contain" draggable={false} />
+              <img src={photo.url} alt="내 셋업 사진" className="pointer-events-none size-full object-contain" draggable={false} />
               {pins.map((p, i) => (
                 <button
                   key={p.id}
@@ -216,7 +276,7 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
           ) : (
             <button type="button" onClick={() => fileRef.current?.click()} className="flex flex-col items-center gap-3 rounded-[12px] border border-dashed border-white/25 px-10 py-12 text-center transition-colors hover:border-white/50">
               <span className="grid size-12 place-items-center rounded-full bg-white text-[#09090B]"><IconUpload size={20} /></span>
-              <span className="text-[16px] font-bold text-ink-strong">내 책상 사진을 끌어다 놓거나 선택하세요</span>
+              <span className="text-[16px] font-bold text-ink-strong">테크 셋업 사진을 끌어다 놓거나 선택하세요</span>
               <span className="text-[12.5px] text-ink-meta">4K 원본 그대로 이 브라우저의 IndexedDB에 저장됩니다 · 새로고침 후에도 유지</span>
             </button>
           )}
@@ -232,18 +292,63 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
         {/* form */}
         <aside className="scroll-thin flex min-h-0 flex-1 flex-col lg:w-[32%] lg:overflow-y-auto">
           <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-surface/95 px-5 py-3 backdrop-blur-md">
-            <span className="text-[13px] font-medium text-ink-meta">내 데스크 등록</span>
+            <span className="text-[13px] font-medium text-ink-meta">내 셋업 등록</span>
             <button type="button" onClick={onClose} aria-label="닫기 (ESC)" className="grid size-8 place-items-center rounded-full text-ink hover:bg-white/10"><IconClose size={18} /></button>
           </div>
           <div className="flex flex-1 flex-col gap-4 px-5 pb-4 pt-4">
             <div>
-              <h2 className="text-[clamp(20px,1.5vw,26px)] font-bold tracking-[-0.4px] text-ink-strong">내 데스크 핀 태깅</h2>
+              <h2 className="text-[clamp(20px,1.5vw,26px)] font-bold tracking-[-0.4px] text-ink-strong">셋업 핀 태깅</h2>
               <p className="mt-1 text-[13px] leading-5 text-ink-meta">사진 위 장비를 클릭하면 (x%, y%) 핀이 꽂히고, 드래그로 위치를 미세 조정할 수 있습니다.</p>
             </div>
             <label className="block">
               <span className="text-[12px] font-semibold text-ink-meta">셋업 제목</span>
               <input value={title} onChange={(e) => setTitle(e.target.value)} className={`${inputCls} mt-1`} maxLength={40} />
             </label>
+
+            {/* 4대 카테고리 선택 (복수 선택 가능) */}
+            <div data-testid="studio-categories">
+              <span className="text-[12px] font-semibold text-ink-meta">스타일 카테고리 (복수 선택 가능)</span>
+              <div className="mt-1.5 grid grid-cols-2 gap-1.5">
+                {STYLE_CATEGORIES.map((c) => {
+                  const active = categories.includes(c);
+                  return (
+                    <button
+                      key={c}
+                      type="button"
+                      aria-pressed={active}
+                      onClick={() => toggleCategory(c)}
+                      className={`h-8 rounded-[8px] text-[12.5px] font-semibold transition-colors ${
+                        active ? 'bg-white text-[#09090B]' : 'border border-line text-chip-ink hover:border-line-hover'
+                      }`}
+                    >
+                      {CATEGORY_LABEL[c]}
+                    </button>
+                  );
+                })}
+              </div>
+              {availableSubChips.length > 0 && (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {availableSubChips.map((chip) => {
+                    const active = subTags.includes(chip.id);
+                    return (
+                      <button
+                        key={chip.id}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => toggleSubTag(chip.id)}
+                        className={`h-7 rounded-full px-2.5 text-[11.5px] font-medium transition-colors ${
+                          active
+                            ? 'bg-white/90 text-[#09090B]'
+                            : 'border border-line bg-surface-2 text-ink-meta hover:text-ink'
+                        }`}
+                      >
+                        {chip.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
 
             <div>
               <p className="text-[12px] font-semibold text-ink-meta">핀 <span className="tnum">{pins.length}</span>개 · 입력 완료 <span className="tnum">{complete.length}</span>개</p>
@@ -272,19 +377,33 @@ export default function MyDeskStudioModal({ onClose, onRegistered, onCleared }: 
                   <input className={`${inputCls} mt-1`} value={selected.modelName} placeholder="Professional HYBRID Type-S" onChange={(e) => update(selected.id, { modelName: e.target.value })} />
                 </label>
                 <div className="col-span-2">
-                  <span className="text-[11.5px] text-ink-meta">구분</span>
+                  <span className="text-[11.5px] text-ink-meta">연결 방식</span>
                   <div className="mt-1 grid grid-cols-2 gap-1.5">
-                    {([['kream_tech', 'KREAM 거래 기기'], ['brand_expansion', '신규 입점 제안 브랜드']] as const).map(([v, l]) => (
-                      <button key={v} type="button" aria-pressed={selected.catalogType === v} onClick={() => update(selected.id, { catalogType: v })} className={`h-9 rounded-[8px] text-[12.5px] font-semibold ${selected.catalogType === v ? (v === 'kream_tech' ? 'bg-white text-[#09090B]' : 'bg-walnut text-[#09090B]') : 'border border-line text-chip-ink'}`}>{l}</button>
+                    {([['kream_tech', 'KREAM 등록 기기'], ['brand_expansion', '호버 정보 핀']] as const).map(([v, l]) => (
+                      <button
+                        key={v}
+                        type="button"
+                        aria-pressed={selected.catalogType === v}
+                        onClick={() => update(selected.id, { catalogType: v })}
+                        className={`h-9 rounded-[8px] text-[12.5px] font-semibold ${
+                          selected.catalogType === v ? 'bg-white text-[#09090B]' : 'border border-line text-chip-ink'
+                        }`}
+                      >
+                        {l}
+                      </button>
                     ))}
                   </div>
                 </div>
-                <label><span className="text-[11.5px] text-ink-meta">예상 가격 (원)</span>
-                  <input className={`${inputCls} tnum mt-1`} type="number" min={0} step={1000} value={selected.estimatedPriceKrw || ''} placeholder="399000" onChange={(e) => update(selected.id, { estimatedPriceKrw: Number(e.target.value) })} />
-                </label>
-                <label><span className="text-[11.5px] text-ink-meta">KREAM 검색어</span>
-                  <input className={`${inputCls} mt-1`} value={selected.kreamKeyword} placeholder={`${selected.brand} ${selected.modelName}`.trim() || 'HHKB'} onChange={(e) => update(selected.id, { kreamKeyword: e.target.value })} />
-                </label>
+                {selected.catalogType === 'kream_tech' && (
+                  <>
+                    <label><span className="text-[11.5px] text-ink-meta">예상 가격 (원)</span>
+                      <input className={`${inputCls} tnum mt-1`} type="number" min={0} step={1000} value={selected.estimatedPriceKrw || ''} placeholder="399000" onChange={(e) => update(selected.id, { estimatedPriceKrw: Number(e.target.value) })} />
+                    </label>
+                    <label><span className="text-[11.5px] text-ink-meta">KREAM 검색어</span>
+                      <input className={`${inputCls} mt-1`} value={selected.kreamKeyword} placeholder={`${selected.brand} ${selected.modelName}`.trim() || 'HHKB'} onChange={(e) => update(selected.id, { kreamKeyword: e.target.value })} />
+                    </label>
+                  </>
+                )}
                 <button type="button" onClick={() => remove(selected.id)} className="col-span-2 mt-1 inline-flex h-8 items-center justify-center gap-1 rounded-[8px] border border-line text-[12px] text-ink-meta hover:text-ink">
                   <IconTrash size={14} /> 이 핀 삭제
                 </button>

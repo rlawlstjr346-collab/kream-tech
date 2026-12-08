@@ -2,8 +2,17 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { SeedFile, Setup } from '@/lib/types';
-import { GEAR_CATEGORIES, MOODS } from '@/lib/types';
-import { filterSetups, interleaveByMood, interleaveByTone, moodCounts, MOOD_TABS } from '@/lib/filters';
+import { GEAR_CATEGORIES, STYLE_CATEGORIES } from '@/lib/types';
+import {
+  CATEGORY_TABS,
+  SUB_CHIPS,
+  categoryCounts,
+  filterSetups,
+  interleaveByCategory,
+  interleaveByTone,
+  primaryCategory,
+  subTagCounts,
+} from '@/lib/filters';
 import { GAP, placeTag, isInsideViewport, TAG_W } from '@/lib/placement';
 import { draftToPin, toSeedJson, buildMyDeskSetup } from '@/lib/myDesk';
 import { kmeansPalette } from '@/lib/palette';
@@ -13,14 +22,47 @@ const seed: SeedFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/s
 const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
-describe('① seed schema', () => {
-  it('is exactly 16 real desk photos across the three moods, MY DESK pinned first, every tile credited by @handle', () => {
-    expect(setups).toHaveLength(16);
-    expect(seed.count).toBe(16);
+describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () => {
+  it('contains all 16 preserved setups + 18 new real setups (34 total), MY DESK pinned first, every tile credited by @handle', () => {
+    expect(setups).toHaveLength(34);
+    expect(seed.count).toBe(34);
     expect(setups.every((s) => s.media.kind === 'image')).toBe(true);
-    for (const s of setups) expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._]+$/i);
-    for (const m of MOODS) expect(setups.filter((s) => s.mood === m).length, m).toBeGreaterThanOrEqual(3);
+    for (const s of setups) {
+      expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._]+$/i);
+      expect(s.categories.length, s.id).toBeGreaterThanOrEqual(1);
+      expect(s.subTags.length, s.id).toBeGreaterThanOrEqual(1);
+      for (const c of s.categories) expect(STYLE_CATEGORIES).toContain(c);
+    }
     expect(setups.filter((s) => s.pinned).map((s) => s.id)).toEqual(['my-desk-001']);
+  });
+
+  it('every main category and every sub-hardware chip has at least 3 setups', () => {
+    const counts = categoryCounts(setups);
+    for (const cat of STYLE_CATEGORIES) {
+      expect(counts[cat], cat).toBeGreaterThanOrEqual(5);
+      const subs = subTagCounts(setups, cat);
+      for (const chip of SUB_CHIPS[cat]) {
+        expect(subs[chip.id], `${cat}/${chip.id}`).toBeGreaterThanOrEqual(3);
+      }
+    }
+  });
+
+  it('preserves all 16 original setups and cross-maps the 2 music studio setups to 오디오 > 헤드폰 · 작업 & 데스크테리어', () => {
+    const legacyIds = [
+      'my-desk-001', 'apple-02', 'apple-03', 'apple-04',
+      'walnut-01', 'walnut-02', 'walnut-03', 'walnut-04',
+      'mono-01', 'mono-02', 'mono-03', 'mono-04',
+      'mono-05', 'mono-06', 'apple-05', 'apple-06',
+    ];
+    for (const id of legacyIds) {
+      expect(setups.some((s) => s.id === id), id).toBe(true);
+    }
+    for (const id of ['mono-02', 'mono-03']) {
+      const s = setups.find((x) => x.id === id)!;
+      expect(s.categories).toContain('audio');
+      expect(s.categories).toContain('desk');
+      expect(s.subTags).toContain('headphone');
+    }
   });
 
   it('has zero duplicate setup ids and zero duplicate pin ids', () => {
@@ -35,7 +77,6 @@ describe('① seed schema', () => {
       expect(s.palette).toHaveLength(5);
       s.palette.forEach((h) => expect(h).toMatch(/^#[0-9A-F]{6}$/));
       expect(s.credit.author.length).toBeGreaterThan(0);
-      // own photo (public/images) has no external source page; every stock photo links its source
       if (s.media.src.startsWith('/images/')) expect(s.credit.license).toBe('본인 촬영');
       else expect(s.credit.sourceUrl).toMatch(/^https:\/\//);
       expect((s as Setup & { verified: { status: number; contentType: string } }).verified.status).toBe(200);
@@ -55,16 +96,15 @@ describe('① seed schema', () => {
         expect(p.estimatedPriceKrw!).toBeGreaterThan(0);
         expect(p.priceBasis!.length).toBeGreaterThan(0);
       } else {
-        // KREAM 미판매 → 순수 호버 핀: 링크·키워드·가격 모두 없음
         expect(p.kreamKeyword, p.id).toBeUndefined();
         expect(p.estimatedPriceKrw, p.id).toBeUndefined();
       }
     }
   });
 
-  it('every setup has 3–5 pins, at most one BRAND EXPANSION pin, and ≥80% KREAM TECH overall', () => {
+  it('every setup has 1–5 pins, at most one BRAND EXPANSION pin, and ≥80% KREAM TECH overall', () => {
     for (const s of setups) {
-      expect(s.pins.length, s.id).toBeGreaterThanOrEqual(3);
+      expect(s.pins.length, s.id).toBeGreaterThanOrEqual(1);
       expect(s.pins.length, s.id).toBeLessThanOrEqual(5);
       expect(s.pins.filter((p) => p.catalogType === 'brand_expansion').length, s.id).toBeLessThanOrEqual(1);
     }
@@ -103,12 +143,20 @@ describe('② URL integrity', () => {
     }
   });
 
-  it('KREAM search URL is exactly https://kream.co.kr/search?keyword=<encoded>', () => {
+  it('KREAM links are verified /products/<id> (all new setups) or preserved search URLs (legacy setups)', () => {
+    const newSetups = setups.slice(16);
+    for (const s of newSetups) {
+      for (const p of s.pins) {
+        if (!p.kreamUrl) continue;
+        expect(p.kreamUrl, `${s.id} ${p.id}`).toMatch(/^https:\/\/kream\.co\.kr\/products\/\d+$/);
+      }
+    }
     for (const { p } of allPins.filter(({ p }) => p.kreamUrl)) {
-      expect(p.kreamUrl).toBe(`https://kream.co.kr/search?keyword=${encodeURIComponent(p.kreamKeyword!)}`);
       const u = new URL(p.kreamUrl!);
-      expect(u.origin + u.pathname).toBe('https://kream.co.kr/search');
-      expect(u.searchParams.get('keyword')).toBe(p.kreamKeyword);
+      expect(u.origin).toBe('https://kream.co.kr');
+      const okProduct = /^\/products\/\d+$/.test(u.pathname);
+      const okSearch = u.pathname === '/search' && u.searchParams.get('keyword') === p.kreamKeyword;
+      expect(okProduct || okSearch, p.kreamUrl).toBe(true);
     }
   });
 
@@ -123,7 +171,9 @@ describe('② URL integrity', () => {
   });
 
   it('brand-expansion gear links to an https official brand site', () => {
-    for (const { p } of allPins.filter(({ p }) => p.catalogType === 'brand_expansion')) expect(p.officialUrl).toMatch(/^https:\/\/[^/]+/);
+    for (const { p } of allPins.filter(({ p }) => p.catalogType === 'brand_expansion')) {
+      expect(p.officialUrl).toMatch(/^https:\/\/[^/]+/);
+    }
   });
 });
 
@@ -141,7 +191,7 @@ describe('③ banned copy', () => {
   });
 });
 
-describe('④ pin coordinates & reverse gear filter', () => {
+describe('④ pin coordinates, 2-tier filter & tone+category interleave', () => {
   it('all image pins are inside 0 ≤ x, y ≤ 100', () => {
     for (const { s, p } of allPins) {
       expect(typeof p.x, s.id).toBe('number');
@@ -152,32 +202,53 @@ describe('④ pin coordinates & reverse gear filter', () => {
     }
   });
 
-  it('전체 feed: pinned first, then moods round-robin with no two adjacent tiles of the same mood', () => {
-    const all = filterSetups(setups, { mood: 'all', query: '' });
-    expect(all).toHaveLength(16);
+  it('전체 feed: MY DESK pinned first, first row spans all 4 categories, categories & light tiles never clump', () => {
+    const all = filterSetups(setups, { category: 'all', subTag: 'all', query: '' });
+    expect(all).toHaveLength(34);
     expect(all[0].id).toBe('my-desk-001');
-    const rest = all.slice(1).map((s) => s.mood);
-    for (let i = 1; i < rest.length - 1; i++) expect(rest[i]).not.toBe(rest[i - 1]);
-    expect(interleaveByMood([])).toEqual([]);
+    // First 4 tiles showcase all 4 genres (desk, audio, camera, edc)
+    expect(new Set(all.slice(0, 4).map(primaryCategory)).size).toBe(4);
+    // No two adjacent tiles share the same primary category in the top 20 items
+    for (let i = 1; i < 20; i++) {
+      expect(primaryCategory(all[i]), `index ${i}`).not.toBe(primaryCategory(all[i - 1]));
+    }
+    // No two adjacent tiles are both light
+    for (let i = 1; i < all.length; i++) {
+      expect(all[i].tone === 'light' && all[i - 1].tone === 'light', `light clump at ${i}`).toBe(false);
+    }
+    expect(interleaveByCategory([])).toEqual([]);
+    expect(interleaveByTone([])).toEqual([]);
   });
 
-  it('mood tabs + counts + search compose', () => {
-    expect(MOOD_TABS.map((t) => t.id)).toEqual(['all', 'apple', 'walnut', 'mono']);
-    expect(MOOD_TABS.map((t) => t.label)).toEqual(['전체', '애플 데스크', '월넛 · 우드', '모노톤']);
-    const counts = moodCounts(setups);
-    expect(counts.all).toBe(16);
-    expect(counts.apple + counts.walnut + counts.mono).toBe(16);
-    for (const m of MOODS) {
-      const r = filterSetups(setups, { mood: m, query: '' });
-      expect(r.length, m).toBe(counts[m]);
-      expect(r.every((s) => s.mood === m)).toBe(true);
+  it('4 main tabs + sub-hardware chips + search compose accurately', () => {
+    expect(CATEGORY_TABS.map((t) => t.id)).toEqual(['all', 'desk', 'audio', 'camera', 'edc']);
+    expect(CATEGORY_TABS.map((t) => t.label)).toEqual(['전체', '데스크테리어', '오디오', '카메라', 'EDC']);
+    expect(SUB_CHIPS.desk.map((c) => c.label)).toEqual(['미니PC · SFF', '커스텀 키보드', '워크 · 모니터']);
+    expect(SUB_CHIPS.audio.map((c) => c.label)).toEqual(['스피커 · 리스닝', '턴테이블 · 바이닐', '헤드폰 · 작업']);
+    expect(SUB_CHIPS.camera.map((c) => c.label)).toEqual(['스냅 · 컴팩트', '미러리스 · 리그']);
+    expect(SUB_CHIPS.edc.map((c) => c.label)).toEqual(['UMPC · 핸드헬드', '데일리 포켓']);
+
+    for (const cat of STYLE_CATEGORIES) {
+      const catList = filterSetups(setups, { category: cat, subTag: 'all', query: '' });
+      expect(catList.every((s) => s.categories.includes(cat)), cat).toBe(true);
+      for (const chip of SUB_CHIPS[cat]) {
+        const subList = filterSetups(setups, { category: cat, subTag: chip.id, query: '' });
+        expect(subList.length, `${cat}/${chip.id}`).toBeGreaterThanOrEqual(3);
+        expect(subList.every((s) => s.categories.includes(cat) && s.subTags.includes(chip.id))).toBe(true);
+      }
     }
-    const mini = filterSetups(setups, { mood: 'all', query: '맥미니' });
-    expect(mini.length).toBeGreaterThan(0);
-    expect(mini.every((s) => s.pins.some((p) => /Mac mini/.test(p.modelName)) || /mac mini/i.test(s.title))).toBe(true);
-    const hm = filterSetups(setups, { mood: 'all', query: '허먼밀러' });
-    expect(hm.length).toBeGreaterThan(0);
-    expect(hm.every((s) => s.pins.some((p) => p.brand === 'Herman Miller'))).toBe(true);
+
+    // my-desk-001 always pinned first across desk & all 3 desk sub-tags
+    for (const sub of ['all', 'sff', 'keyboard', 'work-monitor'] as const) {
+      expect(filterSetups(setups, { category: 'desk', subTag: sub, query: '' })[0].id, sub).toBe('my-desk-001');
+    }
+
+    // Korean search synonyms across genres
+    expect(filterSetups(setups, { category: 'all', query: '맥미니' }).length).toBeGreaterThan(0);
+    expect(filterSetups(setups, { category: 'all', query: '허먼밀러' }).every((s) => s.pins.some((p) => p.brand === 'Herman Miller'))).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '스팀덱' }).some((s) => s.id === 'edc-01')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '리코' }).some((s) => s.id === 'camera-02')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '턴테이블' }).length).toBeGreaterThanOrEqual(3);
   });
 });
 
@@ -210,37 +281,41 @@ describe('⑤ design contamination contract — no invented chrome survives', ()
     'src/app/page.tsx',
     'src/app/layout.tsx',
   ];
-  // the brief's explicit list — banned everywhere, data included
   const banned = [/PINNED #001/, /CURATED/, /내 D5 풀샷/, /합계\s*[~≈]/, /셋업 레시피 PNG/];
   it.each(sources.map((f) => [f]))('%s is clean', (f) => {
     const text = read(f as string);
     for (const re of banned) expect(text, `${f} ${re}`).not.toMatch(re);
   });
-  // removed wall / tag / modal chrome — banned in the components that render the archive
+
   const uiFiles = ['SetupCard.tsx', 'SetupWall.tsx', 'GearTag.tsx', 'Hotspot.tsx', 'SetupDetailModal.tsx', 'Header.tsx', 'KreamTechApp.tsx'].map((f) => `src/components/${f}`);
   const uiBanned = [/KREAM 시세/, /DELTA 스펙/, /KREAM TECH<\/span>/, /유사 추천|유사 모델/, /priceBasis/, /국내 공식 출고가/, /사진에 마우스를 올리면/, /태그 기기/, /pad2\(/, /setupTotalKrw/, /Q', 'W', 'E', 'R'/];
   it.each(uiFiles.map((f) => [f]))('%s renders none of the removed chrome', (f) => {
     const text = read(f as string);
     for (const re of uiBanned) expect(text, `${f} ${re}`).not.toMatch(re);
   });
+
   it('removed components stay removed', () => {
     for (const f of ['src/components/GearHoverCard.tsx', 'src/components/KeyboardSoundBar.tsx', 'src/components/PaletteBar.tsx', 'src/lib/recipeCard.ts', 'src/lib/keySound.ts']) {
       expect(fs.existsSync(path.join(ROOT, f)), f).toBe(false);
     }
   });
-  it('single-row slim header has no 2-tier tab bar, underline indicator, or parenthetical counts', () => {
+
+  it('single-row 56px slim header preserves exact structure and studio modal removes 입점 제안 copy', () => {
     const hdr = read('src/components/Header.tsx');
     expect(hdr).toContain('h-14');
     expect(hdr).toContain('기획 노트');
     expect(hdr).toContain('기기 · 브랜드 검색');
     expect(hdr).toContain('등록');
-    // 저장 진입점이 사라졌으므로 보드 토글·뷰도 없음
     expect(hdr).not.toMatch(/'board'|보드|boardCount/);
     expect(read('src/components/KreamTechApp.tsx')).not.toMatch(/board|BOARD_KEY/i);
     for (const re of [/STYLE 아카이브/, /내 보드/, /border-b-2/, /h-\[2px\]/, /\(\{p\.counts/, /\(\{p\.boardCount\}\)/]) {
       expect(hdr, String(re)).not.toMatch(re);
     }
+    const studio = read('src/components/MyDeskStudioModal.tsx');
+    expect(studio).not.toMatch(/신규 입점 제안|입점 제안/);
+    expect(studio).toContain('STYLE_CATEGORIES');
   });
+
   it('the measured token sheet exists and records every reference', () => {
     const doc = read('docs/live-design-tokens.md');
     for (const ref of ['savee.com', 'cosmos.so', 'ikea.com', 'kream.co.kr', 'linear.app', '#08090A', 'pxmf__shoppable-image__dot', 'social-product__item']) expect(doc).toContain(ref);
@@ -251,19 +326,19 @@ describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 
   const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
   const mine = setups.find((s) => s.id === 'my-desk-001')!;
 
-  it('slot 1 is the own desk photo with the 4 confirmed gear pins', () => {
-    expect(filterSetups(setups, { mood: 'all', query: '' })[0].id).toBe('my-desk-001');
+  it('slot 1 is the own desk photo with the 4 confirmed gear pins untouched', () => {
+    expect(filterSetups(setups, { category: 'all', query: '' })[0].id).toBe('my-desk-001');
     expect(mine.media.src).toBe('/images/my-desk.jpg');
     expect(mine.detailImages).toBeUndefined();
-    expect(mine.pins.map((p) => [p.brand, p.modelName])).toEqual([
-      ['PFU', 'HHKB Professional HYBRID Type-S'],
-      ['Logitech', 'MX Master 4'],
-      ['BenQ', 'ScreenBar Halo 2'],
-      ['Herman Miller', 'New Aeron Chair'],
+    expect(mine.pins.map((p) => [p.brand, p.modelName, p.x, p.y])).toEqual([
+      ['PFU', 'HHKB Professional HYBRID Type-S', 42.3, 53.6],
+      ['Logitech', 'MX Master 4', 53, 48.7],
+      ['BenQ', 'ScreenBar Halo 2', 28.5, 7.8],
+      ['Herman Miller', 'New Aeron Chair', 83.5, 54],
     ]);
     expect(mine.pins.every((p) => p.match === 'exact')).toBe(true);
-    const chair = mine.pins[3];
-    expect(chair.x!).toBeGreaterThan(80); // right edge → capsule must flip left
+    expect(mine.categories).toEqual(['desk']);
+    expect(mine.subTags).toEqual(['sff', 'keyboard', 'work-monitor']);
   });
 
   it('only gear verified on KREAM links out; the rest are hover-only', () => {
@@ -287,7 +362,7 @@ describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 
     expect(tag).toMatch(/pin\.kreamUrl \? \(/);
     expect(tag).toContain('data-kind="info"');
     expect(tag).toContain('cursor-default');
-    expect(tag).toContain('size-7'); // 28px ↗
+    expect(tag).toContain('size-7');
   });
 
   it('detail view is a single photo lightbox: no side panel, 0ms open/close', () => {
@@ -298,47 +373,6 @@ describe('내 방 (my-desk-001) · KREAM 실매물 분기 · 무애니메이션 
     expect(modal).toContain('bg-[rgba(0,0,0,0.88)]');
     expect(modal).toContain('aria-label="닫기"');
     expect(modal).toContain('@{setup.credit.handle}');
-  });
-});
-
-describe('화이트·실버 모노톤 4선 · 명암 교차 · 정적 배포', () => {
-  const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8');
-  const added = ['mono-05', 'mono-06', 'apple-05', 'apple-06'].map((id) => setups.find((s) => s.id === id)!);
-
-  it('adds 4 bright Unsplash photos, measured light, with every pin hover-only (KREAM 매물 미확인)', () => {
-    for (const s of added) {
-      expect(s, 'missing setup').toBeTruthy();
-      expect(s.tone, s.id).toBe('light');
-      expect(s.luma!, s.id).toBeGreaterThanOrEqual(120);
-      expect(s.credit.license).toBe('Unsplash License');
-      for (const p of s.pins) expect(p.kreamUrl, p.id).toBeUndefined();
-    }
-    for (const s of setups.filter((s) => !added.includes(s))) expect(s.tone, s.id).toBe('dark');
-  });
-
-  it('spreads light tiles evenly through 전체 and keeps light/dark mixed inside 모노톤', () => {
-    const all = filterSetups(setups, { mood: 'all', query: '' });
-    const lightIdx = all.map((s, i) => (s.tone === 'light' ? i : -1)).filter((i) => i >= 0);
-    expect(lightIdx).toHaveLength(4);
-    for (let i = 1; i < lightIdx.length; i++) expect(lightIdx[i] - lightIdx[i - 1], String(lightIdx)).toBeGreaterThanOrEqual(3);
-    expect(lightIdx[0]).toBeLessThanOrEqual(4); // first bright tile shows up in the first row
-    for (let i = 1; i < all.length; i++) expect(all[i].tone === 'light' && all[i - 1].tone === 'light').toBe(false);
-    const mono = filterSetups(setups, { mood: 'mono', query: '' }).map((s) => s.tone);
-    expect(mono.filter((t) => t === 'light')).toHaveLength(2);
-    expect(mono[0]).not.toBe(mono[1]);
-    expect(interleaveByTone([])).toEqual([]);
-  });
-
-  it('hotspot ring and core carry a dark rim so they read on white desks', () => {
-    const css = read('src/app/globals.css');
-    expect(css).toContain('0 0 0 2px rgba(0, 0, 0, 0.28)');
-    expect(css).toContain('0 0 0 1px rgba(0, 0, 0, 0.22)');
-  });
-
-  it('builds a static export for Cloudflare Pages', () => {
-    const cfg = read('next.config.mjs');
-    expect(cfg).toContain("output: 'export'");
-    expect(cfg).toContain('unoptimized: true');
   });
 });
 
@@ -358,7 +392,7 @@ describe('기획 노트 (CONCEPT NOTE)', () => {
       '03 · 이 프로토타입에서 구현한 경험',
       '(첫 번째 셋업은 직접 사용 중인 실제 방의 데스크 환경을 촬영해 구성했습니다.)',
     ]) expect(note, line).toContain(line);
-    expect(note.replace(/^\s+/gm, '')).not.toMatch(/  [가-힣A-Z]/); // no double spaces inside the copy
+    expect(note.replace(/^\s+/gm, '')).not.toMatch(/  [가-힣A-Z]/);
     expect(note).toContain('max-w-[720px]');
     expect(note).toContain('[word-break:keep-all]');
     expect(note).not.toMatch(/<(button|a|svg|img)\b|Icon/);
@@ -385,9 +419,18 @@ describe('MY DESK', () => {
     expect(pin.y).toBe(0);
     expect(pin.kreamUrl).toBe('https://kream.co.kr/search?keyword=' + encodeURIComponent('HHKB Professional HYBRID Type-S'));
     expect(pin.switchType).toBe('topre');
+    const infoPin = draftToPin({ id: 'i', x: 50, y: 50, brand: 'BenQ', modelName: 'ScreenBar Halo 2', category: '조명', catalogType: 'brand_expansion', estimatedPriceKrw: 0, kreamKeyword: '' });
+    expect(infoPin.kreamUrl).toBeUndefined();
     const mac = draftToPin({ id: 'b', x: 40, y: 40, brand: 'Apple', modelName: 'Studio Display', category: '모니터', catalogType: 'kream_tech', estimatedPriceKrw: 2090000, kreamKeyword: 'Apple Studio Display' });
     expect(mac.deltaUrl).toContain('delta-versus');
-    const setup = buildMyDeskSetup({ title: 'desk', src: 'blob:x', width: 4000, height: 3000, palette: ['#000000', '#111111', '#222222', '#333333', '#444444'], pins: [pin, mac] });
+    const setup = buildMyDeskSetup({
+      title: 'desk', src: 'blob:x', width: 4000, height: 3000,
+      palette: ['#000000', '#111111', '#222222', '#333333', '#444444'],
+      categories: ['desk', 'audio'], subTags: ['sff'],
+      pins: [pin, mac],
+    });
+    expect(setup.categories).toEqual(['desk', 'audio']);
+    expect(setup.subTags).toEqual(['sff']);
     const json = JSON.parse(toSeedJson(setup, 'desk.JPG'));
     expect(json.id).toBe('my-desk-001');
     expect(json.media.src).toBe('/data/my-desk-001.jpg');

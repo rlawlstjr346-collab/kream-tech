@@ -95,10 +95,22 @@ function resolvePin(setupId, pin) {
     category: item.category,
     catalogType: item.catalogType,
   };
-  // KREAM 미판매 품목은 kreamKeyword가 없음 → kreamUrl·가격 없이 호버 전용
-  // pin.hoverOnly: KREAM 매물이 확인되지 않은 핀 → 카탈로그에 키워드가 있어도 링크·가격 미표기
-  if (item.kreamKeyword && !pin.hoverOnly) {
-    Object.assign(out, { estimatedPriceKrw: item.estimatedPriceKrw, priceBasis: item.priceBasis, kreamKeyword: item.kreamKeyword, kreamUrl: KREAM_SEARCH(item.kreamKeyword) });
+  // KREAM 미판매 품목은 kreamProductId/kreamKeyword가 없음 → kreamUrl·가격 없이 호버 전용
+  // pin.hoverOnly: KREAM 매물이 확인되지 않은 핀 → 링크·가격 미표기
+  if (item.kreamProductId && !pin.hoverOnly) {
+    Object.assign(out, {
+      estimatedPriceKrw: item.estimatedPriceKrw,
+      priceBasis: item.priceBasis,
+      ...(item.kreamKeyword ? { kreamKeyword: item.kreamKeyword } : {}),
+      kreamUrl: `https://kream.co.kr/products/${item.kreamProductId}`,
+    });
+  } else if (item.kreamKeyword && !pin.hoverOnly) {
+    Object.assign(out, {
+      estimatedPriceKrw: item.estimatedPriceKrw,
+      priceBasis: item.priceBasis,
+      kreamKeyword: item.kreamKeyword,
+      kreamUrl: KREAM_SEARCH(item.kreamKeyword),
+    });
   }
   if (item.deltaQuery && item.catalogType === 'kream_tech') { out.deltaQuery = item.deltaQuery; out.deltaUrl = DELTA_URL(item.deltaQuery); }
   if (item.officialUrl) out.officialUrl = item.officialUrl;

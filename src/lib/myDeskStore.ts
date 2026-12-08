@@ -1,5 +1,5 @@
-// IndexedDB persistence for the user's own desk photo + up to 4 macro detail cuts (original Blobs, no size cap other than browser quota)
-import type { Pin } from './types';
+// IndexedDB persistence for the user's own setup photo + up to 4 macro detail cuts (original Blobs, no size cap other than browser quota)
+import type { Pin, StyleCategory, SubTag } from './types';
 
 const DB = 'kream-tech';
 const STORE = 'my-desk';
@@ -21,6 +21,8 @@ export interface MyDeskRecord {
   width: number;
   height: number;
   title: string;
+  categories?: StyleCategory[];
+  subTags?: SubTag[];
   pins: Pin[];
   details?: MyDeskDetail[];
   updatedAt: string;

@@ -1,10 +1,47 @@
 export type Track = 'curated' | 'creator';
-/** 정적 데스크테리어 3무드 */
+
+/** 4대 테크 스타일 카테고리 */
+export type StyleCategory = 'desk' | 'audio' | 'camera' | 'edc';
+export const STYLE_CATEGORIES: StyleCategory[] = ['desk', 'audio', 'camera', 'edc'];
+
+/** 카테고리별 하위 하드웨어 칩 */
+export type DeskSubTag = 'sff' | 'keyboard' | 'work-monitor';
+export type AudioSubTag = 'speaker' | 'turntable' | 'headphone';
+export type CameraSubTag = 'snap' | 'mirrorless';
+export type EdcSubTag = 'handheld' | 'pocket';
+export type SubTag = DeskSubTag | AudioSubTag | CameraSubTag | EdcSubTag;
+
+/** 레거시 무드 태그 (기존 16선 보존용 선택 필드) */
 export type Mood = 'apple' | 'walnut' | 'mono';
-export const MOODS: Mood[] = ['apple', 'walnut', 'mono'];
+
 export type CatalogType = 'kream_tech' | 'brand_expansion';
-export type GearCategory = '키보드' | '모니터' | '맥·PC' | '오디오' | '악기·신디' | '게이밍' | '피규어·토이' | '조명' | '데스크·선반' | '체어' | '카메라·기어';
-export const GEAR_CATEGORIES: GearCategory[] = ['키보드', '모니터', '맥·PC', '오디오', '악기·신디', '게이밍', '피규어·토이', '조명', '데스크·선반', '체어', '카메라·기어'];
+export type GearCategory =
+  | '키보드'
+  | '모니터'
+  | '맥·PC'
+  | '오디오'
+  | '악기·신디'
+  | '게이밍'
+  | '피규어·토이'
+  | '조명'
+  | '데스크·선반'
+  | '체어'
+  | '카메라·기어'
+  | '모바일·EDC';
+export const GEAR_CATEGORIES: GearCategory[] = [
+  '키보드',
+  '모니터',
+  '맥·PC',
+  '오디오',
+  '악기·신디',
+  '게이밍',
+  '피규어·토이',
+  '조명',
+  '데스크·선반',
+  '체어',
+  '카메라·기어',
+  '모바일·EDC',
+];
 
 export interface Pin {
   id: string;
@@ -32,7 +69,7 @@ export interface Pin {
 
 export interface ImageMedia { kind: 'image'; src: string; width: number; height: number }
 
-/** 상세 모달 2~5장째: 같은 책상의 기기 마크로 · 디테일 컷 */
+/** 상세 모달 2~5장째: 같은 셋업의 기기 마크로 · 디테일 컷 */
 export interface DetailImage {
   url: string;
   caption?: string;
@@ -43,7 +80,12 @@ export interface DetailImage {
 export interface Setup {
   id: string;
   track: Track;
-  mood: Mood;
+  /** 4대 테크 스타일 분류 (복수 매칭 지원, [0]은 전체 피드 교차 정렬 기준 대표 카테고리) */
+  categories: StyleCategory[];
+  /** 하위 하드웨어 칩 태그 (복수 매칭 지원) */
+  subTags: SubTag[];
+  /** 레거시 무드 (기존 시드 보존) */
+  mood?: Mood;
   pinned?: boolean;
   /** alt text only — never rendered as a caption */
   title: string;

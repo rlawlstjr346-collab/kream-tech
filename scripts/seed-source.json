@@ -27,7 +27,7 @@
    },
    {
     "id": "my-desk-001-p2",
-    "x": 53.0,
+    "x": 53,
     "y": 48.7,
     "item": "my-logitech-mx-master-4",
     "match": "exact"
@@ -42,10 +42,18 @@
    {
     "id": "my-desk-001-p4",
     "x": 83.5,
-    "y": 54.0,
+    "y": 54,
     "item": "my-herman-miller-new-aeron",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -101,6 +109,14 @@
     "item": "benq-screenbar-halo",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -142,6 +158,12 @@
     "item": "sony-wh1000xm5",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -197,6 +219,12 @@
     "item": "apple-magic-mouse",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -259,6 +287,12 @@
     "caption": "키보드 · 우드 손목 받침",
     "linkedGearId": "walnut-01-p3"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -307,6 +341,13 @@
     "item": "grovemade-desk-pad",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -366,6 +407,13 @@
     "url": "https://images.unsplash.com/photo-1736102790521-dac1502db9ba?w=1400&q=85&fm=jpg&fit=max",
     "caption": "아이폰 · 에어팟 프로"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -414,6 +462,12 @@
     "item": "logitech-mx-master-3s",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -469,6 +523,13 @@
     "item": "herman-miller-aeron",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -517,6 +578,14 @@
     "item": "arturia-keylab-49",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "audio",
+   "desk"
+  ],
+  "subTags": [
+   "headphone",
+   "work-monitor"
   ]
  },
  {
@@ -565,6 +634,14 @@
     "item": "lg-ultrafine-27",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "audio",
+   "desk"
+  ],
+  "subTags": [
+   "headphone",
+   "work-monitor"
   ]
  },
  {
@@ -620,6 +697,12 @@
     "item": "sony-wh1000xm5",
     "match": "similar"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -680,6 +763,12 @@
     "match": "similar",
     "hoverOnly": true
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -726,12 +815,19 @@
    },
    {
     "id": "mono-06-p4",
-    "x": 60.0,
+    "x": 60,
     "y": 18.2,
     "item": "artemide-tolomeo",
     "match": "exact",
     "hoverOnly": true
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
@@ -755,7 +851,7 @@
    {
     "id": "apple-05-p1",
     "x": 37.1,
-    "y": 40.0,
+    "y": 40,
     "item": "apple-imac",
     "match": "exact",
     "hoverOnly": true
@@ -776,6 +872,12 @@
     "match": "exact",
     "hoverOnly": true
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
   ]
  },
  {
@@ -806,7 +908,7 @@
    },
    {
     "id": "apple-06-p2",
-    "x": 30.0,
+    "x": 30,
     "y": 26.5,
     "item": "sony-ps5",
     "match": "similar",
@@ -830,11 +932,864 @@
    },
    {
     "id": "apple-06-p5",
-    "x": 60.0,
+    "x": 60,
     "y": 56.1,
     "item": "apple-ipad-mini",
     "match": "exact",
     "hoverOnly": true
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-01",
+  "track": "curated",
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "work-monitor"
+  ],
+  "title": "맥 스튜디오와 스튜디오 디스플레이, 홈팟 미니가 놓인 우드 데스크",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1650169075825-1ee9efe6e66a?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 855
+  },
+  "credit": {
+   "author": "Iewek Gnos",
+   "handle": "imkirk",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-computer-monitor-sitting-on-top-of-a-desk-9W3XZElkyEI"
+  },
+  "pins": [
+   {
+    "id": "desk-01-p1",
+    "x": 54,
+    "y": 45,
+    "item": "apple-studio-display",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "desk-01-p2",
+    "x": 82,
+    "y": 72.5,
+    "item": "apple-mac-studio",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "desk-01-p3",
+    "x": 22.5,
+    "y": 78,
+    "item": "hover-apple-homepod-mini",
+    "match": "exact"
+   },
+   {
+    "id": "desk-01-p4",
+    "x": 65,
+    "y": 85.5,
+    "item": "hover-magic-keyboard-black",
+    "match": "exact"
+   },
+   {
+    "id": "desk-01-p5",
+    "x": 87,
+    "y": 82.5,
+    "item": "logitech-mx-master-3s",
+    "match": "similar",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "desk-02",
+  "track": "curated",
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard"
+  ],
+  "title": "월넛 상판과 데스크 매트 위 65% 블랙 커스텀 기계식 키보드",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1584727151652-d09b17ebf23f?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 892
+  },
+  "credit": {
+   "author": "Jessica Lam",
+   "handle": "lovelle",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-computer-keyboard-on-brown-wooden-table-fq-Ks10WtWI"
+  },
+  "pins": [
+   {
+    "id": "desk-02-p1",
+    "x": 51,
+    "y": 44,
+    "item": "hover-custom-65-wob",
+    "match": "exact"
+   },
+   {
+    "id": "desk-02-p2",
+    "x": 38,
+    "y": 8.5,
+    "item": "hover-coiled-aviator-cable",
+    "match": "exact"
+   },
+   {
+    "id": "desk-02-p3",
+    "x": 94.5,
+    "y": 45,
+    "item": "hover-wireless-mouse-black",
+    "match": "similar"
+   },
+   {
+    "id": "desk-02-p4",
+    "x": 5.5,
+    "y": 42,
+    "item": "hover-iphone-pro",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "audio-01",
+  "track": "curated",
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "speaker",
+   "turntable"
+  ],
+  "title": "콘크리트 벽면과 오크 사이드보드 위 우드 하이파이 턴테이블·스피커 존",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1587023705107-290e07a2355a?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 922
+  },
+  "credit": {
+   "author": "Susan Q Yin",
+   "handle": "syinq",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/brown-and-black-speaker-on-brown-wooden-shelf-10xingmjT0A"
+  },
+  "pins": [
+   {
+    "id": "audio-01-p1",
+    "x": 44.5,
+    "y": 58,
+    "item": "hover-oak-bookshelf-speaker",
+    "match": "exact"
+   },
+   {
+    "id": "audio-01-p2",
+    "x": 55.8,
+    "y": 61.5,
+    "item": "hover-oak-turntable",
+    "match": "exact"
+   },
+   {
+    "id": "audio-01-p3",
+    "x": 72.3,
+    "y": 58,
+    "item": "hover-oak-subwoofer",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "audio-02",
+  "track": "curated",
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "speaker",
+   "turntable"
+  ],
+  "title": "USM 할러 사이드보드 위 화이트 북쉘프 스피커와 실버 턴테이블 리스닝 룸",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1763616828279-9d2b3b56e9b8?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 1867
+  },
+  "credit": {
+   "author": "Rochelle Lee",
+   "handle": "bestlifanna",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/living-room-with-artwork-and-record-player-ZtiiefLVQ_M"
+  },
+  "pins": [
+   {
+    "id": "audio-02-p1",
+    "x": 74.5,
+    "y": 57.5,
+    "item": "audioengine-a2",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "audio-02-p2",
+    "x": 57.5,
+    "y": 56,
+    "item": "hover-silver-turntable",
+    "match": "similar"
+   },
+   {
+    "id": "audio-02-p3",
+    "x": 31,
+    "y": 65,
+    "item": "hover-usm-haller-sideboard",
+    "match": "exact"
+   },
+   {
+    "id": "audio-02-p4",
+    "x": 69.5,
+    "y": 12.5,
+    "item": "hover-wall-swing-lamp",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "audio-03",
+  "track": "curated",
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "turntable",
+   "speaker"
+  ],
+  "title": "창가 자작나무 바이닐 수납 랙 위 Audio-Technica 턴테이블과 JBL 스피커",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1697807713008-d6a154a17315?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2100
+  },
+  "credit": {
+   "author": "Clay Banks",
+   "handle": "claybanks",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-record-player-sitting-on-top-of-a-wooden-shelf-3XIIpTy3FNI"
+  },
+  "pins": [
+   {
+    "id": "audio-03-p1",
+    "x": 47,
+    "y": 45.5,
+    "item": "hover-at-lp60x",
+    "match": "exact"
+   },
+   {
+    "id": "audio-03-p2",
+    "x": 55,
+    "y": 64.5,
+    "item": "hover-jbl-charge",
+    "match": "exact"
+   },
+   {
+    "id": "audio-03-p3",
+    "x": 85.5,
+    "y": 76,
+    "item": "hover-birch-vinyl-rack",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "audio-04",
+  "track": "curated",
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "speaker"
+  ],
+  "title": "햇살 드는 테이블 위 마샬 액톤 크림 블루투스 스피커",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1615728199168-55ab4d86dfd3?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Quang Vy",
+   "handle": "quangvy",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/white-and-silver-radio-on-white-textile-sFqLGUYH-I8"
+  },
+  "pins": [
+   {
+    "id": "audio-04-p1",
+    "x": 52,
+    "y": 43,
+    "item": "hover-marshall-acton-cream",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "audio-05",
+  "track": "curated",
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "headphone"
+  ],
+  "title": "알루미늄 스탠드에 거치된 소니 무선 헤드폰과 미니멀 입력 기기",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1548378329-437e1ef34263?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2488
+  },
+  "credit": {
+   "author": "Michael Soledad",
+   "handle": "michsole",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-sony-headphones-hung-on-stand-near-apple-magic-keyboard-and-mouse-dJt4lxWy5nk"
+  },
+  "pins": [
+   {
+    "id": "audio-05-p1",
+    "x": 30,
+    "y": 51.5,
+    "item": "hover-sony-mdr-wireless",
+    "match": "exact"
+   },
+   {
+    "id": "audio-05-p2",
+    "x": 38,
+    "y": 66.5,
+    "item": "hover-aluminum-headphone-stand",
+    "match": "similar"
+   },
+   {
+    "id": "audio-05-p3",
+    "x": 67.5,
+    "y": 78.5,
+    "item": "apple-magic-mouse",
+    "match": "exact",
+    "hoverOnly": true
+   },
+   {
+    "id": "audio-05-p4",
+    "x": 22,
+    "y": 86,
+    "item": "apple-magic-keyboard",
+    "match": "exact",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "camera-01",
+  "track": "curated",
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "snap"
+  ],
+  "title": "원목 선반과 하드커버 북 위 라이카 Q2 블랙과 가죽 리스트 스트랩",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1676276549741-c3de6775e782?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2100
+  },
+  "credit": {
+   "author": "Aleksandrs Karevs",
+   "handle": "ohmycamera",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-camera-sitting-on-top-of-a-book-on-a-table-3CrpRtuFCTE"
+  },
+  "pins": [
+   {
+    "id": "camera-01-p1",
+    "x": 61.5,
+    "y": 45.5,
+    "item": "kream-leica-q2",
+    "match": "exact"
+   },
+   {
+    "id": "camera-01-p2",
+    "x": 27.5,
+    "y": 55.5,
+    "item": "hover-leather-wrist-strap",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "camera-02",
+  "track": "curated",
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "snap"
+  ],
+  "title": "매트 블랙 테이블 위 리코 GR IIIx 컴팩트 스냅 카메라",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1649337024403-298630af6994?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Li Yan",
+   "handle": "yanli247",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-camera-sitting-on-top-of-a-black-table-pGGtoc7n5AM"
+  },
+  "pins": [
+   {
+    "id": "camera-02-p1",
+    "x": 54,
+    "y": 48.5,
+    "item": "kream-ricoh-gr3x",
+    "match": "exact"
+   },
+   {
+    "id": "camera-02-p2",
+    "x": 23,
+    "y": 55,
+    "item": "hover-ricoh-wrist-strap",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "camera-03",
+  "track": "curated",
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "snap",
+   "mirrorless"
+  ],
+  "title": "후지필름 X100 시리즈·미러리스 바디와 DJI 액션캠·고독스 조명 기어 테이블",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1768797767742-353a378404b8?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2100
+  },
+  "credit": {
+   "author": "insung yoon",
+   "handle": "insungpandora",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/collection-of-cameras-lenses-and-radio-equipment-Z7mZmP9AZc8"
+  },
+  "pins": [
+   {
+    "id": "camera-03-p1",
+    "x": 52.5,
+    "y": 52,
+    "item": "kream-fujifilm-x100vi",
+    "match": "similar"
+   },
+   {
+    "id": "camera-03-p2",
+    "x": 74.5,
+    "y": 25,
+    "item": "hover-fujifilm-xt5-1655",
+    "match": "similar"
+   },
+   {
+    "id": "camera-03-p3",
+    "x": 65.5,
+    "y": 66.5,
+    "item": "hover-dji-osmo-action-4",
+    "match": "exact"
+   },
+   {
+    "id": "camera-03-p4",
+    "x": 20.5,
+    "y": 89,
+    "item": "hover-godox-tt350",
+    "match": "exact"
+   },
+   {
+    "id": "camera-03-p5",
+    "x": 72,
+    "y": 83,
+    "item": "hover-godox-xpro",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "camera-04",
+  "track": "curated",
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "mirrorless"
+  ],
+  "title": "소니 α7 III 풀프레임 미러리스와 시그마 35mm F1.2·FE 85mm 단렌즈 셋업",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1621985499238-698dfd45b017?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 2100
+  },
+  "credit": {
+   "author": "Damir Babacic",
+   "handle": "onemorephoto",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-nikon-dslr-camera-on-white-table-UCfTPw4nyr0"
+  },
+  "pins": [
+   {
+    "id": "camera-04-p1",
+    "x": 28,
+    "y": 35,
+    "item": "hover-sony-a7iii",
+    "match": "exact"
+   },
+   {
+    "id": "camera-04-p2",
+    "x": 55.5,
+    "y": 47,
+    "item": "hover-sigma-35-f12",
+    "match": "exact"
+   },
+   {
+    "id": "camera-04-p3",
+    "x": 76,
+    "y": 27,
+    "item": "hover-sony-fe-85-gm",
+    "match": "exact"
+   },
+   {
+    "id": "camera-04-p4",
+    "x": 42,
+    "y": 69,
+    "item": "hover-peak-design-slide",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "camera-05",
+  "track": "curated",
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "mirrorless"
+  ],
+  "title": "틸타 풀 케이지·아토모스 필드 모니터·자이스 시네 줌렌즈 미러리스 리그",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1589872307379-0ffdf9829123?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Grace Brauteseth",
+   "handle": "original_glb",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-dslr-camera-on-white-table-JkHT9lhBfNw"
+  },
+  "pins": [
+   {
+    "id": "camera-05-p1",
+    "x": 55,
+    "y": 24,
+    "item": "hover-atomos-ninja-v",
+    "match": "exact"
+   },
+   {
+    "id": "camera-05-p2",
+    "x": 43,
+    "y": 71,
+    "item": "hover-zeiss-lwz3-21-100",
+    "match": "exact"
+   },
+   {
+    "id": "camera-05-p3",
+    "x": 58,
+    "y": 49,
+    "item": "hover-tilta-cage",
+    "match": "exact"
+   },
+   {
+    "id": "camera-05-p4",
+    "x": 64,
+    "y": 71,
+    "item": "hover-cinema-camera-body",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "edc-01",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "handheld"
+  ],
+  "title": "자연광 아래 스탠드에 거치된 밸브 스팀 덱 휴대용 게이밍 PC",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1654621158365-55fcf7b76fb7?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Petar",
+   "handle": "empedokle",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-nintendo-wii-game-controller-zmqes6OO7R4"
+  },
+  "pins": [
+   {
+    "id": "edc-01-p1",
+    "x": 50,
+    "y": 50,
+    "item": "kream-steam-deck-oled",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "edc-02",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "handheld"
+  ],
+  "title": "ASUS ROG Ally X 휴대용 UMPC 게이밍 핸드헬드 셋업",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1768560896018-186bbf942eda?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 787
+  },
+  "credit": {
+   "author": "Amanz",
+   "handle": "amanz",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/a-handheld-gaming-console-with-a-bright-screen-uIVZ1-gQFn0"
+  },
+  "pins": [
+   {
+    "id": "edc-02-p1",
+    "x": 50,
+    "y": 51,
+    "item": "hover-asus-rog-ally-x",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "edc-03",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "handheld"
+  ],
+  "title": "스톤 테이블 위 닌텐도 스위치 2 핸드헬드 본체 플랫레이",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1749138149339-b744bb979317?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Kamil Switalski",
+   "handle": "8bitspell",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/the-nintendo-switch-2-with-a-red-screen-M2Y8KrVGRqI"
+  },
+  "pins": [
+   {
+    "id": "edc-03-p1",
+    "x": 50,
+    "y": 46.5,
+    "item": "kream-switch-2",
+    "match": "exact"
+   }
+  ]
+ },
+ {
+  "id": "edc-04",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "pocket"
+  ],
+  "title": "레더 테크 오거나이저 파우치와 후지필름 카메라·헤드폰·워치·아이폰 EDC 플랫레이",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1523976246010-56d9a0d2ee66?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 934
+  },
+  "credit": {
+   "author": "Supply",
+   "handle": "supply",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-headphones-beside-camera-on-top-of-wood-xcGSvYOLcwE"
+  },
+  "pins": [
+   {
+    "id": "edc-04-p1",
+    "x": 16,
+    "y": 39,
+    "item": "hover-at-headphones",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p2",
+    "x": 21,
+    "y": 59.5,
+    "item": "hover-fujifilm-xt2",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p3",
+    "x": 50.5,
+    "y": 59,
+    "item": "hover-tech-organizer-pouch",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p4",
+    "x": 44,
+    "y": 78,
+    "item": "hover-bose-soundlink-micro",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p5",
+    "x": 73.5,
+    "y": 78,
+    "item": "hover-iphone-pro",
+    "match": "similar"
+   }
+  ]
+ },
+ {
+  "id": "edc-05",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "pocket"
+  ],
+  "title": "맥북 프로 위 에어팟 프로 2세대와 아이폰 데일리 포켓 플랫레이",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1604212666403-8af98b2081e4?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 1050
+  },
+  "credit": {
+   "author": "Vista Wei",
+   "handle": "weista",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/space-gray-iphone-6-beside-apple-earpods-oLl-PEbpoCg"
+  },
+  "pins": [
+   {
+    "id": "edc-05-p1",
+    "x": 24.5,
+    "y": 61.5,
+    "item": "kream-airpods-pro-2",
+    "match": "similar"
+   },
+   {
+    "id": "edc-05-p2",
+    "x": 66,
+    "y": 59.5,
+    "item": "hover-iphone-pro",
+    "match": "similar"
+   },
+   {
+    "id": "edc-05-p3",
+    "x": 28,
+    "y": 15,
+    "item": "apple-macbook-pro",
+    "match": "exact",
+    "hoverOnly": true
+   }
+  ]
+ },
+ {
+  "id": "edc-06",
+  "track": "curated",
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "pocket"
+  ],
+  "title": "라이트 그레이 울 펠트 매트 위 아이패드 프로와 아이폰 미니멀 포켓 플랫레이",
+  "media": {
+   "kind": "image",
+   "src": "https://images.unsplash.com/photo-1544931735-ed0d62197c33?w=1400&q=85&fm=jpg&fit=max",
+   "width": 1400,
+   "height": 933
+  },
+  "credit": {
+   "author": "Henry Ascroft",
+   "handle": "henryascroft",
+   "license": "Unsplash License",
+   "sourceUrl": "https://unsplash.com/photos/black-ipad-beside-eyeglasses-et76PG7luvw"
+  },
+  "pins": [
+   {
+    "id": "edc-06-p1",
+    "x": 34,
+    "y": 45,
+    "item": "hover-ipad-pro",
+    "match": "exact"
+   },
+   {
+    "id": "edc-06-p2",
+    "x": 63,
+    "y": 34,
+    "item": "hover-iphone-pro",
+    "match": "similar"
+   },
+   {
+    "id": "edc-06-p3",
+    "x": 45,
+    "y": 78.5,
+    "item": "hover-wool-felt-mat",
+    "match": "similar"
    }
   ]
  }

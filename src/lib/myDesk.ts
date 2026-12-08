@@ -1,4 +1,4 @@
-import type { CatalogType, DetailImage, GearCategory, Pin, Setup } from './types';
+import type { CatalogType, DetailImage, GearCategory, Pin, Setup, StyleCategory, SubTag } from './types';
 import { DELTA_URL, KREAM_SEARCH } from './format';
 
 export const MY_DESK_ID = 'my-desk-local';
@@ -24,8 +24,9 @@ export function clampPct(v: number): number {
 }
 
 export function draftToPin(d: DraftPin): Pin {
+  const isKream = d.catalogType === 'kream_tech';
   const keyword = d.kreamKeyword.trim() || `${d.brand} ${d.modelName}`.trim();
-  const deltaOk = d.catalogType === 'kream_tech' && (DELTA_CATEGORIES.includes(d.category) || (d.category === '오디오' && HEADPHONE.test(`${d.brand} ${d.modelName}`)));
+  const deltaOk = isKream && (DELTA_CATEGORIES.includes(d.category) || (d.category === '오디오' && HEADPHONE.test(`${d.brand} ${d.modelName}`)));
   const deltaQuery = `${d.brand} ${d.modelName}`.trim();
   return {
     id: d.id,
@@ -35,11 +36,15 @@ export function draftToPin(d: DraftPin): Pin {
     brand: d.brand.trim(),
     modelName: d.modelName.trim(),
     category: d.category,
-    estimatedPriceKrw: Math.max(0, Math.round(d.estimatedPriceKrw)),
-    priceBasis: '등록자 입력가',
     catalogType: d.catalogType,
-    kreamKeyword: keyword,
-    kreamUrl: KREAM_SEARCH(keyword),
+    ...(isKream
+      ? {
+          estimatedPriceKrw: Math.max(0, Math.round(d.estimatedPriceKrw)),
+          priceBasis: '등록자 입력가',
+          kreamKeyword: keyword,
+          kreamUrl: KREAM_SEARCH(keyword),
+        }
+      : {}),
     ...(deltaOk ? { deltaQuery, deltaUrl: DELTA_URL(deltaQuery) } : {}),
     ...(d.category === '키보드' ? { switchType: TOPRE.test(`${d.brand} ${d.modelName}`) ? ('topre' as const) : ('linear' as const) } : {}),
   };
@@ -49,10 +54,24 @@ export function isDraftComplete(d: DraftPin): boolean {
   return d.brand.trim().length > 0 && d.modelName.trim().length > 0;
 }
 
-export function buildMyDeskSetup(args: { title: string; src: string; width: number; height: number; palette: string[]; pins: Pin[]; detailImages?: DetailImage[] }): Setup {
+export function buildMyDeskSetup(args: {
+  title: string;
+  src: string;
+  width: number;
+  height: number;
+  palette: string[];
+  pins: Pin[];
+  categories?: StyleCategory[];
+  subTags?: SubTag[];
+  detailImages?: DetailImage[];
+}): Setup {
+  const categories: StyleCategory[] = args.categories?.length ? args.categories : ['desk'];
+  const subTags: SubTag[] = args.subTags ?? [];
   return {
     id: MY_DESK_ID,
     track: 'creator',
+    categories,
+    subTags,
     mood: 'walnut',
     pinned: true,
     local: true,

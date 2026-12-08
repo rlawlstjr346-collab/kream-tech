@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-04T11:41:23.666Z",
+ "generatedAt": "2026-12-08T02:27:41.539Z",
  "verification": {
-  "images": 16,
+  "images": 34,
   "detailImages": 3,
   "officialLinks": 4
  },
- "count": 16,
+ "count": 34,
  "setups": [
   {
    "id": "my-desk-001",
@@ -76,6 +76,14 @@
      "kreamKeyword": "허먼밀러 뉴 에어론",
      "kreamUrl": "https://kream.co.kr/search?keyword=%ED%97%88%EB%A8%BC%EB%B0%80%EB%9F%AC%20%EB%89%B4%20%EC%97%90%EC%96%B4%EB%A1%A0"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "sff",
+    "keyboard",
+    "work-monitor"
    ],
    "palette": [
     "#080707",
@@ -183,6 +191,14 @@
      "officialUrl": "https://www.benq.com"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "sff",
+    "keyboard",
+    "work-monitor"
+   ],
    "palette": [
     "#78726D",
     "#575651",
@@ -264,6 +280,12 @@
      "deltaQuery": "Sony WH-1000XM5",
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
    ],
    "palette": [
     "#19252F",
@@ -374,6 +396,12 @@
      "kreamKeyword": "애플 매직 마우스",
      "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%A0%ED%94%8C%20%EB%A7%A4%EC%A7%81%20%EB%A7%88%EC%9A%B0%EC%8A%A4"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
    ],
    "palette": [
     "#120F07",
@@ -491,6 +519,12 @@
      "linkedGearId": "walnut-01-p3"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
+   ],
    "palette": [
     "#1F2917",
     "#8F6F4C",
@@ -586,6 +620,13 @@
      "kreamUrl": "https://kream.co.kr/search?keyword=%EB%8D%B0%EC%8A%A4%ED%81%AC%20%EB%A7%A4%ED%8A%B8",
      "officialUrl": "https://grovemade.com"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "keyboard",
+    "work-monitor"
    ],
    "palette": [
     "#0B0B06",
@@ -693,6 +734,13 @@
      "caption": "아이폰 · 에어팟 프로"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "keyboard",
+    "work-monitor"
+   ],
    "palette": [
     "#020101",
     "#160C0C",
@@ -782,6 +830,12 @@
      "kreamKeyword": "로지텍 MX Master 3S",
      "kreamUrl": "https://kream.co.kr/search?keyword=%EB%A1%9C%EC%A7%80%ED%85%8D%20MX%20Master%203S"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
    ],
    "palette": [
     "#0E1316",
@@ -893,6 +947,13 @@
      "officialUrl": "https://www.hermanmiller.com"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "keyboard",
+    "work-monitor"
+   ],
    "palette": [
     "#232423",
     "#ACA19B",
@@ -987,6 +1048,14 @@
      "kreamUrl": "https://kream.co.kr/search?keyword=%EC%95%84%ED%88%AC%EB%A6%AC%EC%95%84%20%ED%82%A4%EB%9E%A9"
     }
    ],
+   "categories": [
+    "audio",
+    "desk"
+   ],
+   "subTags": [
+    "headphone",
+    "work-monitor"
+   ],
    "palette": [
     "#1C1B17",
     "#312B23",
@@ -1078,6 +1147,14 @@
      "deltaQuery": "LG UltraFine 27",
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=LG%20UltraFine%2027"
     }
+   ],
+   "categories": [
+    "audio",
+    "desk"
+   ],
+   "subTags": [
+    "headphone",
+    "work-monitor"
    ],
    "palette": [
     "#191716",
@@ -1189,6 +1266,12 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
+   ],
    "palette": [
     "#061522",
     "#1C3040",
@@ -1279,6 +1362,12 @@
      "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Sony%20WH-1000XM5"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
+   ],
    "palette": [
     "#978F8A",
     "#BAB5B1",
@@ -1355,6 +1444,13 @@
      "officialUrl": "https://www.artemide.com"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "keyboard",
+    "work-monitor"
+   ],
    "palette": [
     "#B2BFC1",
     "#111211",
@@ -1420,6 +1516,12 @@
      "category": "맥·PC",
      "catalogType": "kream_tech"
     }
+   ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
    ],
    "palette": [
     "#CDCAC8",
@@ -1505,6 +1607,12 @@
      "catalogType": "kream_tech"
     }
    ],
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "work-monitor"
+   ],
    "palette": [
     "#CDC9CB",
     "#A4A1A5",
@@ -1518,6 +1626,1295 @@
     "status": 200,
     "contentType": "image/jpeg",
     "bytes": 302855
+   }
+  },
+  {
+   "id": "desk-01",
+   "track": "curated",
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "sff",
+    "work-monitor"
+   ],
+   "title": "맥 스튜디오와 스튜디오 디스플레이, 홈팟 미니가 놓인 우드 데스크",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1650169075825-1ee9efe6e66a?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 855
+   },
+   "credit": {
+    "author": "Iewek Gnos",
+    "handle": "imkirk",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-computer-monitor-sitting-on-top-of-a-desk-9W3XZElkyEI"
+   },
+   "pins": [
+    {
+     "id": "desk-01-p1",
+     "x": 54,
+     "y": 45,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Studio Display 27형 (표준 유리)",
+     "category": "모니터",
+     "catalogType": "kream_tech",
+     "deltaQuery": "Studio Display",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Studio%20Display"
+    },
+    {
+     "id": "desk-01-p2",
+     "x": 82,
+     "y": 72.5,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Mac Studio (M4 Max)",
+     "category": "맥·PC",
+     "catalogType": "kream_tech",
+     "deltaQuery": "Mac Studio M4 Max",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=Mac%20Studio%20M4%20Max"
+    },
+    {
+     "id": "desk-01-p3",
+     "x": 22.5,
+     "y": 78,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "HomePod mini (화이트)",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "desk-01-p4",
+     "x": 65,
+     "y": 85.5,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (숫자 키패드)",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "desk-01-p5",
+     "x": 87,
+     "y": 82.5,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "MX Master 3S",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#BA926C",
+    "#AB693A",
+    "#EFAD67",
+    "#442812",
+    "#F58F16"
+   ],
+   "tone": "light",
+   "luma": 135,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 146737
+   }
+  },
+  {
+   "id": "desk-02",
+   "track": "curated",
+   "categories": [
+    "desk"
+   ],
+   "subTags": [
+    "keyboard"
+   ],
+   "title": "월넛 상판과 데스크 매트 위 65% 블랙 커스텀 기계식 키보드",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1584727151652-d09b17ebf23f?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 892
+   },
+   "credit": {
+    "author": "Jessica Lam",
+    "handle": "lovelle",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-computer-keyboard-on-brown-wooden-table-fq-Ks10WtWI"
+   },
+   "pins": [
+    {
+     "id": "desk-02-p1",
+     "x": 51,
+     "y": 44,
+     "match": "exact",
+     "brand": "Custom Build",
+     "modelName": "65% 알루미늄 키보드 (WoB)",
+     "category": "키보드",
+     "catalogType": "kream_tech",
+     "switchType": "linear"
+    },
+    {
+     "id": "desk-02-p2",
+     "x": 38,
+     "y": 8.5,
+     "match": "exact",
+     "brand": "Custom Cable",
+     "modelName": "USB-C 코일 항공 케이블",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "desk-02-p3",
+     "x": 94.5,
+     "y": 45,
+     "match": "similar",
+     "brand": "Logitech",
+     "modelName": "무선 에르고노믹 마우스",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "desk-02-p4",
+     "x": 5.5,
+     "y": 42,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "iPhone Pro",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#0C1517",
+    "#2D2F2B",
+    "#6B797C",
+    "#465659",
+    "#56493A"
+   ],
+   "tone": "dark",
+   "luma": 65,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179220
+   }
+  },
+  {
+   "id": "audio-01",
+   "track": "curated",
+   "categories": [
+    "audio"
+   ],
+   "subTags": [
+    "speaker",
+    "turntable"
+   ],
+   "title": "콘크리트 벽면과 오크 사이드보드 위 우드 하이파이 턴테이블·스피커 존",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1587023705107-290e07a2355a?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 922
+   },
+   "credit": {
+    "author": "Susan Q Yin",
+    "handle": "syinq",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/brown-and-black-speaker-on-brown-wooden-shelf-10xingmjT0A"
+   },
+   "pins": [
+    {
+     "id": "audio-01-p1",
+     "x": 44.5,
+     "y": 58,
+     "match": "exact",
+     "brand": "Hi-Fi Audio",
+     "modelName": "우드 북쉘프 스피커",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-01-p2",
+     "x": 55.8,
+     "y": 61.5,
+     "match": "exact",
+     "brand": "Hi-Fi Audio",
+     "modelName": "우드 플린스 턴테이블",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-01-p3",
+     "x": 72.3,
+     "y": 58,
+     "match": "exact",
+     "brand": "Hi-Fi Audio",
+     "modelName": "액티브 우드 서브우퍼",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#3D2B1A",
+    "#5B4631",
+    "#E7C39A",
+    "#FCF9F5",
+    "#957B5E"
+   ],
+   "tone": "dark",
+   "luma": 113,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 195546
+   }
+  },
+  {
+   "id": "audio-02",
+   "track": "curated",
+   "categories": [
+    "audio"
+   ],
+   "subTags": [
+    "speaker",
+    "turntable"
+   ],
+   "title": "USM 할러 사이드보드 위 화이트 북쉘프 스피커와 실버 턴테이블 리스닝 룸",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1763616828279-9d2b3b56e9b8?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 1867
+   },
+   "credit": {
+    "author": "Rochelle Lee",
+    "handle": "bestlifanna",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/living-room-with-artwork-and-record-player-ZtiiefLVQ_M"
+   },
+   "pins": [
+    {
+     "id": "audio-02-p1",
+     "x": 74.5,
+     "y": 57.5,
+     "match": "exact",
+     "brand": "Audioengine",
+     "modelName": "A2+ Wireless",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-02-p2",
+     "x": 57.5,
+     "y": 56,
+     "match": "similar",
+     "brand": "Audio-Technica",
+     "modelName": "다이렉트 드라이브 턴테이블 (실버)",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-02-p3",
+     "x": 31,
+     "y": 65,
+     "match": "exact",
+     "brand": "USM Haller",
+     "modelName": "모듈러 사이드보드",
+     "category": "데스크·선반",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-02-p4",
+     "x": 69.5,
+     "y": 12.5,
+     "match": "similar",
+     "brand": "Artemide",
+     "modelName": "월 스윙암 램프",
+     "category": "조명",
+     "catalogType": "brand_expansion",
+     "officialUrl": "https://www.artemide.com"
+    }
+   ],
+   "palette": [
+    "#B6A487",
+    "#0D0F16",
+    "#987F60",
+    "#534233",
+    "#DBCEB0"
+   ],
+   "tone": "dark",
+   "luma": 107,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 357113
+   }
+  },
+  {
+   "id": "audio-03",
+   "track": "curated",
+   "categories": [
+    "audio"
+   ],
+   "subTags": [
+    "turntable",
+    "speaker"
+   ],
+   "title": "창가 자작나무 바이닐 수납 랙 위 Audio-Technica 턴테이블과 JBL 스피커",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1697807713008-d6a154a17315?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2100
+   },
+   "credit": {
+    "author": "Clay Banks",
+    "handle": "claybanks",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-record-player-sitting-on-top-of-a-wooden-shelf-3XIIpTy3FNI"
+   },
+   "pins": [
+    {
+     "id": "audio-03-p1",
+     "x": 47,
+     "y": 45.5,
+     "match": "exact",
+     "brand": "Audio-Technica",
+     "modelName": "AT-LP60X 풀오토 턴테이블",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-03-p2",
+     "x": 55,
+     "y": 64.5,
+     "match": "exact",
+     "brand": "JBL",
+     "modelName": "Charge 포터블 블루투스 스피커",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-03-p3",
+     "x": 85.5,
+     "y": 76,
+     "match": "exact",
+     "brand": "Birch Craft",
+     "modelName": "자작나무 바이닐 수납 랙",
+     "category": "데스크·선반",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#CDCAC4",
+    "#9D9A92",
+    "#503420",
+    "#15100D",
+    "#7C6959"
+   ],
+   "tone": "dark",
+   "luma": 112,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 454012
+   }
+  },
+  {
+   "id": "audio-04",
+   "track": "curated",
+   "categories": [
+    "audio"
+   ],
+   "subTags": [
+    "speaker"
+   ],
+   "title": "햇살 드는 테이블 위 마샬 액톤 크림 블루투스 스피커",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1615728199168-55ab4d86dfd3?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Quang Vy",
+    "handle": "quangvy",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/white-and-silver-radio-on-white-textile-sFqLGUYH-I8"
+   },
+   "pins": [
+    {
+     "id": "audio-04-p1",
+     "x": 52,
+     "y": 43,
+     "match": "exact",
+     "brand": "Marshall",
+     "modelName": "Acton 블루투스 스피커 (크림)",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#4B3E2F",
+    "#1B1712",
+    "#A98D73",
+    "#745F49",
+    "#CEBDAC"
+   ],
+   "tone": "dark",
+   "luma": 94,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 237656
+   }
+  },
+  {
+   "id": "audio-05",
+   "track": "curated",
+   "categories": [
+    "audio"
+   ],
+   "subTags": [
+    "headphone"
+   ],
+   "title": "알루미늄 스탠드에 거치된 소니 무선 헤드폰과 미니멀 입력 기기",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1548378329-437e1ef34263?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2488
+   },
+   "credit": {
+    "author": "Michael Soledad",
+    "handle": "michsole",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-sony-headphones-hung-on-stand-near-apple-magic-keyboard-and-mouse-dJt4lxWy5nk"
+   },
+   "pins": [
+    {
+     "id": "audio-05-p1",
+     "x": 30,
+     "y": 51.5,
+     "match": "exact",
+     "brand": "Sony",
+     "modelName": "MDR-XB950N1 무선 헤드폰",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-05-p2",
+     "x": 38,
+     "y": 66.5,
+     "match": "similar",
+     "brand": "Satechi",
+     "modelName": "알루미늄 헤드폰 스탠드",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-05-p3",
+     "x": 67.5,
+     "y": 78.5,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Mouse",
+     "category": "맥·PC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "audio-05-p4",
+     "x": 22,
+     "y": 86,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "Magic Keyboard (한국어)",
+     "category": "키보드",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#918B86",
+    "#AEAEAE",
+    "#232723",
+    "#645F58",
+    "#F1F1F1"
+   ],
+   "tone": "light",
+   "luma": 131,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 371534
+   }
+  },
+  {
+   "id": "camera-01",
+   "track": "curated",
+   "categories": [
+    "camera"
+   ],
+   "subTags": [
+    "snap"
+   ],
+   "title": "원목 선반과 하드커버 북 위 라이카 Q2 블랙과 가죽 리스트 스트랩",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1676276549741-c3de6775e782?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2100
+   },
+   "credit": {
+    "author": "Aleksandrs Karevs",
+    "handle": "ohmycamera",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-camera-sitting-on-top-of-a-book-on-a-table-3CrpRtuFCTE"
+   },
+   "pins": [
+    {
+     "id": "camera-01-p1",
+     "x": 61.5,
+     "y": 45.5,
+     "match": "exact",
+     "brand": "Leica",
+     "modelName": "Q2 블랙",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 8390000,
+     "priceBasis": "KREAM 등록 상품 확인 (products/74395)",
+     "kreamKeyword": "라이카 Q2",
+     "kreamUrl": "https://kream.co.kr/products/74395"
+    },
+    {
+     "id": "camera-01-p2",
+     "x": 27.5,
+     "y": 55.5,
+     "match": "exact",
+     "brand": "Leica",
+     "modelName": "가죽 리스트 스트랩",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#272220",
+    "#787B85",
+    "#4D4B4F",
+    "#E5E6EC",
+    "#AD6C40"
+   ],
+   "tone": "dark",
+   "luma": 93,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 418132
+   }
+  },
+  {
+   "id": "camera-02",
+   "track": "curated",
+   "categories": [
+    "camera"
+   ],
+   "subTags": [
+    "snap"
+   ],
+   "title": "매트 블랙 테이블 위 리코 GR IIIx 컴팩트 스냅 카메라",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1649337024403-298630af6994?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Li Yan",
+    "handle": "yanli247",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-camera-sitting-on-top-of-a-black-table-pGGtoc7n5AM"
+   },
+   "pins": [
+    {
+     "id": "camera-02-p1",
+     "x": 54,
+     "y": 48.5,
+     "match": "exact",
+     "brand": "Ricoh",
+     "modelName": "GR IIIx 블랙",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 1859000,
+     "priceBasis": "KREAM 즉시 구매가 확인 (products/161461)",
+     "kreamKeyword": "리코 GR IIIx",
+     "kreamUrl": "https://kream.co.kr/products/161461"
+    },
+    {
+     "id": "camera-02-p2",
+     "x": 23,
+     "y": 55,
+     "match": "exact",
+     "brand": "Ricoh",
+     "modelName": "GS-2 핸드 스트랩",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#222222",
+    "#2E2E2E",
+    "#171717",
+    "#0B0B0B",
+    "#404040"
+   ],
+   "tone": "dark",
+   "luma": 35,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 202977
+   }
+  },
+  {
+   "id": "camera-03",
+   "track": "curated",
+   "categories": [
+    "camera"
+   ],
+   "subTags": [
+    "snap",
+    "mirrorless"
+   ],
+   "title": "후지필름 X100 시리즈·미러리스 바디와 DJI 액션캠·고독스 조명 기어 테이블",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1768797767742-353a378404b8?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2100
+   },
+   "credit": {
+    "author": "insung yoon",
+    "handle": "insungpandora",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/collection-of-cameras-lenses-and-radio-equipment-Z7mZmP9AZc8"
+   },
+   "pins": [
+    {
+     "id": "camera-03-p1",
+     "x": 52.5,
+     "y": 52,
+     "match": "similar",
+     "brand": "Fujifilm",
+     "modelName": "X100VI 블랙",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 2489000,
+     "priceBasis": "KREAM 즉시 구매가 확인 (products/248416)",
+     "kreamKeyword": "후지필름 X100VI",
+     "kreamUrl": "https://kream.co.kr/products/248416"
+    },
+    {
+     "id": "camera-03-p2",
+     "x": 74.5,
+     "y": 25,
+     "match": "similar",
+     "brand": "Fujifilm",
+     "modelName": "X-T5 + XF 16-55mm F2.8",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-03-p3",
+     "x": 65.5,
+     "y": 66.5,
+     "match": "exact",
+     "brand": "DJI",
+     "modelName": "Osmo Action 4",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-03-p4",
+     "x": 20.5,
+     "y": 89,
+     "match": "exact",
+     "brand": "Godox",
+     "modelName": "TT350 미니 플래시",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-03-p5",
+     "x": 72,
+     "y": 83,
+     "match": "exact",
+     "brand": "Godox",
+     "modelName": "XPro 무선 동조기",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#050608",
+    "#1C2226",
+    "#454848",
+    "#74736E",
+    "#B9B2AC"
+   ],
+   "tone": "dark",
+   "luma": 51,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 584782
+   }
+  },
+  {
+   "id": "camera-04",
+   "track": "curated",
+   "categories": [
+    "camera"
+   ],
+   "subTags": [
+    "mirrorless"
+   ],
+   "title": "소니 α7 III 풀프레임 미러리스와 시그마 35mm F1.2·FE 85mm 단렌즈 셋업",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1621985499238-698dfd45b017?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 2100
+   },
+   "credit": {
+    "author": "Damir Babacic",
+    "handle": "onemorephoto",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-nikon-dslr-camera-on-white-table-UCfTPw4nyr0"
+   },
+   "pins": [
+    {
+     "id": "camera-04-p1",
+     "x": 28,
+     "y": 35,
+     "match": "exact",
+     "brand": "Sony",
+     "modelName": "α7 III 풀프레임 미러리스",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-04-p2",
+     "x": 55.5,
+     "y": 47,
+     "match": "exact",
+     "brand": "Sigma",
+     "modelName": "35mm F1.2 DG DN Art",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-04-p3",
+     "x": 76,
+     "y": 27,
+     "match": "exact",
+     "brand": "Sony",
+     "modelName": "FE 85mm F1.4 GM",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-04-p4",
+     "x": 42,
+     "y": 69,
+     "match": "exact",
+     "brand": "Peak Design",
+     "modelName": "Slide Lite 카메라 스트랩",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#070707",
+    "#A7A8A8",
+    "#858789",
+    "#58585A",
+    "#2E2E30"
+   ],
+   "tone": "dark",
+   "luma": 81,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 238083
+   }
+  },
+  {
+   "id": "camera-05",
+   "track": "curated",
+   "categories": [
+    "camera"
+   ],
+   "subTags": [
+    "mirrorless"
+   ],
+   "title": "틸타 풀 케이지·아토모스 필드 모니터·자이스 시네 줌렌즈 미러리스 리그",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1589872307379-0ffdf9829123?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Grace Brauteseth",
+    "handle": "original_glb",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-dslr-camera-on-white-table-JkHT9lhBfNw"
+   },
+   "pins": [
+    {
+     "id": "camera-05-p1",
+     "x": 55,
+     "y": 24,
+     "match": "exact",
+     "brand": "Atomos",
+     "modelName": "Ninja V 5형 필드 모니터",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-05-p2",
+     "x": 43,
+     "y": 71,
+     "match": "exact",
+     "brand": "ZEISS",
+     "modelName": "LWZ.3 21-100mm T2.9-3.9 시네 렌즈",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-05-p3",
+     "x": 58,
+     "y": 49,
+     "match": "exact",
+     "brand": "Tilta",
+     "modelName": "풀 카메라 케이지 & 탑 핸들",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "camera-05-p4",
+     "x": 64,
+     "y": 71,
+     "match": "similar",
+     "brand": "Blackmagic Design",
+     "modelName": "시네마 미러리스 바디 리그",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#E6E8E9",
+    "#DDE0E2",
+    "#201C1E",
+    "#5E5859",
+    "#ABA9A9"
+   ],
+   "tone": "light",
+   "luma": 192,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 123108
+   }
+  },
+  {
+   "id": "edc-01",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "handheld"
+   ],
+   "title": "자연광 아래 스탠드에 거치된 밸브 스팀 덱 휴대용 게이밍 PC",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1654621158365-55fcf7b76fb7?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Petar",
+    "handle": "empedokle",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-nintendo-wii-game-controller-zmqes6OO7R4"
+   },
+   "pins": [
+    {
+     "id": "edc-01-p1",
+     "x": 50,
+     "y": 50,
+     "match": "similar",
+     "brand": "Valve",
+     "modelName": "Steam Deck OLED 1TB",
+     "category": "게이밍",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 989000,
+     "priceBasis": "KREAM 즉시 구매가 확인 (products/214362)",
+     "kreamKeyword": "스팀 덱 OLED",
+     "kreamUrl": "https://kream.co.kr/products/214362"
+    }
+   ],
+   "palette": [
+    "#2D1A0D",
+    "#514847",
+    "#9D9287",
+    "#A36C26",
+    "#DED9D4"
+   ],
+   "tone": "dark",
+   "luma": 95,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 134044
+   }
+  },
+  {
+   "id": "edc-02",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "handheld"
+   ],
+   "title": "ASUS ROG Ally X 휴대용 UMPC 게이밍 핸드헬드 셋업",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1768560896018-186bbf942eda?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 787
+   },
+   "credit": {
+    "author": "Amanz",
+    "handle": "amanz",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/a-handheld-gaming-console-with-a-bright-screen-uIVZ1-gQFn0"
+   },
+   "pins": [
+    {
+     "id": "edc-02-p1",
+     "x": 50,
+     "y": 51,
+     "match": "exact",
+     "brand": "ASUS",
+     "modelName": "ROG Ally X 핸드헬드 PC",
+     "category": "게이밍",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#051B23",
+    "#113E55",
+    "#2158AB",
+    "#AE969C",
+    "#7D3D3B"
+   ],
+   "tone": "dark",
+   "luma": 50,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 163739
+   }
+  },
+  {
+   "id": "edc-03",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "handheld"
+   ],
+   "title": "스톤 테이블 위 닌텐도 스위치 2 핸드헬드 본체 플랫레이",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1749138149339-b744bb979317?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Kamil Switalski",
+    "handle": "8bitspell",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/the-nintendo-switch-2-with-a-red-screen-M2Y8KrVGRqI"
+   },
+   "pins": [
+    {
+     "id": "edc-03-p1",
+     "x": 50,
+     "y": 46.5,
+     "match": "exact",
+     "brand": "Nintendo",
+     "modelName": "Switch 2",
+     "category": "게이밍",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 758000,
+     "priceBasis": "KREAM 즉시 구매가 확인 (products/516516)",
+     "kreamKeyword": "닌텐도 스위치 2",
+     "kreamUrl": "https://kream.co.kr/products/516516"
+    }
+   ],
+   "palette": [
+    "#7A7D83",
+    "#A2A5AB",
+    "#45484A",
+    "#161415",
+    "#B60213"
+   ],
+   "tone": "dark",
+   "luma": 89,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 276369
+   }
+  },
+  {
+   "id": "edc-04",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "pocket"
+   ],
+   "title": "레더 테크 오거나이저 파우치와 후지필름 카메라·헤드폰·워치·아이폰 EDC 플랫레이",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1523976246010-56d9a0d2ee66?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 934
+   },
+   "credit": {
+    "author": "Supply",
+    "handle": "supply",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-headphones-beside-camera-on-top-of-wood-xcGSvYOLcwE"
+   },
+   "pins": [
+    {
+     "id": "edc-04-p1",
+     "x": 16,
+     "y": 39,
+     "match": "exact",
+     "brand": "Audio-Technica",
+     "modelName": "ATH 노이즈캔슬링 헤드폰",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-04-p2",
+     "x": 21,
+     "y": 59.5,
+     "match": "exact",
+     "brand": "Fujifilm",
+     "modelName": "X-T2 미러리스 바디",
+     "category": "카메라·기어",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-04-p3",
+     "x": 50.5,
+     "y": 59,
+     "match": "exact",
+     "brand": "Supply",
+     "modelName": "레더 테크 오거나이저 파우치",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-04-p4",
+     "x": 44,
+     "y": 78,
+     "match": "exact",
+     "brand": "Bose",
+     "modelName": "SoundLink Micro 스피커",
+     "category": "오디오",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-04-p5",
+     "x": 73.5,
+     "y": 78,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "iPhone Pro",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#070807",
+    "#4A3B32",
+    "#1E1F1E",
+    "#9E8577",
+    "#765C4D"
+   ],
+   "tone": "dark",
+   "luma": 60,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 368556
+   }
+  },
+  {
+   "id": "edc-05",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "pocket"
+   ],
+   "title": "맥북 프로 위 에어팟 프로 2세대와 아이폰 데일리 포켓 플랫레이",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1604212666403-8af98b2081e4?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 1050
+   },
+   "credit": {
+    "author": "Vista Wei",
+    "handle": "weista",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/space-gray-iphone-6-beside-apple-earpods-oLl-PEbpoCg"
+   },
+   "pins": [
+    {
+     "id": "edc-05-p1",
+     "x": 24.5,
+     "y": 61.5,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "AirPods Pro 2세대",
+     "category": "오디오",
+     "catalogType": "kream_tech",
+     "estimatedPriceKrw": 359000,
+     "priceBasis": "KREAM 즉시 구매가 확인 (products/80110)",
+     "kreamKeyword": "에어팟 프로 2세대",
+     "kreamUrl": "https://kream.co.kr/products/80110"
+    },
+    {
+     "id": "edc-05-p2",
+     "x": 66,
+     "y": 59.5,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "iPhone Pro",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-05-p3",
+     "x": 28,
+     "y": 15,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "MacBook Pro 14 (M4)",
+     "category": "맥·PC",
+     "catalogType": "kream_tech",
+     "deltaQuery": "MacBook Pro 14 M4",
+     "deltaUrl": "https://delta-versus.rlawlstjr346.workers.dev/?q=MacBook%20Pro%2014%20M4"
+    }
+   ],
+   "palette": [
+    "#78797A",
+    "#5D5957",
+    "#3C4040",
+    "#1D2224",
+    "#C0C1C3"
+   ],
+   "tone": "dark",
+   "luma": 97,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 351286
+   }
+  },
+  {
+   "id": "edc-06",
+   "track": "curated",
+   "categories": [
+    "edc"
+   ],
+   "subTags": [
+    "pocket"
+   ],
+   "title": "라이트 그레이 울 펠트 매트 위 아이패드 프로와 아이폰 미니멀 포켓 플랫레이",
+   "media": {
+    "kind": "image",
+    "src": "https://images.unsplash.com/photo-1544931735-ed0d62197c33?w=1400&q=85&fm=jpg&fit=max",
+    "width": 1400,
+    "height": 933
+   },
+   "credit": {
+    "author": "Henry Ascroft",
+    "handle": "henryascroft",
+    "license": "Unsplash License",
+    "sourceUrl": "https://unsplash.com/photos/black-ipad-beside-eyeglasses-et76PG7luvw"
+   },
+   "pins": [
+    {
+     "id": "edc-06-p1",
+     "x": 34,
+     "y": 45,
+     "match": "exact",
+     "brand": "Apple",
+     "modelName": "iPad Pro",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-06-p2",
+     "x": 63,
+     "y": 34,
+     "match": "similar",
+     "brand": "Apple",
+     "modelName": "iPhone Pro",
+     "category": "모바일·EDC",
+     "catalogType": "kream_tech"
+    },
+    {
+     "id": "edc-06-p3",
+     "x": 45,
+     "y": 78.5,
+     "match": "similar",
+     "brand": "Grovemade",
+     "modelName": "울 펠트 데스크 매트",
+     "category": "데스크·선반",
+     "catalogType": "kream_tech"
+    }
+   ],
+   "palette": [
+    "#C4C5C9",
+    "#DFDFE2",
+    "#9C9B9F",
+    "#1E232A",
+    "#606065"
+   ],
+   "tone": "light",
+   "luma": 164,
+   "verified": {
+    "status": 200,
+    "contentType": "image/jpeg",
+    "bytes": 117848
    }
   }
  ]

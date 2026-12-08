@@ -3,7 +3,15 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import type { Setup } from '@/lib/types';
-import { filterSetups, MOOD_TABS, type MoodTab } from '@/lib/filters';
+import {
+  CATEGORY_LABEL,
+  CATEGORY_TABS,
+  filterSetups,
+  isValidSubTag,
+  SUB_CHIPS,
+  type CategoryTab,
+  type SubTagTab,
+} from '@/lib/filters';
 import { loadMyDesk, type MyDeskRecord } from '@/lib/myDeskStore';
 import { buildMyDeskSetup } from '@/lib/myDesk';
 import { extractPalette } from '@/lib/palette';
@@ -13,27 +21,44 @@ import SetupDetailModal from './SetupDetailModal';
 import ConceptNote from './ConceptNote';
 import MyDeskStudioModal from './MyDeskStudioModal';
 
-
 /** IndexedDB record → Setup with object URLs (main photo + detail cuts). Caller revokes `urls`. */
 async function hydrateMyDesk(rec: MyDeskRecord): Promise<{ setup: Setup; urls: string[] }> {
   const src = URL.createObjectURL(rec.blob);
-  const details = (rec.details ?? []).map((d) => ({ url: URL.createObjectURL(d.blob), caption: d.caption || undefined, linkedGearId: d.linkedGearId }));
+  const details = (rec.details ?? []).map((d) => ({
+    url: URL.createObjectURL(d.blob),
+    caption: d.caption || undefined,
+    linkedGearId: d.linkedGearId,
+  }));
   const img = new Image();
   img.src = src;
   let palette: string[] = [];
   try { await img.decode(); palette = extractPalette(img); } catch { /* keep empty */ }
   return {
-    setup: buildMyDeskSetup({ title: rec.title, src, width: rec.width, height: rec.height, palette, pins: rec.pins, detailImages: details }),
+    setup: buildMyDeskSetup({
+      title: rec.title,
+      src,
+      width: rec.width,
+      height: rec.height,
+      palette,
+      pins: rec.pins,
+      categories: rec.categories,
+      subTags: rec.subTags,
+      detailImages: details,
+    }),
     urls: [src, ...details.map((d) => d.url)],
   };
 }
 
 export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }) {
   const params = useSearchParams();
-  const initialMood = (MOOD_TABS.find((t) => t.id === params.get('mood'))?.id ?? 'all') as MoodTab;
+  const initialCategory = (CATEGORY_TABS.find((t) => t.id === params.get('cat'))?.id ?? 'all') as CategoryTab;
+  const rawSub = params.get('sub');
+  const initialSubTag: SubTagTab =
+    initialCategory !== 'all' && isValidSubTag(initialCategory, rawSub) ? rawSub : 'all';
   const initialView = (['style', 'note'] as const).find((v) => v === params.get('view')) ?? 'style';
 
-  const [mood, setMood] = useState<MoodTab>(initialMood);
+  const [category, setCategory] = useState<CategoryTab>(initialCategory);
+  const [subTag, setSubTag] = useState<SubTagTab>(initialSubTag);
   const [query, setQuery] = useState(params.get('q') ?? '');
   const [view, setView] = useState<View>(initialView);
   const [openId, setOpenId] = useState<string | null>(params.get('setup'));
@@ -56,26 +81,41 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
   // mirror state to the URL without a navigation round-trip (filters must feel 0ms)
   useEffect(() => {
     const sp = new URLSearchParams();
-    if (mood !== 'all') sp.set('mood', mood);
+    if (category !== 'all') sp.set('cat', category);
+    if (category !== 'all' && subTag !== 'all') sp.set('sub', subTag);
     if (query) sp.set('q', query);
     if (view !== 'style') sp.set('view', view);
     if (openId) sp.set('setup', openId);
     const qs = sp.toString();
     window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
-  }, [mood, query, view, openId]);
+  }, [category, subTag, query, view, openId]);
 
-  const allSetups = useMemo(() => (myDesk ? [myDesk.setup, ...seedSetups.filter((s) => !s.pinned)] : seedSetups), [myDesk, seedSetups]);
-  const visible = useMemo(() => filterSetups(allSetups, { mood, query }), [allSetups, mood, query]);
+  const allSetups = useMemo(
+    () => (myDesk ? [myDesk.setup, ...seedSetups.filter((s) => !s.pinned)] : seedSetups),
+    [myDesk, seedSetups],
+  );
+  const visible = useMemo(
+    () => filterSetups(allSetups, { category, subTag, query }),
+    [allSetups, category, subTag, query],
+  );
   const list = visible;
 
   const openIndex = openId ? list.findIndex((s) => s.id === openId) : -1;
   const openSetup = openIndex >= 0 ? list[openIndex] : openId ? allSetups.find((s) => s.id === openId) ?? null : null;
 
   const reset = useCallback(() => {
-    setMood('all');
+    setCategory('all');
+    setSubTag('all');
     setQuery('');
     setView('style');
     setOpenId(null);
+    window.scrollTo({ top: 0 });
+  }, []);
+
+  const selectCategory = useCallback((next: CategoryTab) => {
+    setCategory(next);
+    setSubTag('all');
+    setView('style');
     window.scrollTo({ top: 0 });
   }, []);
 
@@ -88,12 +128,14 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
   const onRegistered = useCallback(async (rec: MyDeskRecord) => {
     setMyDesk(await hydrateMyDesk(rec));
     setStudioOpen(false);
-    setMood('all');
+    setCategory('all');
+    setSubTag('all');
     setQuery('');
     setView('style');
     window.scrollTo({ top: 0 });
   }, []);
 
+  const subChips = category !== 'all' ? SUB_CHIPS[category] : null;
 
   return (
     <div className="min-h-dvh bg-canvas">
@@ -102,8 +144,8 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
         onView={(v) => { setView(v); window.scrollTo({ top: 0 }); }}
         query={query}
         onQuery={(q) => { setQuery(q); if (view !== 'style') setView('style'); }}
-        mood={mood}
-        onMood={(m) => { setMood(m); if (view !== 'style') setView('style'); window.scrollTo({ top: 0 }); }}
+        category={category}
+        onCategory={selectCategory}
         onReset={reset}
         onOpenStudio={() => setStudioOpen(true)}
       />
@@ -113,8 +155,37 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
           <ConceptNote />
         ) : (
           <>
-            <h1 className="sr-only">{`KREAM TECH 데스크 셋업 ${visible.length}`}</h1>
-            <div className="h-6" aria-hidden />
+            <h1 className="sr-only">{`KREAM TECH 스타일 아카이브 ${visible.length}`}</h1>
+            {subChips ? (
+              <div
+                data-testid="sub-chip-bar"
+                role="tablist"
+                aria-label={`${CATEGORY_LABEL[category as Exclude<CategoryTab, 'all'>]} 하위 하드웨어`}
+                className="no-scrollbar flex items-center gap-2 overflow-x-auto py-4"
+              >
+                {([{ id: 'all' as const, label: '전체' }, ...subChips]).map((chip) => {
+                  const active = subTag === chip.id;
+                  return (
+                    <button
+                      key={chip.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setSubTag(chip.id)}
+                      className={`h-8 shrink-0 whitespace-nowrap rounded-full px-3.5 text-[12.5px] tracking-[-0.01em] transition-[background-color,color,border-color,transform] duration-150 [transition-timing-function:var(--ease-tactile-out)] active:scale-[0.975] ${
+                        active
+                          ? 'bg-[#F4F4F5] font-semibold text-[#09090B]'
+                          : 'border border-white/[0.08] bg-white/[0.03] font-medium text-[#A1A1AA] hover:border-white/[0.16] hover:text-white'
+                      }`}
+                    >
+                      {chip.label}
+                    </button>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="h-6" aria-hidden />
+            )}
             <SetupWall
               setups={list}
               onOpen={setOpenId}

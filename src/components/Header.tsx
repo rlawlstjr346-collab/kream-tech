@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Wordmark from './Wordmark';
 import { IconClose, IconPlus, IconSearch } from './icons';
-import { MOOD_TABS, type MoodTab } from '@/lib/filters';
+import { CATEGORY_TABS, type CategoryTab } from '@/lib/filters';
 
 export type View = 'style' | 'note';
 
@@ -12,8 +12,8 @@ interface Props {
   onView: (v: View) => void;
   query: string;
   onQuery: (q: string) => void;
-  mood: MoodTab;
-  onMood: (m: MoodTab) => void;
+  category: CategoryTab;
+  onCategory: (c: CategoryTab) => void;
   onReset: () => void;
   onOpenStudio: () => void;
 }
@@ -37,16 +37,16 @@ export default function Header(p: Props) {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const renderMoodButtons = () =>
-    MOOD_TABS.map((t) => {
-      const active = p.view === 'style' && p.mood === t.id;
+  const renderCategoryButtons = () =>
+    CATEGORY_TABS.map((t) => {
+      const active = p.view === 'style' && p.category === t.id;
       return (
         <button
           key={t.id}
           type="button"
           role="tab"
           aria-selected={active}
-          onClick={() => p.onMood(t.id)}
+          onClick={() => p.onCategory(t.id)}
           className={`shrink-0 whitespace-nowrap text-[13.5px] tracking-[-0.01em] transition-colors duration-150 ${
             active ? 'font-semibold text-white' : 'font-medium text-[#71717A] hover:text-[#D4D4D8]'
           }`}
@@ -59,7 +59,7 @@ export default function Header(p: Props) {
   return (
     <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-[#08090A]/88 backdrop-blur-xl">
       <div className="mx-auto flex h-14 max-w-[var(--content-max)] items-center justify-between gap-3 px-[var(--gutter)]">
-        {/* Left cluster: Wordmark + hairline divider + 4 mood filters */}
+        {/* Left cluster: Wordmark + hairline divider + 5 category tabs */}
         <div className="flex min-w-0 items-center">
           <button type="button" onClick={p.onReset} className="shrink-0 rounded-sm" aria-label="KREAM TECH 홈 · 필터 초기화">
             <Wordmark />
@@ -67,8 +67,8 @@ export default function Header(p: Props) {
 
           <span aria-hidden className="mx-4 hidden h-3.5 w-px shrink-0 bg-white/[0.12] md:block" />
 
-          <div className="hidden items-center gap-5 md:flex" role="tablist" aria-label="무드">
-            {renderMoodButtons()}
+          <div className="hidden items-center gap-5 md:flex" role="tablist" aria-label="테크 스타일 카테고리">
+            {renderCategoryButtons()}
           </div>
         </div>
 
@@ -167,9 +167,9 @@ export default function Header(p: Props) {
         </div>
       )}
 
-      {/* Mobile (<768px) mood strip — thin horizontal scroll, no divider border or underline */}
-      <div className="no-scrollbar flex h-9 items-center gap-5 overflow-x-auto px-[var(--gutter)] pb-1 md:hidden" role="tablist" aria-label="무드">
-        {renderMoodButtons()}
+      {/* Mobile (<768px) category strip — thin horizontal scroll, no divider border or underline */}
+      <div className="no-scrollbar flex h-9 items-center gap-5 overflow-x-auto px-[var(--gutter)] pb-1 md:hidden" role="tablist" aria-label="테크 스타일 카테고리">
+        {renderCategoryButtons()}
       </div>
     </header>
   );
