@@ -197,7 +197,7 @@ export default function KreamTechApp({ setups: seedSetups }: { setups: Setup[] }
       </main>
 
       <footer className="mx-auto mt-16 max-w-[var(--content-max)] border-t border-line px-[var(--gutter)] py-8 text-[12px] leading-5 text-ink-muted">
-        <p>KREAM과 제휴되지 않은 개인 포트폴리오 · 사진 Unsplash · Flickr CC · Wikimedia · 가격은 추정치</p>
+        <p>KREAM과 제휴되지 않은 개인 기획 프로토타입 · 커뮤니티 실사용 아카이브</p>
       </footer>
 
       {openSetup && (

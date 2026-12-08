@@ -23,12 +23,12 @@ const setups: Setup[] = seed.setups;
 const allPins = setups.flatMap((s) => s.pins.map((p) => ({ s, p })));
 
 describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () => {
-  it('contains all 16 preserved setups + 18 new real setups (34 total), MY DESK pinned first, every tile credited by @handle', () => {
+  it('contains 34 real setups (MY DESK + 33 local Reddit setups), MY DESK pinned first, every tile credited by @handle', () => {
     expect(setups).toHaveLength(34);
     expect(seed.count).toBe(34);
     expect(setups.every((s) => s.media.kind === 'image')).toBe(true);
     for (const s of setups) {
-      expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._]+$/i);
+      expect(s.credit.handle, s.id).toMatch(/^[a-z0-9._-]+$/i);
       expect(s.categories.length, s.id).toBeGreaterThanOrEqual(1);
       expect(s.subTags.length, s.id).toBeGreaterThanOrEqual(1);
       for (const c of s.categories) expect(STYLE_CATEGORIES).toContain(c);
@@ -47,22 +47,16 @@ describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () =>
     }
   });
 
-  it('preserves all 16 original setups and cross-maps the 2 music studio setups to 오디오 > 헤드폰 · 작업 & 데스크테리어', () => {
-    const legacyIds = [
-      'my-desk-001', 'apple-02', 'apple-03', 'apple-04',
-      'walnut-01', 'walnut-02', 'walnut-03', 'walnut-04',
-      'mono-01', 'mono-02', 'mono-03', 'mono-04',
-      'mono-05', 'mono-06', 'apple-05', 'apple-06',
-    ];
-    for (const id of legacyIds) {
-      expect(setups.some((s) => s.id === id), id).toBe(true);
-    }
-    for (const id of ['mono-02', 'mono-03']) {
-      const s = setups.find((x) => x.id === id)!;
-      expect(s.categories).toContain('audio');
-      expect(s.categories).toContain('desk');
-      expect(s.subTags).toContain('headphone');
-    }
+  it('preserves MY DESK untouched and cross-maps multi-genre real setups cleanly', () => {
+    expect(setups.some((s) => s.id === 'my-desk-001')).toBe(true);
+    const musicDesk = setups.find((x) => x.id === 'audio-10')!;
+    expect(musicDesk.categories).toContain('audio');
+    expect(musicDesk.categories).toContain('desk');
+    expect(musicDesk.subTags).toContain('headphone');
+    const switchDesk = setups.find((x) => x.id === 'desk-09')!;
+    expect(switchDesk.categories).toContain('desk');
+    expect(switchDesk.categories).toContain('edc');
+    expect(switchDesk.subTags).toContain('handheld');
   });
 
   it('has zero duplicate setup ids and zero duplicate pin ids', () => {
@@ -72,13 +66,17 @@ describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () =>
     expect(new Set(pinIds).size).toBe(pinIds.length);
   });
 
-  it('every setup carries a 5-colour HEX palette, credit and verified media', () => {
+  it('every setup carries a 5-colour HEX palette, credit and verified local media', () => {
     for (const s of setups) {
       expect(s.palette).toHaveLength(5);
       s.palette.forEach((h) => expect(h).toMatch(/^#[0-9A-F]{6}$/));
       expect(s.credit.author.length).toBeGreaterThan(0);
-      if (s.media.src.startsWith('/images/')) expect(s.credit.license).toBe('본인 촬영');
-      else expect(s.credit.sourceUrl).toMatch(/^https:\/\//);
+      if (s.id === 'my-desk-001') {
+        expect(s.credit.license).toBe('본인 촬영');
+      } else {
+        expect(s.credit.license, s.id).toMatch(/^Reddit 커뮤니티 실사용 \(r\/[A-Za-z0-9_]+\)$/);
+        expect(s.credit.sourceUrl, s.id).toMatch(/^https:\/\/www\.reddit\.com\/r\//);
+      }
       expect((s as Setup & { verified: { status: number; contentType: string } }).verified.status).toBe(200);
       expect((s as Setup & { verified: { status: number; contentType: string } }).verified.contentType).toMatch(/^image\//);
     }
@@ -124,44 +122,41 @@ describe('① seed schema (4대 카테고리 × 하위 하드웨어 칩)', () =>
     }
   });
 
-  it('detail cuts: verified Unsplash URLs, max 4 per setup, links point at real pins', () => {
-    const withDetails = setups.filter((s) => s.detailImages?.length);
-    expect(withDetails.length).toBeGreaterThan(0);
-    for (const s of withDetails) {
-      expect(s.detailImages!.length).toBeLessThanOrEqual(4);
-      for (const d of s.detailImages!) {
-        expect(new URL(d.url).hostname).toBe('images.unsplash.com');
-        if (d.linkedGearId) expect(s.pins.map((p) => p.id)).toContain(d.linkedGearId);
-      }
+  it('zero images.unsplash.com stock URLs survive anywhere in seed, source, or src/', () => {
+    const filesToCheck = [
+      'public/data/setups-seed.json',
+      'scripts/seed-source.json',
+      'src/app/layout.tsx',
+      'src/app/page.tsx',
+      ...fs.readdirSync(path.join(ROOT, 'src/components')).map((f) => `src/components/${f}`),
+      ...fs.readdirSync(path.join(ROOT, 'src/lib')).map((f) => `src/lib/${f}`),
+    ];
+    for (const rel of filesToCheck) {
+      const text = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+      expect(text, rel).not.toContain('images.unsplash.com');
     }
+    const appSrc = fs.readFileSync(path.join(ROOT, 'src/components/KreamTechApp.tsx'), 'utf8');
+    expect(appSrc).toContain('KREAM과 제휴되지 않은 개인 기획 프로토타입 · 커뮤니티 실사용 아카이브');
+    expect(appSrc).not.toMatch(/Unsplash/i);
   });
 });
 
 describe('② URL integrity', () => {
-  it('media URLs are verified open-license photo URLs (Unsplash / Flickr CC / Wikimedia Commons), or an own photo shipped in public/images', () => {
-    const allowedHosts = new Set(['images.unsplash.com', 'live.staticflickr.com', 'upload.wikimedia.org', 'thumb.wikimedia.org']);
+  it('all media are locally stored in public/images/ (my-desk.jpg + /images/reddit/*.jpg) with zero external hotlinks', () => {
     for (const s of setups) {
-      if (s.media.src.startsWith('/images/')) {
-        expect(fs.existsSync(path.join(ROOT, 'public', s.media.src)), s.media.src).toBe(true);
-        continue;
+      if (s.id === 'my-desk-001') {
+        expect(s.media.src).toBe('/images/my-desk.jpg');
+      } else {
+        expect(s.media.src, s.id).toMatch(/^\/images\/reddit\/[a-z0-9-]+\.jpg$/);
       }
-      const u = new URL(s.media.src);
-      expect(u.protocol).toBe('https:');
-      expect(allowedHosts.has(u.hostname) || /\.staticflickr\.com$/.test(u.hostname), `${s.id} ${u.hostname}`).toBe(true);
-      if (u.hostname === 'images.unsplash.com') {
-        expect(u.pathname).toMatch(/^\/photo-[\w-]+$/);
-        expect(u.searchParams.get('w')).toBe('1400');
-        expect(u.searchParams.get('q')).toBe('85');
-      }
-      expect(s.credit.license, s.id).toMatch(/^(Unsplash License|CC BY|CC0|Public Domain)/);
+      expect(fs.existsSync(path.join(ROOT, 'public', s.media.src)), s.media.src).toBe(true);
       expect(s.media.width).toBeGreaterThan(0);
       expect(s.media.height).toBeGreaterThan(0);
     }
   });
 
-  it('KREAM links are verified /products/<id> (all new setups) or preserved search URLs (legacy setups)', () => {
-    const newSetups = setups.slice(16);
-    for (const s of newSetups) {
+  it('KREAM links are verified /products/<id> (community setups) or preserved search URLs (my-desk-001)', () => {
+    for (const s of setups.filter((x) => x.id !== 'my-desk-001')) {
       for (const p of s.pins) {
         if (!p.kreamUrl) continue;
         expect(p.kreamUrl, `${s.id} ${p.id}`).toMatch(/^https:\/\/kream\.co\.kr\/products\/\d+$/);
@@ -262,8 +257,9 @@ describe('④ pin coordinates, 2-tier filter & tone+category interleave', () => 
     // Korean search synonyms across genres
     expect(filterSetups(setups, { category: 'all', query: '맥미니' }).length).toBeGreaterThan(0);
     expect(filterSetups(setups, { category: 'all', query: '허먼밀러' }).every((s) => s.pins.some((p) => p.brand === 'Herman Miller'))).toBe(true);
-    expect(filterSetups(setups, { category: 'all', query: '스팀덱' }).some((s) => s.id === 'edc-01')).toBe(true);
-    expect(filterSetups(setups, { category: 'all', query: '후지필름' }).some((s) => s.id === 'camera-02')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '스위치' }).some((s) => s.id === 'desk-09')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '라이카' }).some((s) => s.id === 'camera-02')).toBe(true);
+    expect(filterSetups(setups, { category: 'all', query: '리코' }).some((s) => s.id === 'camera-01')).toBe(true);
     expect(filterSetups(setups, { category: 'all', query: '턴테이블' }).length).toBeGreaterThanOrEqual(3);
   });
 });

@@ -57,1785 +57,1702 @@
   ]
  },
  {
-  "id": "apple-02",
-  "track": "curated",
-  "mood": "apple",
-  "title": "오크 선반 아래 Mac mini가 놓인 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1762983870490-63e5ba07105b?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1867
-  },
-  "credit": {
-   "author": "Faizur Rehman",
-   "handle": "fazurrehman",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/modern-home-office-desk-setup-with-computer-and-plants-xqh-RlfJVx4"
-  },
-  "pins": [
-   {
-    "id": "apple-02-p1",
-    "x": 65,
-    "y": 49,
-    "item": "apple-studio-display",
-    "match": "similar"
-   },
-   {
-    "id": "apple-02-p2",
-    "x": 53,
-    "y": 61,
-    "item": "apple-mac-mini-m4",
-    "match": "similar"
-   },
-   {
-    "id": "apple-02-p3",
-    "x": 50,
-    "y": 64,
-    "item": "keychron-q1-pro",
-    "match": "similar"
-   },
-   {
-    "id": "apple-02-p4",
-    "x": 58,
-    "y": 64,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   },
-   {
-    "id": "apple-02-p5",
-    "x": 68,
-    "y": 38,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "sff",
-   "keyboard",
-   "work-monitor"
-  ]
- },
- {
-  "id": "apple-03",
-  "track": "curated",
-  "mood": "apple",
-  "title": "와이드 모니터와 맥북 프로",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1545665277-5937489579f2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Joshua Aragon",
-   "handle": "goshua13",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/laptop-and-monitor-displaying-code-workspace-BMnhuwFYr7w"
-  },
-  "pins": [
-   {
-    "id": "apple-03-p1",
-    "x": 50,
-    "y": 25,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "apple-03-p2",
-    "x": 45,
-    "y": 70,
-    "item": "apple-macbook-pro",
-    "match": "exact"
-   },
-   {
-    "id": "apple-03-p3",
-    "x": 5,
-    "y": 77,
-    "item": "sony-wh1000xm5",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "apple-04",
-  "track": "curated",
-  "mood": "apple",
-  "title": "세로 모니터와 맥북 프로 트리플 스크린",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1542315192-1f61a1792f33?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Jannis Brandt",
-   "handle": "jannisbrandt",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/turned-on-flat-screen-monitors-and-macbook-pro-4mHaSX8zvJI"
-  },
-  "pins": [
-   {
-    "id": "apple-04-p1",
-    "x": 25,
-    "y": 30,
-    "item": "lg-dualup",
-    "match": "similar"
-   },
-   {
-    "id": "apple-04-p2",
-    "x": 46,
-    "y": 25,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "apple-04-p3",
-    "x": 72,
-    "y": 32,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "apple-04-p4",
-    "x": 49,
-    "y": 61,
-    "item": "apple-magic-keyboard",
-    "match": "exact"
-   },
-   {
-    "id": "apple-04-p5",
-    "x": 62,
-    "y": 57,
-    "item": "apple-magic-mouse",
-    "match": "exact"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "walnut-01",
-  "track": "curated",
-  "mood": "walnut",
-  "title": "식물 사이 원목 모니터 라이저",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1628702111864-3a335c9c016d?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 700
-  },
-  "credit": {
-   "author": "Amari James",
-   "handle": "greaterbythehour2020",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-brown-wooden-desk-NVDNGQw2Wwg"
-  },
-  "pins": [
-   {
-    "id": "walnut-01-p1",
-    "x": 51,
-    "y": 40,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-01-p2",
-    "x": 52,
-    "y": 72,
-    "item": "sony-wh1000xm5",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-01-p3",
-    "x": 50,
-    "y": 85,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-01-p4",
-    "x": 66,
-    "y": 87,
-    "item": "apple-magic-mouse",
-    "match": "exact"
-   },
-   {
-    "id": "walnut-01-p5",
-    "x": 38,
-    "y": 64,
-    "item": "grovemade-monitor-stand",
-    "match": "similar"
-   }
-  ],
-  "detailImages": [
-   {
-    "url": "https://images.unsplash.com/photo-1628702112874-2e8c6808a3b1?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "키보드 · 우드 손목 받침",
-    "linkedGearId": "walnut-01-p3"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "walnut-02",
-  "track": "curated",
-  "mood": "walnut",
-  "title": "월넛 스탠드 위 맥북과 레트로 키캡",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1758640920659-0bb864175983?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "LOGAN WEAVER",
-   "handle": "lgnwvr",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-modern-desk-setup-with-laptop-and-books-xjyHDnA93Pk"
-  },
-  "pins": [
-   {
-    "id": "walnut-02-p1",
-    "x": 30,
-    "y": 47,
-    "item": "keychron-q1-pro",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-02-p2",
-    "x": 42,
-    "y": 28,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-02-p3",
-    "x": 72,
-    "y": 47,
-    "item": "apple-airpods-max",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-02-p4",
-    "x": 40,
-    "y": 62,
-    "item": "grovemade-desk-pad",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard",
-   "work-monitor"
-  ]
- },
- {
-  "id": "walnut-03",
-  "track": "curated",
-  "mood": "walnut",
-  "title": "펠트 매트 위 로우프로파일 키보드와 맥북",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1736102790530-7c08d19911d4?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Jacob",
-   "handle": "kowalsky_studios_",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-and-a-laptop-on-it-GullDyp-j10"
-  },
-  "pins": [
-   {
-    "id": "walnut-03-p1",
-    "x": 22,
-    "y": 48,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-03-p2",
-    "x": 40,
-    "y": 18,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-03-p3",
-    "x": 57,
-    "y": 57,
-    "item": "keychron-k3-pro",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-03-p4",
-    "x": 69,
-    "y": 49,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   }
-  ],
-  "detailImages": [
-   {
-    "url": "https://images.unsplash.com/photo-1736102790508-7ea2b19d6183?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "로우프로파일 키보드",
-    "linkedGearId": "walnut-03-p3"
-   },
-   {
-    "url": "https://images.unsplash.com/photo-1736102790521-dac1502db9ba?w=1400&q=85&fm=jpg&fit=max",
-    "caption": "아이폰 · 에어팟 프로"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard",
-   "work-monitor"
-  ]
- },
- {
-  "id": "walnut-04",
-  "track": "curated",
-  "mood": "walnut",
-  "title": "스크린바 아래 월넛 상판 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1659958661414-59d7bd483853?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
-  },
-  "credit": {
-   "author": "Rafal Jedrzejek",
-   "handle": "snik3rs",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-on-a-desk-wCgkkP0xVK4"
-  },
-  "pins": [
-   {
-    "id": "walnut-04-p1",
-    "x": 25,
-    "y": 24,
-    "item": "benq-screenbar-halo",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-04-p2",
-    "x": 40,
-    "y": 38,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-04-p3",
-    "x": 35,
-    "y": 62,
-    "item": "keychron-k3-pro",
-    "match": "similar"
-   },
-   {
-    "id": "walnut-04-p4",
-    "x": 45,
-    "y": 64,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-01",
-  "track": "curated",
-  "mood": "mono",
-  "title": "세로 모니터와 키라이트가 있는 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1616440347437-b1c73416efc2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Roberto Nickson",
-   "handle": "rpnickson",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-flat-screen-computer-monitor-on-white-wooden-desk-Gvm2wM3V5PA"
-  },
-  "pins": [
-   {
-    "id": "mono-01-p1",
-    "x": 35,
-    "y": 50,
-    "item": "lg-dualup",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p2",
-    "x": 62,
-    "y": 45,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p3",
-    "x": 50,
-    "y": 72,
-    "item": "keychron-q1-pro",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p4",
-    "x": 65,
-    "y": 75,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   },
-   {
-    "id": "mono-01-p5",
-    "x": 5,
-    "y": 72,
-    "item": "herman-miller-aeron",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard",
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-02",
-  "track": "curated",
-  "mood": "mono",
-  "title": "자연광 홈 스튜디오",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1794645808003-4bcdf6fa9590?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Hanna Lazar",
-   "handle": "potokvarte",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/home-music-studio-with-desk-equipment-ldySpw0PySY"
-  },
-  "pins": [
-   {
-    "id": "mono-02-p1",
-    "x": 13,
-    "y": 20,
-    "item": "adam-t7v",
-    "match": "similar"
-   },
-   {
-    "id": "mono-02-p2",
-    "x": 45,
-    "y": 35,
-    "item": "apple-macbook-pro",
-    "match": "similar"
-   },
-   {
-    "id": "mono-02-p3",
-    "x": 20,
-    "y": 55,
-    "item": "sony-mdr-mv1",
-    "match": "similar"
-   },
-   {
-    "id": "mono-02-p4",
-    "x": 88,
-    "y": 55,
-    "item": "arturia-keylab-49",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "audio",
-   "desk"
-  ],
-  "subTags": [
-   "headphone",
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-03",
-  "track": "curated",
-  "mood": "mono",
-  "title": "KRK 스피커와 88건반 작업실",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1681683967405-7efef2cd810c?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 999
-  },
-  "credit": {
-   "author": "Techivation",
-   "handle": "techivation",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-keyboard-and-a-monitor-RINfyuHMZLg"
-  },
-  "pins": [
-   {
-    "id": "mono-03-p1",
-    "x": 13,
-    "y": 32,
-    "item": "krk-rokit-5",
-    "match": "exact"
-   },
-   {
-    "id": "mono-03-p2",
-    "x": 55,
-    "y": 68,
-    "item": "ni-komplete-kontrol-s61",
-    "match": "similar"
-   },
-   {
-    "id": "mono-03-p3",
-    "x": 64,
-    "y": 56,
-    "item": "ua-apollo-twin-x",
-    "match": "similar"
-   },
-   {
-    "id": "mono-03-p4",
-    "x": 55,
-    "y": 12,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "audio",
-   "desk"
-  ],
-  "subTags": [
-   "headphone",
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-04",
-  "track": "curated",
-  "mood": "mono",
-  "title": "LG 모니터와 노트북 클램쉘 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1537432376769-00f5c2f4c8d2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1120
-  },
-  "credit": {
-   "author": "Pakata Goh",
-   "handle": "pakata",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/laptop-computer-beside-monitor-with-keyboard-and-mouse-EJMTKCZ00I0"
-  },
-  "pins": [
-   {
-    "id": "mono-04-p1",
-    "x": 60,
-    "y": 25,
-    "item": "lg-ultrafine-27",
-    "match": "similar"
-   },
-   {
-    "id": "mono-04-p2",
-    "x": 88,
-    "y": 55,
-    "item": "lenovo-thinkpad-x1",
-    "match": "similar"
-   },
-   {
-    "id": "mono-04-p3",
-    "x": 55,
-    "y": 88,
-    "item": "logitech-mx-keys-mini",
-    "match": "similar"
-   },
-   {
-    "id": "mono-04-p4",
-    "x": 70,
-    "y": 90,
-    "item": "logitech-mx-master-3s",
-    "match": "similar"
-   },
-   {
-    "id": "mono-04-p5",
-    "x": 12,
-    "y": 72,
-    "item": "sony-wh1000xm5",
-    "match": "similar"
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-05",
-  "track": "curated",
-  "mood": "mono",
-  "title": "창가 화이트 책상 위 Thunderbolt Display와 세로 거치 맥북",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1569960509009-41e22aeb5b6c?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 930
-  },
-  "credit": {
-   "author": "Viktor Ritsvall",
-   "handle": "ritsvall",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/flat-screen-computer-monitor-inside-room-gD1KwZtDjiw"
-  },
-  "pins": [
-   {
-    "id": "mono-05-p1",
-    "x": 52.1,
-    "y": 46.2,
-    "item": "apple-thunderbolt-display",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-05-p2",
-    "x": 80.7,
-    "y": 55.9,
-    "item": "apple-macbook-pro",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-05-p3",
-    "x": 39.3,
-    "y": 68.8,
-    "item": "apple-magic-keyboard-numeric",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-05-p4",
-    "x": 51.6,
-    "y": 71.5,
-    "item": "apple-magic-mouse",
-    "match": "exact",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-05-p5",
-    "x": 71.8,
-    "y": 75.3,
-    "item": "sony-wh1000xm5",
-    "match": "similar",
-    "hoverOnly": true
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "work-monitor"
-  ]
- },
- {
-  "id": "mono-06",
-  "track": "curated",
-  "mood": "mono",
-  "title": "화이트 스피커와 실버 암 램프가 놓인 모노톤 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1711374704947-2b9cf5958311?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Li Zhang",
-   "handle": "sunx",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-desk-with-a-monitor-and-speakers-on-it-ECizJXjY3sI"
-  },
-  "pins": [
-   {
-    "id": "mono-06-p1",
-    "x": 79.3,
-    "y": 62.2,
-    "item": "audioengine-a2",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-06-p2",
-    "x": 20.4,
-    "y": 78.8,
-    "item": "keychron-q1-pro",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-06-p3",
-    "x": 59.3,
-    "y": 60.6,
-    "item": "logitech-mx-master-3s",
-    "match": "similar",
-    "hoverOnly": true
-   },
-   {
-    "id": "mono-06-p4",
-    "x": 60,
-    "y": 18.2,
-    "item": "artemide-tolomeo",
-    "match": "exact",
-    "hoverOnly": true
-   }
-  ],
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard",
-   "work-monitor"
-  ]
- },
- {
-  "id": "apple-05",
-  "track": "curated",
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "sff",
-   "keyboard",
-   "work-monitor"
-  ],
-  "mood": "apple",
-  "title": "블라인드 햇살 아래 라이트룸 작업 화면과 맥 스튜디오·스크린바가 놓인 실사용 방 데스크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1766642793344-34196c406643?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 788
-  },
-  "credit": {
-   "author": "wang binghua",
-   "handle": "wangbinghua",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-setup-with-a-city-skyline-on-screen-y0XR7ahtfgI"
-  },
-  "pins": [
-   {
-    "id": "apple-05-p1",
-    "x": 52,
-    "y": 46,
-    "item": "apple-studio-display",
-    "match": "exact",
-    "hoverOnly": true
-   },
-   {
-    "id": "apple-05-p2",
-    "x": 28.5,
-    "y": 69,
-    "item": "hover-mac-studio",
-    "match": "exact"
-   },
-   {
-    "id": "apple-05-p3",
-    "x": 53,
-    "y": 28,
-    "item": "benq-screenbar-halo",
-    "match": "exact"
-   },
-   {
-    "id": "apple-05-p4",
-    "x": 52.5,
-    "y": 76,
-    "item": "hover-cherry-mechanical-kb",
-    "match": "exact"
-   },
-   {
-    "id": "apple-05-p5",
-    "x": 73,
-    "y": 69.5,
-    "item": "sony-wh1000xm5",
-    "match": "similar",
-    "hoverOnly": true
-   }
-  ]
- },
- {
-  "id": "apple-06",
-  "track": "curated",
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard",
-   "work-monitor"
-  ],
-  "mood": "apple",
-  "title": "자연광 창가 우드 데스크 위 LG 모니터·키크론 키보드·화이트 스피커·붐암 마이크",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1633789638596-950e7ed349a0?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1050
-  },
-  "credit": {
-   "author": "Arthur Lambillotte",
-   "handle": "artlambi",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-computer-monitor-sitting-on-top-of-a-wooden-desk-sopDgxKFMj0"
-  },
-  "pins": [
-   {
-    "id": "apple-06-p1",
-    "x": 53,
-    "y": 41,
-    "item": "lg-ultrafine-27",
-    "match": "exact",
-    "hoverOnly": true
-   },
-   {
-    "id": "apple-06-p2",
-    "x": 54,
-    "y": 24,
-    "item": "hover-logitech-brio",
-    "match": "exact"
-   },
-   {
-    "id": "apple-06-p3",
-    "x": 50,
-    "y": 79,
-    "item": "hover-keychron-k2",
-    "match": "exact"
-   },
-   {
-    "id": "apple-06-p4",
-    "x": 25.5,
-    "y": 61.5,
-    "item": "audioengine-a2",
-    "match": "exact",
-    "hoverOnly": true
-   },
-   {
-    "id": "apple-06-p5",
-    "x": 73,
-    "y": 79,
-    "item": "hover-razer-deathadder",
-    "match": "exact"
-   }
-  ]
- },
- {
   "id": "desk-01",
   "track": "curated",
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "sff",
-   "work-monitor"
-  ],
-  "title": "바우하우스 포스터 아래 맥 미니·홈팟 미니 옐로우·모니터 라이트바가 놓인 아파트 방 데스크",
+  "mood": "walnut",
+  "title": "우드 슬랫 월 앞 LG OLED·MacBook Pro·Lofree Hyzen·PS5 Pro 셋업",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1720526235398-cf1bf4740ddb?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1750
+   "src": "/images/reddit/desk-01.jpg",
+   "width": 1600,
+   "height": 1200
   },
   "credit": {
-   "author": "Matúš Gocman",
-   "handle": "matgocman",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-desk-with-a-computer-monitor-and-a-keyboard-CeCeJPMWklM"
+   "author": "u/FreeReadit",
+   "handle": "FreeReadit",
+   "license": "Reddit 커뮤니티 실사용 (r/desksetup)",
+   "sourceUrl": "https://www.reddit.com/r/desksetup/comments/1vqonfp/work_and_gaming_setup/"
   },
   "pins": [
    {
     "id": "desk-01-p1",
-    "x": 50,
-    "y": 51.5,
-    "item": "apple-mac-mini-m4",
-    "match": "similar",
-    "hoverOnly": true
+    "x": 54,
+    "y": 42,
+    "item": "rd-lg-oled-27gr95qe",
+    "match": "exact"
    },
    {
     "id": "desk-01-p2",
-    "x": 53,
-    "y": 35,
-    "item": "lg-ultrafine-27",
-    "match": "similar",
-    "hoverOnly": true
+    "x": 20,
+    "y": 56,
+    "item": "rd-mbp-14-m3max",
+    "match": "exact"
    },
    {
     "id": "desk-01-p3",
-    "x": 41.5,
-    "y": 52,
-    "item": "hover-apple-homepod-mini-yellow",
+    "x": 74,
+    "y": 77,
+    "item": "rd-lofree-hyzen",
     "match": "exact"
    },
    {
     "id": "desk-01-p4",
-    "x": 19.5,
-    "y": 52,
-    "item": "hover-bookshelf-monitor-black",
+    "x": 79,
+    "y": 53,
+    "item": "rd-ps5-pro",
     "match": "exact"
    },
    {
     "id": "desk-01-p5",
-    "x": 72,
-    "y": 62,
-    "item": "hover-ergo-mesh-chair-white",
-    "match": "similar"
+    "x": 58,
+    "y": 25,
+    "item": "my-benq-screenbar-halo-2",
+    "match": "exact"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "keyboard",
+   "work-monitor"
   ]
  },
  {
   "id": "desk-02",
   "track": "curated",
-  "categories": [
-   "desk"
-  ],
-  "subTags": [
-   "keyboard"
-  ],
-  "title": "데스크 매트 위 아크릴 앨리스 스플릿 커스텀 키보드·코일 케이블·오픈형 헤드폰",
+  "mood": "walnut",
+  "title": "월넛 데스크 위 Apple Studio Display와 MacBook Pro 듀얼 작업 공간",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1618586810102-aaa7049200c0?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
+   "src": "/images/reddit/desk-02.jpg",
+   "width": 1600,
+   "height": 1200
   },
   "credit": {
-   "author": "Bernin Uben",
-   "handle": "nuclear",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/white-and-black-computer-keyboard-b20J7YbTK8w"
+   "author": "u/mamarfelim",
+   "handle": "mamarfelim",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1vqg86j/thoughts_on_my_setup/"
   },
   "pins": [
    {
     "id": "desk-02-p1",
-    "x": 50,
-    "y": 50,
-    "item": "hover-alice-split-kb",
+    "x": 51,
+    "y": 39,
+    "item": "rd-studio-display-27",
     "match": "exact"
    },
    {
     "id": "desk-02-p2",
-    "x": 73,
-    "y": 32,
-    "item": "hover-coiled-aviator-cable",
+    "x": 83,
+    "y": 46,
+    "item": "rd-mbp-14-m3max",
     "match": "exact"
    },
    {
     "id": "desk-02-p3",
-    "x": 35,
-    "y": 10,
-    "item": "hover-hifiman-planar",
+    "x": 51,
+    "y": 71,
+    "item": "rd-magic-kb",
+    "match": "exact"
+   },
+   {
+    "id": "desk-02-p4",
+    "x": 66,
+    "y": 70,
+    "item": "rd-mx-master-3s",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-03",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "자연광 창가 우드 테이블 위 MacBook과 아치 데스크 램프 워크스페이스",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-03.jpg",
+   "width": 1200,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/peakhourhuman",
+   "handle": "peakhourhuman",
+   "license": "Reddit 커뮤니티 실사용 (r/Workspaces)",
+   "sourceUrl": "https://www.reddit.com/r/Workspaces/comments/1votjrz/im_building_my_new_work_desk_setup_tell_me_what/"
+  },
+  "pins": [
+   {
+    "id": "desk-03-p1",
+    "x": 53,
+    "y": 49,
+    "item": "rd-macbook-air",
+    "match": "exact"
+   },
+   {
+    "id": "desk-03-p2",
+    "x": 48,
+    "y": 18,
+    "item": "rd-arch-desk-lamp",
+    "match": "exact"
+   },
+   {
+    "id": "desk-03-p3",
+    "x": 74,
+    "y": 78,
+    "item": "rd-mesh-office-chair",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-04",
+  "track": "curated",
+  "mood": "apple",
+  "title": "듀얼 Studio Display와 M4 Mac mini, iPad Pro를 묶은 홈 오피스",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-04.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/paulk2000",
+   "handle": "paulk2000",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1ve48lb/my_mostly_clean_home_office_setup/"
+  },
+  "pins": [
+   {
+    "id": "desk-04-p1",
+    "x": 60,
+    "y": 26,
+    "item": "rd-studio-display-27",
+    "match": "exact"
+   },
+   {
+    "id": "desk-04-p2",
+    "x": 46,
+    "y": 39,
+    "item": "rd-mac-mini-m4",
+    "match": "exact"
+   },
+   {
+    "id": "desk-04-p3",
+    "x": 56,
+    "y": 51,
+    "item": "rd-macbook-air",
+    "match": "exact"
+   },
+   {
+    "id": "desk-04-p4",
+    "x": 83,
+    "y": 36,
+    "item": "rd-ipad-pro-13-m4",
+    "match": "exact"
+   },
+   {
+    "id": "desk-04-p5",
+    "x": 78,
+    "y": 63,
+    "item": "rd-mx-master-3s",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard",
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-05",
+  "track": "curated",
+  "mood": "mono",
+  "title": "5.2L 화이트 커스텀 ITX 본체와 포터블 모니터·65% 키보드 미니멀 데스크",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-05.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/Nic7C5",
+   "handle": "Nic7C5",
+   "license": "Reddit 커뮤니티 실사용 (r/sffpc)",
+   "sourceUrl": "https://www.reddit.com/r/sffpc/comments/1v2rwyh/52_litre_back_and_white_itx/"
+  },
+  "pins": [
+   {
+    "id": "desk-05-p1",
+    "x": 67,
+    "y": 37,
+    "item": "rd-sff-m24-pro",
+    "match": "exact"
+   },
+   {
+    "id": "desk-05-p2",
+    "x": 48,
+    "y": 43,
+    "item": "rd-portable-usbc-mon",
+    "match": "exact"
+   },
+   {
+    "id": "desk-05-p3",
+    "x": 56,
+    "y": 53,
+    "item": "rd-white-65-kb",
+    "match": "exact"
+   },
+   {
+    "id": "desk-05-p4",
+    "x": 26,
+    "y": 31,
+    "item": "rd-olive-desk-lamp",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard"
+  ]
+ },
+ {
+  "id": "desk-06",
+  "track": "curated",
+  "mood": "apple",
+  "title": "채광 좋은 창가 Pro Display XDR·Mac Studio·Embody 포토그래피 데스크",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-06.jpg",
+   "width": 1600,
+   "height": 1067
+  },
+  "credit": {
+   "author": "u/No_Ad2162",
+   "handle": "No_Ad2162",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1u8dvuh/my_mac_photography_setup_thoughts/"
+  },
+  "pins": [
+   {
+    "id": "desk-06-p1",
+    "x": 49,
+    "y": 53,
+    "item": "rd-pro-display-xdr",
+    "match": "exact"
+   },
+   {
+    "id": "desk-06-p2",
+    "x": 36,
+    "y": 73,
+    "item": "rd-mac-studio-m4max",
+    "match": "exact"
+   },
+   {
+    "id": "desk-06-p3",
+    "x": 69,
+    "y": 68,
+    "item": "rd-hm-embody",
+    "match": "exact"
+   },
+   {
+    "id": "desk-06-p4",
+    "x": 62,
+    "y": 62,
+    "item": "rd-edifier-white",
+    "match": "exact"
+   },
+   {
+    "id": "desk-06-p5",
+    "x": 50,
+    "y": 41,
+    "item": "my-benq-screenbar-halo-2",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-07",
+  "track": "curated",
+  "mood": "apple",
+  "title": "M4 Pro Mac mini·듀얼 BenQ 4K·Lofree Hyzen 화이트 워크스페이스",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-07.jpg",
+   "width": 1600,
+   "height": 900
+  },
+  "credit": {
+   "author": "u/MrHtech18",
+   "handle": "MrHtech18",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1v7wvup/updated_m4_pro_mac_mini_setup/"
+  },
+  "pins": [
+   {
+    "id": "desk-07-p1",
+    "x": 61,
+    "y": 29,
+    "item": "rd-benq-ma320u",
+    "match": "exact"
+   },
+   {
+    "id": "desk-07-p2",
+    "x": 44,
+    "y": 42,
+    "item": "rd-mac-mini-m4pro",
+    "match": "exact"
+   },
+   {
+    "id": "desk-07-p3",
+    "x": 36,
+    "y": 67,
+    "item": "rd-lofree-hyzen",
+    "match": "exact"
+   },
+   {
+    "id": "desk-07-p4",
+    "x": 74,
+    "y": 62,
+    "item": "rd-edifier-qr65",
+    "match": "exact"
+   },
+   {
+    "id": "desk-07-p5",
+    "x": 48,
+    "y": 76,
+    "item": "rd-mx-master-4",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard",
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-08",
+  "track": "curated",
+  "mood": "mono",
+  "title": "Mac Studio와 Dell 42.5형 4K·모니터 스피커가 공존하는 다목적 스튜디오",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-08.jpg",
+   "width": 1600,
+   "height": 1137
+  },
+  "credit": {
+   "author": "u/wingzinco",
+   "handle": "wingzinco",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1vgmzcf/my_multipurpose_space_i_try_to_keep_it_clean/"
+  },
+  "pins": [
+   {
+    "id": "desk-08-p1",
+    "x": 52,
+    "y": 41,
+    "item": "rd-dell-u4320q",
+    "match": "exact"
+   },
+   {
+    "id": "desk-08-p2",
+    "x": 16,
+    "y": 62,
+    "item": "rd-mac-studio-m4max",
+    "match": "exact"
+   },
+   {
+    "id": "desk-08-p3",
+    "x": 45,
+    "y": 85,
+    "item": "rd-magic-kb-num",
+    "match": "exact"
+   },
+   {
+    "id": "desk-08-p4",
+    "x": 86,
+    "y": 37,
+    "item": "rd-nearfield-mon",
+    "match": "exact"
+   },
+   {
+    "id": "desk-08-p5",
+    "x": 20,
+    "y": 36,
+    "item": "rd-studio-hp-stand",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk"
+  ],
+  "subTags": [
+   "sff",
+   "keyboard",
+   "work-monitor"
+  ]
+ },
+ {
+  "id": "desk-09",
+  "track": "curated",
+  "mood": "mono",
+  "title": "Mac mini와 Nintendo Switch 독을 나란히 배치한 컴팩트 데스크",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/desk-09.jpg",
+   "width": 1200,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/cryspyfries",
+   "handle": "cryspyfries",
+   "license": "Reddit 커뮤니티 실사용 (r/macsetups)",
+   "sourceUrl": "https://www.reddit.com/r/macsetups/comments/1ut9uj6/my_mac_mini_switch_setup/"
+  },
+  "pins": [
+   {
+    "id": "desk-09-p1",
+    "x": 40,
+    "y": 44,
+    "item": "rd-lg-4k-27",
+    "match": "exact"
+   },
+   {
+    "id": "desk-09-p2",
+    "x": 52,
+    "y": 62,
+    "item": "rd-mac-mini-m1",
+    "match": "exact"
+   },
+   {
+    "id": "desk-09-p3",
+    "x": 31,
+    "y": 63,
+    "item": "rd-switch-docked",
+    "match": "exact"
+   },
+   {
+    "id": "desk-09-p4",
+    "x": 49,
+    "y": 70,
+    "item": "rd-keychron-compact",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "desk",
+   "edc"
+  ],
+  "subTags": [
+   "sff",
+   "work-monitor",
+   "handheld"
   ]
  },
  {
   "id": "audio-01",
   "track": "curated",
-  "categories": [
-   "audio"
-  ],
-  "subTags": [
-   "turntable",
-   "speaker"
-  ],
-  "title": "LP 벽면 진열과 USM 할러 블랙 선반 위 Audio-Technica 턴테이블·마샬 스피커",
+  "mood": "walnut",
+  "title": "자연광 거실 B&W 707 S3·Cambridge Audio Evo 150 하이파이 리스닝 룸",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1796165007514-91609a8b9163?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2490
+   "src": "/images/reddit/audio-01.jpg",
+   "width": 1600,
+   "height": 1200
   },
   "credit": {
-   "author": "Kailun Zhang",
-   "handle": "kailun2019",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/record-player-on-black-metal-shelf-gKJIdiXksl0"
+   "author": "u/RiverBKK",
+   "handle": "RiverBKK",
+   "license": "Reddit 커뮤니티 실사용 (r/audiophile)",
+   "sourceUrl": "https://www.reddit.com/r/audiophile/comments/1v7w0g2/after_months_of_tinkering_i_think_my_listening/"
   },
   "pins": [
    {
     "id": "audio-01-p1",
-    "x": 34,
-    "y": 60,
-    "item": "hover-at-lp60x",
+    "x": 71,
+    "y": 56,
+    "item": "rd-bw-707-s3",
     "match": "exact"
    },
    {
     "id": "audio-01-p2",
-    "x": 56.5,
-    "y": 73,
-    "item": "hover-marshall-bluetooth-black",
+    "x": 63,
+    "y": 52,
+    "item": "rd-cambridge-evo150",
     "match": "exact"
    },
    {
     "id": "audio-01-p3",
-    "x": 45,
-    "y": 86,
-    "item": "hover-usm-haller-sideboard",
+    "x": 56,
+    "y": 46,
+    "item": "rd-project-jukebox-e1",
     "match": "exact"
    }
-  ]
- },
- {
-  "id": "audio-02",
-  "track": "curated",
+  ],
   "categories": [
    "audio"
   ],
   "subTags": [
    "speaker",
    "turntable"
-  ],
-  "title": "USM 할러 사이드보드 위 화이트 북쉘프 스피커와 실버 턴테이블 리스닝 룸",
+  ]
+ },
+ {
+  "id": "audio-02",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "바이닐 월 아래 Technics 턴테이블·Sansui 661 리시버·Boston A60 스피커",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1763616828279-9d2b3b56e9b8?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1867
+   "src": "/images/reddit/audio-02.jpg",
+   "width": 1199,
+   "height": 1600
   },
   "credit": {
-   "author": "Rochelle Lee",
-   "handle": "bestlifanna",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/living-room-with-artwork-and-record-player-ZtiiefLVQ_M"
+   "author": "u/Milli__Guap",
+   "handle": "Milli__Guap",
+   "license": "Reddit 커뮤니티 실사용 (r/audiophile)",
+   "sourceUrl": "https://www.reddit.com/r/audiophile/comments/1vnidop/my_setup/"
   },
   "pins": [
    {
     "id": "audio-02-p1",
-    "x": 74.5,
-    "y": 57.5,
-    "item": "audioengine-a2",
-    "match": "exact",
-    "hoverOnly": true
+    "x": 60,
+    "y": 59,
+    "item": "rd-technics-sld20",
+    "match": "exact"
    },
    {
     "id": "audio-02-p2",
-    "x": 57.5,
-    "y": 56,
-    "item": "hover-silver-turntable",
-    "match": "similar"
+    "x": 51,
+    "y": 69,
+    "item": "rd-sansui-661",
+    "match": "exact"
    },
    {
     "id": "audio-02-p3",
-    "x": 31,
-    "y": 65,
-    "item": "hover-usm-haller-sideboard",
+    "x": 86,
+    "y": 75,
+    "item": "rd-boston-a60",
     "match": "exact"
    },
    {
     "id": "audio-02-p4",
-    "x": 69.5,
-    "y": 12.5,
-    "item": "hover-wall-swing-lamp",
-    "match": "similar"
+    "x": 42,
+    "y": 57,
+    "item": "rd-sony-cmtex100",
+    "match": "exact"
    }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "speaker",
+   "turntable"
   ]
  },
  {
   "id": "audio-03",
   "track": "curated",
+  "mood": "mono",
+  "title": "화이트 Genelec 8351B 동축 모니터와 Rythmik 서브우퍼 거실 시스템",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-03.jpg",
+   "width": 1448,
+   "height": 1086
+  },
+  "credit": {
+   "author": "u/NotMyRealFaceBook",
+   "handle": "NotMyRealFaceBook",
+   "license": "Reddit 커뮤니티 실사용 (r/audiophile)",
+   "sourceUrl": "https://www.reddit.com/r/audiophile/comments/1vn2mg3/genelec_rhythmik_dirac_endgame_attempt/"
+  },
+  "pins": [
+   {
+    "id": "audio-03-p1",
+    "x": 18,
+    "y": 65,
+    "item": "rd-genelec-8351b",
+    "match": "exact"
+   },
+   {
+    "id": "audio-03-p2",
+    "x": 81,
+    "y": 65,
+    "item": "rd-genelec-8351b",
+    "match": "exact"
+   },
+   {
+    "id": "audio-03-p3",
+    "x": 79,
+    "y": 80,
+    "item": "rd-rythmik-f18",
+    "match": "exact"
+   },
+   {
+    "id": "audio-03-p4",
+    "x": 44,
+    "y": 71,
+    "item": "rd-denon-x3900h",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "speaker"
+  ]
+ },
+ {
+  "id": "audio-04",
+  "track": "curated",
+  "mood": "apple",
+  "title": "밝은 거실 코너 Pro-Ject Debut Carbon과 Focal Theva N°2 플로어스탠딩",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-04.jpg",
+   "width": 1200,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/kgsixteen",
+   "handle": "kgsixteen",
+   "license": "Reddit 커뮤니티 실사용 (r/turntables)",
+   "sourceUrl": "https://www.reddit.com/r/turntables/comments/1vjm1dn/my_setup_in_my_new_house/"
+  },
+  "pins": [
+   {
+    "id": "audio-04-p1",
+    "x": 58,
+    "y": 40,
+    "item": "rd-project-debut-carbon",
+    "match": "exact"
+   },
+   {
+    "id": "audio-04-p2",
+    "x": 18,
+    "y": 63,
+    "item": "rd-focal-theva-n2",
+    "match": "exact"
+   },
+   {
+    "id": "audio-04-p3",
+    "x": 72,
+    "y": 45,
+    "item": "rd-wiim-amp-ultra",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "audio"
   ],
   "subTags": [
    "turntable",
    "speaker"
-  ],
-  "title": "창가 자작나무 바이닐 수납 랙 위 Audio-Technica 턴테이블과 JBL 스피커",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1697807713008-d6a154a17315?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
-  },
-  "credit": {
-   "author": "Clay Banks",
-   "handle": "claybanks",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-record-player-sitting-on-top-of-a-wooden-shelf-3XIIpTy3FNI"
-  },
-  "pins": [
-   {
-    "id": "audio-03-p1",
-    "x": 47,
-    "y": 45.5,
-    "item": "hover-at-lp60x",
-    "match": "exact"
-   },
-   {
-    "id": "audio-03-p2",
-    "x": 55,
-    "y": 64.5,
-    "item": "hover-jbl-charge",
-    "match": "exact"
-   },
-   {
-    "id": "audio-03-p3",
-    "x": 85.5,
-    "y": 76,
-    "item": "hover-birch-vinyl-rack",
-    "match": "exact"
-   }
-  ]
- },
- {
-  "id": "audio-04",
-  "track": "curated",
-  "categories": [
-   "audio"
-  ],
-  "subTags": [
-   "speaker"
-  ],
-  "title": "코듀로이 소파와 바이닐 벽선반 옆 원목 플로어스탠딩 하이파이 스피커 거실",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1775200541805-ef6c83e2f268?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
-  },
-  "credit": {
-   "author": "Jason Leung",
-   "handle": "ninjason",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/brown-sectional-sofa-with-record-display-and-coffee-table-hHSNoKTaNdY"
-  },
-  "pins": [
-   {
-    "id": "audio-04-p1",
-    "x": 84,
-    "y": 46.5,
-    "item": "hover-klipsch-heritage-speaker",
-    "match": "similar"
-   },
-   {
-    "id": "audio-04-p2",
-    "x": 24.5,
-    "y": 28,
-    "item": "hover-vinyl-wall-rack",
-    "match": "exact"
-   },
-   {
-    "id": "audio-04-p3",
-    "x": 56.5,
-    "y": 24,
-    "item": "hover-floor-uplight-lamp",
-    "match": "similar"
-   }
   ]
  },
  {
   "id": "audio-05",
   "track": "curated",
+  "mood": "walnut",
+  "title": "원목 LP 선반 위 U-Turn Orbit 틸 턴테이블과 Ethos 스피커·진공관 프리앰프",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-05.jpg",
+   "width": 1200,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/rodan56",
+   "handle": "rodan56",
+   "license": "Reddit 커뮤니티 실사용 (r/turntables)",
+   "sourceUrl": "https://www.reddit.com/r/turntables/comments/1vnlfip/finally_took_the_dive_and_got_myself_a_little/"
+  },
+  "pins": [
+   {
+    "id": "audio-05-p1",
+    "x": 48,
+    "y": 39,
+    "item": "rd-uturn-orbit",
+    "match": "exact"
+   },
+   {
+    "id": "audio-05-p2",
+    "x": 84,
+    "y": 30,
+    "item": "rd-uturn-ethos",
+    "match": "exact"
+   },
+   {
+    "id": "audio-05-p3",
+    "x": 65,
+    "y": 36,
+    "item": "rd-ampapa-a1",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "turntable",
+   "speaker"
+  ]
+ },
+ {
+  "id": "audio-06",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "월넛 콘솔 위 Pro-Ject 턴테이블과 KLH Model Five 빈티지 그릴 스피커",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-06.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/blumpsicle",
+   "handle": "blumpsicle",
+   "license": "Reddit 커뮤니티 실사용 (r/turntables)",
+   "sourceUrl": "https://www.reddit.com/r/turntables/comments/1vl4qfs/upgrade_to_2m_bronze_or_just_get_a_new_table/"
+  },
+  "pins": [
+   {
+    "id": "audio-06-p1",
+    "x": 45,
+    "y": 53,
+    "item": "rd-project-debut-carbon",
+    "match": "exact"
+   },
+   {
+    "id": "audio-06-p2",
+    "x": 10,
+    "y": 65,
+    "item": "rd-klh-model5",
+    "match": "exact"
+   },
+   {
+    "id": "audio-06-p3",
+    "x": 56,
+    "y": 53,
+    "item": "rd-nad-c700",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "turntable",
+   "speaker"
+  ]
+ },
+ {
+  "id": "audio-07",
+  "track": "curated",
+  "mood": "mono",
+  "title": "Sennheiser HD 6XX와 xDuoo 진공관 앰프·FiiO K11 R2R 데스크 헤드파이",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-07.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/vav247",
+   "handle": "vav247",
+   "license": "Reddit 커뮤니티 실사용 (r/headphones)",
+   "sourceUrl": "https://www.reddit.com/r/headphones/comments/1veuyro/sub600_usd_6xx_setup/"
+  },
+  "pins": [
+   {
+    "id": "audio-07-p1",
+    "x": 78,
+    "y": 53,
+    "item": "rd-sennheiser-hd6xx",
+    "match": "exact"
+   },
+   {
+    "id": "audio-07-p2",
+    "x": 27,
+    "y": 68,
+    "item": "rd-xduoo-mt602",
+    "match": "exact"
+   },
+   {
+    "id": "audio-07-p3",
+    "x": 25,
+    "y": 48,
+    "item": "rd-fiio-k11-r2r",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "audio"
   ],
   "subTags": [
    "headphone"
-  ],
-  "title": "햇살 드는 책상 위 소니 WH-1000XM4 헤드폰·구글 네스트 미니·서피스북 작업 스냅",
+  ]
+ },
+ {
+  "id": "audio-08",
+  "track": "curated",
+  "mood": "mono",
+  "title": "Sennheiser HD 660S와 iFi ZEN Air DAC·CAN 데스크톱 헤드폰 스택",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1555960840-f536ae1e4e95?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1750
+   "src": "/images/reddit/audio-08.jpg",
+   "width": 1600,
+   "height": 900
   },
   "credit": {
-   "author": "Christian Lambert",
-   "handle": "_christianlambert",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/turned-on-macbook-7BFrHKycXg0"
+   "author": "u/AdAdditional8414",
+   "handle": "AdAdditional8414",
+   "license": "Reddit 커뮤니티 실사용 (r/headphones)",
+   "sourceUrl": "https://www.reddit.com/r/headphones/comments/1vqyqtg/3_years_with_the_hd660s_and_now_powered_by_the/"
   },
   "pins": [
    {
-    "id": "audio-05-p1",
-    "x": 15,
-    "y": 55.5,
-    "item": "hover-sony-wh1000xm4",
+    "id": "audio-08-p1",
+    "x": 42,
+    "y": 34,
+    "item": "rd-sennheiser-hd660s",
     "match": "exact"
    },
    {
-    "id": "audio-05-p2",
-    "x": 47,
-    "y": 58,
-    "item": "hover-google-nest-mini",
+    "id": "audio-08-p2",
+    "x": 45,
+    "y": 62,
+    "item": "rd-ifi-zen-air-dac",
     "match": "exact"
    },
    {
-    "id": "audio-05-p3",
-    "x": 68,
-    "y": 60,
-    "item": "hover-surface-book",
-    "match": "exact"
-   },
-   {
-    "id": "audio-05-p4",
-    "x": 63,
-    "y": 88,
-    "item": "hover-surface-mouse",
+    "id": "audio-08-p3",
+    "x": 46,
+    "y": 75,
+    "item": "rd-ifi-zen-air-can",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "headphone"
+  ]
+ },
+ {
+  "id": "audio-09",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "ZMF Atrium Closed 우드 헤드폰과 MOTU M2·Violectric V222 앰프",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-09.jpg",
+   "width": 1600,
+   "height": 1205
+  },
+  "credit": {
+   "author": "u/Valarauka_",
+   "handle": "Valarauka_",
+   "license": "Reddit 커뮤니티 실사용 (r/headphones)",
+   "sourceUrl": "https://www.reddit.com/r/headphones/comments/1vq6zst/endgame_for_now_zmf_atrium_closed/"
+  },
+  "pins": [
+   {
+    "id": "audio-09-p1",
+    "x": 65,
+    "y": 22,
+    "item": "rd-zmf-atrium-closed",
+    "match": "exact"
+   },
+   {
+    "id": "audio-09-p2",
+    "x": 67,
+    "y": 49,
+    "item": "rd-motu-m2",
+    "match": "exact"
+   },
+   {
+    "id": "audio-09-p3",
+    "x": 68,
+    "y": 66,
+    "item": "rd-violectric-v222",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "audio"
+  ],
+  "subTags": [
+   "headphone"
+  ]
+ },
+ {
+  "id": "audio-10",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "솔리드 오크 데스크 아래 Kawai VPC1 88건반과 Genelec 스튜디오 작업실",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/audio-10.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/Amdusias67",
+   "handle": "Amdusias67",
+   "license": "Reddit 커뮤니티 실사용 (r/Workspaces)",
+   "sourceUrl": "https://www.reddit.com/r/Workspaces/comments/1vqqvuv/my_favourite_part_of_this_workspace_is_what_you/"
+  },
+  "pins": [
+   {
+    "id": "audio-10-p1",
+    "x": 32,
+    "y": 68,
+    "item": "rd-kawai-vpc1",
+    "match": "exact"
+   },
+   {
+    "id": "audio-10-p2",
+    "x": 77,
+    "y": 29,
+    "item": "rd-genelec-studio",
+    "match": "exact"
+   },
+   {
+    "id": "audio-10-p3",
+    "x": 56,
+    "y": 22,
+    "item": "rd-studio-display-27",
+    "match": "exact"
+   },
+   {
+    "id": "audio-10-p4",
+    "x": 55,
+    "y": 51,
+    "item": "rd-ergohide-desk",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "audio",
+   "desk"
+  ],
+  "subTags": [
+   "headphone",
+   "work-monitor"
   ]
  },
  {
   "id": "camera-01",
   "track": "curated",
-  "categories": [
-   "camera"
-  ],
-  "subTags": [
-   "snap"
-  ],
-  "title": "카페 라떼와 잡지 위에 올려둔 올림푸스 PEN-F 실버 컴팩트 필름 카메라",
+  "mood": "walnut",
+  "title": "우드 테이블 위 Ricoh GR III와 다이니마 트레일 파우치·파라코드 스트랩",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1652253342652-030bdbb49aa5?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1750
+   "src": "/images/reddit/camera-01.jpg",
+   "width": 1200,
+   "height": 1600
   },
   "credit": {
-   "author": "Riyan Ong",
-   "handle": "riyanong",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-camera-on-top-of-a-cup-of-coffee-a94L7R0UwR8"
+   "author": "u/wfxy",
+   "handle": "wfxy",
+   "license": "Reddit 커뮤니티 실사용 (r/ricohGR)",
+   "sourceUrl": "https://www.reddit.com/r/ricohGR/comments/1rpo5tf/a_simple_trail_running_setup/"
   },
   "pins": [
    {
     "id": "camera-01-p1",
-    "x": 38,
-    "y": 26,
-    "item": "hover-olympus-pen-f",
+    "x": 50,
+    "y": 38,
+    "item": "rd-ricoh-gr3",
     "match": "exact"
    },
    {
     "id": "camera-01-p2",
-    "x": 53.5,
-    "y": 31.5,
-    "item": "hover-zuiko-38-f18",
+    "x": 48,
+    "y": 77,
+    "item": "rd-dyneema-pouch",
+    "match": "exact"
+   },
+   {
+    "id": "camera-01-p3",
+    "x": 44,
+    "y": 15,
+    "item": "rd-paracord-strap",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "camera",
+   "edc"
+  ],
+  "subTags": [
+   "snap",
+   "pocket"
   ]
  },
  {
   "id": "camera-02",
   "track": "curated",
+  "mood": "mono",
+  "title": "필름 워크플로우를 위한 실버 크롬 Leica M3와 50mm F2 수동 렌즈",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/camera-02.jpg",
+   "width": 960,
+   "height": 1280
+  },
+  "credit": {
+   "author": "u/arcazul_oddyssey",
+   "handle": "arcazul_oddyssey",
+   "license": "Reddit 커뮤니티 실사용 (r/Leica)",
+   "sourceUrl": "https://www.reddit.com/r/Leica/comments/1yfi619/just_picked_up_a_leica_m3_whats_your_goto_bw/"
+  },
+  "pins": [
+   {
+    "id": "camera-02-p1",
+    "x": 65,
+    "y": 38,
+    "item": "rd-leica-m3",
+    "match": "exact"
+   },
+   {
+    "id": "camera-02-p2",
+    "x": 41,
+    "y": 52,
+    "item": "rd-ttartisan-50f2",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "camera"
   ],
   "subTags": [
    "snap"
-  ],
-  "title": "작업 책상 위 후지필름 X100S 실버 컴팩트 카메라·블루투스 키보드·맥북·스마트폰",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1652317004812-bd3614bddb15?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
-  },
-  "credit": {
-   "author": "Al Mansur",
-   "handle": "almansur",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-black-and-silver-electronic-device-Eq2ugmU65DI"
-  },
-  "pins": [
-   {
-    "id": "camera-02-p1",
-    "x": 53.5,
-    "y": 59.5,
-    "item": "hover-fujifilm-x100s",
-    "match": "exact"
-   },
-   {
-    "id": "camera-02-p2",
-    "x": 13,
-    "y": 47,
-    "item": "hover-compact-bt-keyboard",
-    "match": "similar"
-   },
-   {
-    "id": "camera-02-p3",
-    "x": 24,
-    "y": 18,
-    "item": "apple-macbook-pro",
-    "match": "exact",
-    "hoverOnly": true
-   },
-   {
-    "id": "camera-02-p4",
-    "x": 80,
-    "y": 52,
-    "item": "hover-android-smartphone",
-    "match": "exact"
-   }
   ]
  },
  {
   "id": "camera-03",
   "track": "curated",
-  "categories": [
-   "camera"
-  ],
-  "subTags": [
-   "snap",
-   "mirrorless"
-  ],
-  "title": "저녁 거리에서 한 손에 쥔 후지필름 X-T3·XF 35mm F1.4 단렌즈·픽디자인 스트랩 스냅",
+  "mood": "walnut",
+  "title": "일상 스냅용 블랙 Leica M6와 Summicron-M 35mm F2 ASPH. 핸드 샷",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 2100
+   "src": "/images/reddit/camera-03.jpg",
+   "width": 1280,
+   "height": 1280
   },
   "credit": {
-   "author": "Gidon Wessner",
-   "handle": "gidooon",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/person-holding-black-and-silver-nikon-dslr-camera-SZtLK_W7vKo"
+   "author": "u/SimilarWorldliness66",
+   "handle": "SimilarWorldliness66",
+   "license": "Reddit 커뮤니티 실사용 (r/Leica)",
+   "sourceUrl": "https://www.reddit.com/r/Leica/comments/1yf3a4u/does_anyone_have_a_camera_with_dag_at_the_moment/"
   },
   "pins": [
    {
     "id": "camera-03-p1",
-    "x": 63,
-    "y": 51,
-    "item": "hover-fujifilm-xt3",
+    "x": 46,
+    "y": 36,
+    "item": "rd-leica-m6-black",
     "match": "exact"
    },
    {
     "id": "camera-03-p2",
-    "x": 42.5,
-    "y": 54,
-    "item": "hover-fujinon-xf35-f14",
-    "match": "exact"
-   },
-   {
-    "id": "camera-03-p3",
-    "x": 74,
-    "y": 63,
-    "item": "hover-peak-design-leash",
+    "x": 67,
+    "y": 50,
+    "item": "rd-leica-summicron-35",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "snap"
   ]
  },
  {
   "id": "camera-04",
   "track": "curated",
+  "mood": "mono",
+  "title": "야구장 현장 마운트 Sony FX3 시네마 리그·필드 모니터·V-마운트 배터리",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/camera-04.jpg",
+   "width": 1200,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/TheSilentPhotog",
+   "handle": "TheSilentPhotog",
+   "license": "Reddit 커뮤니티 실사용 (r/SonyAlpha)",
+   "sourceUrl": "https://www.reddit.com/r/SonyAlpha/comments/un575b/sharing_my_fx3_rig_setup_full_breakdown_in/"
+  },
+  "pins": [
+   {
+    "id": "camera-04-p1",
+    "x": 52,
+    "y": 57,
+    "item": "rd-sony-fx3",
+    "match": "exact"
+   },
+   {
+    "id": "camera-04-p2",
+    "x": 61,
+    "y": 27,
+    "item": "rd-field-monitor",
+    "match": "exact"
+   },
+   {
+    "id": "camera-04-p3",
+    "x": 69,
+    "y": 68,
+    "item": "rd-vmount-cinema",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "camera"
   ],
   "subTags": [
    "mirrorless"
-  ],
-  "title": "야외 테이블에서 노트북·스마트폰 옆 카메라 설정을 확인하는 실사용 촬영 스냅",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1488926756850-a13b25e2f415?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 937
-  },
-  "credit": {
-   "author": "JESHOOTS.COM",
-   "handle": "jeshoots",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/person-holding-black-dslr-camera-p8kaVRe4edM"
-  },
-  "pins": [
-   {
-    "id": "camera-04-p1",
-    "x": 40,
-    "y": 55,
-    "item": "hover-canon-eos-body",
-    "match": "exact"
-   },
-   {
-    "id": "camera-04-p2",
-    "x": 41,
-    "y": 25,
-    "item": "hover-macbook-silver",
-    "match": "similar"
-   },
-   {
-    "id": "camera-04-p3",
-    "x": 84,
-    "y": 24.5,
-    "item": "hover-iphone-pro",
-    "match": "similar"
-   }
   ]
  },
  {
   "id": "camera-05",
   "track": "curated",
+  "mood": "walnut",
+  "title": "우드 데스크 위 Sony α7S III 미러리스와 Neewer PS150E V-마운트 배터리",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/camera-05.jpg",
+   "width": 1601,
+   "height": 1102
+  },
+  "credit": {
+   "author": "u/GrillSergeantUSA",
+   "handle": "GrillSergeantUSA",
+   "license": "Reddit 커뮤니티 실사용 (r/SonyAlpha)",
+   "sourceUrl": "https://www.reddit.com/r/SonyAlpha/comments/1r4tbmo/be_careful_when_using_a_vmount_battery_back_to/"
+  },
+  "pins": [
+   {
+    "id": "camera-05-p1",
+    "x": 39,
+    "y": 53,
+    "item": "rd-sony-a7s3",
+    "match": "exact"
+   },
+   {
+    "id": "camera-05-p2",
+    "x": 79,
+    "y": 49,
+    "item": "rd-neewer-ps150e",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "camera"
   ],
   "subTags": [
    "mirrorless"
-  ],
-  "title": "출사 카메라 백 내부 소니 미러리스·표준 줌렌즈·PolarPro QuartzLine ND 필터 수납 스냅",
+  ]
+ },
+ {
+  "id": "camera-06",
+  "track": "curated",
+  "mood": "walnut",
+  "title": "우드 테이블 위 Sony α7 III·Viltrox 85mm F1.4 Pro와 Peak Design 스트랩",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1793206614226-e884853c9b5a?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
+   "src": "/images/reddit/camera-06.jpg",
+   "width": 1200,
+   "height": 1600
   },
   "credit": {
-   "author": "Leo_Visions",
-   "handle": "leo_visions_",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/camera-bag-with-padded-equipment-dividers-5BlOdPQx9-A"
+   "author": "u/Barnie25",
+   "handle": "Barnie25",
+   "license": "Reddit 커뮤니티 실사용 (r/Cameras)",
+   "sourceUrl": "https://www.reddit.com/r/Cameras/comments/1tkp4f5/a7iii_sigma_35_f2_viltrox_85_14_2_lens_setup/"
   },
   "pins": [
    {
-    "id": "camera-05-p1",
-    "x": 47,
-    "y": 23,
-    "item": "hover-sony-alpha-camo",
-    "match": "similar"
-   },
-   {
-    "id": "camera-05-p2",
-    "x": 58,
-    "y": 57,
-    "item": "hover-standard-zoom-lens",
-    "match": "similar"
-   },
-   {
-    "id": "camera-05-p3",
-    "x": 37.5,
-    "y": 84.5,
-    "item": "hover-polarpro-quartzline",
+    "id": "camera-06-p1",
+    "x": 44,
+    "y": 33,
+    "item": "rd-sony-a7m3",
     "match": "exact"
    },
    {
-    "id": "camera-05-p4",
-    "x": 78,
-    "y": 47,
-    "item": "hover-camera-bag-insert",
-    "match": "similar"
+    "id": "camera-06-p2",
+    "x": 63,
+    "y": 52,
+    "item": "rd-viltrox-85-pro",
+    "match": "exact"
+   },
+   {
+    "id": "camera-06-p3",
+    "x": 40,
+    "y": 74,
+    "item": "hover-peak-design-leash",
+    "match": "exact"
    }
+  ],
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "mirrorless"
+  ]
+ },
+ {
+  "id": "camera-07",
+  "track": "curated",
+  "mood": "mono",
+  "title": "작업실 데스크 위 듀얼 Canon EOS 5D Mark III와 EF L 렌즈 세팅",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/camera-07.jpg",
+   "width": 901,
+   "height": 1600
+  },
+  "credit": {
+   "author": "u/Sea_Cap_8460",
+   "handle": "Sea_Cap_8460",
+   "license": "Reddit 커뮤니티 실사용 (r/Cameras)",
+   "sourceUrl": "https://www.reddit.com/r/Cameras/comments/1yfl1i1/happy_new_user_of_a_5d_mark_3/"
+  },
+  "pins": [
+   {
+    "id": "camera-07-p1",
+    "x": 73,
+    "y": 60,
+    "item": "rd-canon-5d3",
+    "match": "exact"
+   },
+   {
+    "id": "camera-07-p2",
+    "x": 28,
+    "y": 60,
+    "item": "rd-canon-l-lens",
+    "match": "exact"
+   }
+  ],
+  "categories": [
+   "camera"
+  ],
+  "subTags": [
+   "mirrorless"
   ]
  },
  {
   "id": "edc-01",
   "track": "curated",
+  "mood": "walnut",
+  "title": "우드 데스크 위 Anbernic RG34XXSP·Trimui Brick 3대 레트로 핸드헬드 컬렉션",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/edc-01.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/IzzyDuzIt_x",
+   "handle": "IzzyDuzIt_x",
+   "license": "Reddit 커뮤니티 실사용 (r/SBCGaming)",
+   "sourceUrl": "https://www.reddit.com/r/SBCGaming/comments/1ugib98/my_favorite_current_handhelds/"
+  },
+  "pins": [
+   {
+    "id": "edc-01-p1",
+    "x": 48,
+    "y": 49,
+    "item": "rd-anbernic-rg34xxsp",
+    "match": "exact"
+   },
+   {
+    "id": "edc-01-p2",
+    "x": 18,
+    "y": 44,
+    "item": "rd-trimui-brick-green",
+    "match": "exact"
+   },
+   {
+    "id": "edc-01-p3",
+    "x": 78,
+    "y": 44,
+    "item": "rd-trimui-brick-red",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "edc"
   ],
   "subTags": [
    "handheld"
-  ],
-  "title": "우드 테이블 위 스팀 덱에 포터블 4K 모니터·65% 로우프로파일 키보드를 연결한 리눅스 실사용 스냅",
-  "media": {
-   "kind": "image",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/4K_Linux_desktop_on_Steam_Deck.jpg/1280px-4K_Linux_desktop_on_Steam_Deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "width": 1280,
-   "height": 964
-  },
-  "credit": {
-   "author": "Daisuke Murase",
-   "handle": "daisukemurase",
-   "license": "CC BY-SA 2.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:4K_Linux_desktop_on_Steam_Deck.jpg"
-  },
-  "pins": [
-   {
-    "id": "edc-01-p1",
-    "x": 21,
-    "y": 70,
-    "item": "kream-steam-deck-oled",
-    "match": "similar"
-   },
-   {
-    "id": "edc-01-p2",
-    "x": 56,
-    "y": 27,
-    "item": "hover-gmk-portable-4k",
-    "match": "exact"
-   },
-   {
-    "id": "edc-01-p3",
-    "x": 74,
-    "y": 55,
-    "item": "hover-low-profile-65-kb",
-    "match": "similar"
-   },
-   {
-    "id": "edc-01-p4",
-    "x": 92,
-    "y": 35,
-    "item": "hover-slim-bt-mouse",
-    "match": "similar"
-   }
   ]
  },
  {
   "id": "edc-02",
   "track": "curated",
-  "categories": [
-   "edc"
-  ],
-  "subTags": [
-   "handheld"
-  ],
-  "title": "거실 소파에서 두 손에 쥐고 플레이 중인 닌텐도 스위치와 네온 조이콘 일상 스냅",
+  "mood": "walnut",
+  "title": "Trimui Brick Hammer와 SIMGOT EW300 유선 IEM·가죽 파우치 외출 셋업",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1615680022648-2db11101c73a?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 933
+   "src": "/images/reddit/edc-02.jpg",
+   "width": 1600,
+   "height": 1114
   },
   "credit": {
-   "author": "Erik Mclean",
-   "handle": "introspectivedsgn",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/black-and-red-nintendo-switch-fP_-UlTjs1M"
+   "author": "u/Arju_Ambin",
+   "handle": "Arju_Ambin",
+   "license": "Reddit 커뮤니티 실사용 (r/SBCGaming)",
+   "sourceUrl": "https://www.reddit.com/r/SBCGaming/comments/1v5hblc/a_nice_edc_carry_case/"
   },
   "pins": [
    {
     "id": "edc-02-p1",
-    "x": 53,
-    "y": 50,
-    "item": "kream-switch-oled-neon",
-    "match": "similar"
+    "x": 37,
+    "y": 49,
+    "item": "rd-trimui-brick-hammer",
+    "match": "exact"
    },
    {
     "id": "edc-02-p2",
-    "x": 36.5,
-    "y": 34,
-    "item": "hover-nintendo-joycon",
+    "x": 51,
+    "y": 86,
+    "item": "rd-simgot-ew300",
+    "match": "exact"
+   },
+   {
+    "id": "edc-02-p3",
+    "x": 57,
+    "y": 46,
+    "item": "rd-leather-hh-pouch",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "handheld",
+   "pocket"
   ]
  },
  {
   "id": "edc-03",
   "track": "curated",
+  "mood": "walnut",
+  "title": "우드 트레이 위 Miyoo Flip V2.1 클램쉘 핸드헬드와 하드쉘 케이스·리더기",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/edc-03.jpg",
+   "width": 960,
+   "height": 1280
+  },
+  "credit": {
+   "author": "u/Master_Nebula_2063",
+   "handle": "Master_Nebula_2063",
+   "license": "Reddit 커뮤니티 실사용 (r/SBCGaming)",
+   "sourceUrl": "https://www.reddit.com/r/SBCGaming/comments/1uh75it/the_new_miyoo_flip_v21_the_perfect_complete_first/"
+  },
+  "pins": [
+   {
+    "id": "edc-03-p1",
+    "x": 71,
+    "y": 66,
+    "item": "rd-miyoo-flip-v2",
+    "match": "exact"
+   },
+   {
+    "id": "edc-03-p2",
+    "x": 25,
+    "y": 25,
+    "item": "rd-miyoo-case",
+    "match": "exact"
+   },
+   {
+    "id": "edc-03-p3",
+    "x": 23,
+    "y": 60,
+    "item": "rd-microsd-reader",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "edc"
   ],
   "subTags": [
    "handheld"
-  ],
-  "title": "손에 들고 게임을 고르는 닌텐도 스위치와 블루 조이콘 실플레이 스냅",
-  "media": {
-   "kind": "image",
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/InclusiveGameLab_Person-Playing-Nintendo-Switch_3_CC-BY-SA.jpg/1280px-InclusiveGameLab_Person-Playing-Nintendo-Switch_3_CC-BY-SA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "width": 1280,
-   "height": 1707
-  },
-  "credit": {
-   "author": "InclusiveGameLab",
-   "handle": "inclusivegamelab",
-   "license": "CC BY-SA 4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Nintendo-Switch_3_CC-BY-SA.jpg"
-  },
-  "pins": [
-   {
-    "id": "edc-03-p1",
-    "x": 47,
-    "y": 52,
-    "item": "hover-nintendo-switch-std",
-    "match": "exact"
-   },
-   {
-    "id": "edc-03-p2",
-    "x": 16,
-    "y": 66,
-    "item": "hover-joycon-blue",
-    "match": "exact"
-   }
   ]
  },
  {
   "id": "edc-04",
   "track": "curated",
+  "mood": "apple",
+  "title": "출퇴근 슬링 백·MILAN 430 파우치·AirTag·A6 노트 데일리 백 덤프",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/edc-04.jpg",
+   "width": 1536,
+   "height": 1155
+  },
+  "credit": {
+   "author": "u/angelpv11",
+   "handle": "angelpv11",
+   "license": "Reddit 커뮤니티 실사용 (r/EDC)",
+   "sourceUrl": "https://www.reddit.com/r/EDC/comments/1yfijzg/first_bag_dump_featuring_totoro/"
+  },
+  "pins": [
+   {
+    "id": "edc-04-p1",
+    "x": 48,
+    "y": 78,
+    "item": "rd-sling-bag-black",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p2",
+    "x": 62,
+    "y": 46,
+    "item": "rd-milan-430-pouch",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p3",
+    "x": 30,
+    "y": 22,
+    "item": "rd-hokusai-notebook",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p4",
+    "x": 25,
+    "y": 53,
+    "item": "rd-apple-airtag",
+    "match": "exact"
+   },
+   {
+    "id": "edc-04-p5",
+    "x": 43,
+    "y": 47,
+    "item": "rd-black-leather-wallet",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "edc"
   ],
   "subTags": [
    "pocket"
-  ],
-  "title": "퇴근 후 침대 위에 꺼내 둔 메신저 백·맥북·와콤 펜 태블릿·외장하드·이어폰 실사용 EDC",
-  "media": {
-   "kind": "image",
-   "src": "https://live.staticflickr.com/23/33867829_82654c5109_b.jpg",
-   "width": 1024,
-   "height": 744
-  },
-  "credit": {
-   "author": "plindberg",
-   "handle": "35237094214n01",
-   "license": "CC BY 2.0",
-   "sourceUrl": "https://www.flickr.com/photos/35237094214@N01/33867829"
-  },
-  "pins": [
-   {
-    "id": "edc-04-p1",
-    "x": 24,
-    "y": 65,
-    "item": "hover-jack-spade-bag",
-    "match": "exact"
-   },
-   {
-    "id": "edc-04-p2",
-    "x": 55,
-    "y": 68,
-    "item": "hover-macbook-silver",
-    "match": "exact"
-   },
-   {
-    "id": "edc-04-p3",
-    "x": 26,
-    "y": 20,
-    "item": "hover-wacom-pen-tablet",
-    "match": "exact"
-   },
-   {
-    "id": "edc-04-p4",
-    "x": 48,
-    "y": 34,
-    "item": "hover-external-hdd",
-    "match": "similar"
-   },
-   {
-    "id": "edc-04-p5",
-    "x": 66,
-    "y": 9,
-    "item": "hover-wired-earphones",
-    "match": "similar"
-   }
   ]
  },
  {
   "id": "edc-05",
   "track": "curated",
+  "mood": "mono",
+  "title": "오피스 워커의 iPhone 16 Pro·Apple Watch Ultra·Rhodia 3-in-1 포켓 EDC",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/edc-05.jpg",
+   "width": 1617,
+   "height": 1179
+  },
+  "credit": {
+   "author": "u/TorchSauce",
+   "handle": "TorchSauce",
+   "license": "Reddit 커뮤니티 실사용 (r/EDC)",
+   "sourceUrl": "https://www.reddit.com/r/EDC/comments/1yfboqf/pockets_of_an_office_worker/"
+  },
+  "pins": [
+   {
+    "id": "edc-05-p1",
+    "x": 70,
+    "y": 52,
+    "item": "rd-iphone-16-pro",
+    "match": "exact"
+   },
+   {
+    "id": "edc-05-p2",
+    "x": 37,
+    "y": 36,
+    "item": "rd-apple-watch-ultra",
+    "match": "exact"
+   },
+   {
+    "id": "edc-05-p3",
+    "x": 88,
+    "y": 55,
+    "item": "rd-rhodia-3in1",
+    "match": "exact"
+   },
+   {
+    "id": "edc-05-p4",
+    "x": 50,
+    "y": 52,
+    "item": "rd-crkt-k230xxp",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "edc"
   ],
   "subTags": [
    "pocket"
-  ],
-  "title": "우드 테이블 위 자연스럽게 꺼내 둔 아이폰·크로노그래프 워치·브라운 레더 월렛 데일리 포켓",
-  "media": {
-   "kind": "image",
-   "src": "https://images.unsplash.com/photo-1567016627485-de3bcbecdbb2?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 934
-  },
-  "credit": {
-   "author": "Gleb Makarov",
-   "handle": "blueglass",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/a-wallet-sitting-on-top-of-a-wooden-table-next-to-a-cell-phone-PAPGy3h0KdA"
-  },
-  "pins": [
-   {
-    "id": "edc-05-p1",
-    "x": 80,
-    "y": 80,
-    "item": "hover-iphone-pro",
-    "match": "exact"
-   },
-   {
-    "id": "edc-05-p2",
-    "x": 78,
-    "y": 30,
-    "item": "hover-chrono-watch",
-    "match": "similar"
-   },
-   {
-    "id": "edc-05-p3",
-    "x": 52,
-    "y": 51,
-    "item": "hover-leather-zip-wallet",
-    "match": "similar"
-   }
   ]
  },
  {
   "id": "edc-06",
   "track": "curated",
+  "mood": "apple",
+  "title": "무선 이어버드·가죽 월렛·플랫 LED 플래시라이트·아이웨어 데일리 포켓",
+  "media": {
+   "kind": "image",
+   "src": "/images/reddit/edc-06.jpg",
+   "width": 1600,
+   "height": 1200
+  },
+  "credit": {
+   "author": "u/Blendergeek1",
+   "handle": "Blendergeek1",
+   "license": "Reddit 커뮤니티 실사용 (r/everydaycarry)",
+   "sourceUrl": "https://www.reddit.com/r/everydaycarry/comments/1ycqlxx/quick_lube_daily_carry/"
+  },
+  "pins": [
+   {
+    "id": "edc-06-p1",
+    "x": 39,
+    "y": 32,
+    "item": "rd-matte-earbuds",
+    "match": "exact"
+   },
+   {
+    "id": "edc-06-p2",
+    "x": 58,
+    "y": 74,
+    "item": "rd-brown-bifold",
+    "match": "exact"
+   },
+   {
+    "id": "edc-06-p3",
+    "x": 83,
+    "y": 68,
+    "item": "rd-flat-flashlight",
+    "match": "exact"
+   },
+   {
+    "id": "edc-06-p4",
+    "x": 42,
+    "y": 65,
+    "item": "rd-daily-eyewear",
+    "match": "exact"
+   }
+  ],
   "categories": [
    "edc"
   ],
   "subTags": [
    "pocket"
-  ],
-  "title": "카페 바 테이블에서 라떼와 함께 사진 보정 중인 아이패드 프로·스마트 키보드 폴리오·애플워치",
+  ]
+ },
+ {
+  "id": "edc-07",
+  "track": "curated",
+  "mood": "mono",
+  "title": "매트 블랙 iPhone·Beats 이어버드·다이버 워치·가죽 카드홀더 모노톤 EDC",
   "media": {
    "kind": "image",
-   "src": "https://images.unsplash.com/photo-1549482219-7ee3849dfc18?w=1400&q=85&fm=jpg&fit=max",
-   "width": 1400,
-   "height": 1750
+   "src": "/images/reddit/edc-07.jpg",
+   "width": 1280,
+   "height": 1280
   },
   "credit": {
-   "author": "Daniel Korpai",
-   "handle": "danielkorpai",
-   "license": "Unsplash License",
-   "sourceUrl": "https://unsplash.com/photos/person-using-laptop-wBzam0EPbXU"
+   "author": "u/vingcounthe",
+   "handle": "vingcounthe",
+   "license": "Reddit 커뮤니티 실사용 (r/everydaycarry)",
+   "sourceUrl": "https://www.reddit.com/r/everydaycarry/comments/1ybrkil/thursday_carry/"
   },
   "pins": [
    {
-    "id": "edc-06-p1",
-    "x": 66,
-    "y": 40,
-    "item": "hover-ipad-pro",
+    "id": "edc-07-p1",
+    "x": 48,
+    "y": 28,
+    "item": "hover-iphone-pro",
     "match": "exact"
    },
    {
-    "id": "edc-06-p2",
-    "x": 46,
-    "y": 62,
-    "item": "hover-smart-keyboard-folio",
+    "id": "edc-07-p2",
+    "x": 24,
+    "y": 19,
+    "item": "rd-beats-earbuds",
     "match": "exact"
    },
    {
-    "id": "edc-06-p3",
-    "x": 5,
-    "y": 76,
-    "item": "hover-apple-watch",
+    "id": "edc-07-p3",
+    "x": 67,
+    "y": 25,
+    "item": "rd-diver-watch",
+    "match": "exact"
+   },
+   {
+    "id": "edc-07-p4",
+    "x": 52,
+    "y": 65,
+    "item": "rd-burberry-cardholder",
+    "match": "exact"
+   },
+   {
+    "id": "edc-07-p5",
+    "x": 79,
+    "y": 24,
+    "item": "rd-victorinox-white",
     "match": "exact"
    }
+  ],
+  "categories": [
+   "edc"
+  ],
+  "subTags": [
+   "pocket"
   ]
  }
 ]
